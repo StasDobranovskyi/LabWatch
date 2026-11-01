@@ -16,3 +16,8 @@ labwatch-lr3.vcd
 firmware/build-*/
 tools/__pycache__/
 */labwatch-*.vcd
+
+# Local authoring exports and preparation files
+**/report-source/
+/docs/lab2/report.*
+!/docs/lab2/report.pdf
