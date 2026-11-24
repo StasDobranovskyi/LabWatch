@@ -1,0 +1,282 @@
+[
+  {
+    "time_ns": 5857250,
+    "text": "BOOT product=LabWatch-OS-DIAG source=3dbe43405fba892f3bd339728551c5f1585acd0f6298264ed294ab4ffe9a8d6a base=f196637d3d0a"
+  },
+  {
+    "time_ns": 1507893800,
+    "text": "DIAG source=3dbe43405fba892f3bd339728551c5f1585acd0f6298264ed294ab4ffe9a8d6a"
+  },
+  {
+    "time_ns": 1515721250,
+    "text": "DIAG start mode=1 tick_hz=1000 heap=5400"
+  },
+  {
+    "time_ns": 2073969500,
+    "text": "INVERSION kind=mutex n=0 wait_us=225000"
+  },
+  {
+    "time_ns": 2638957725,
+    "text": "INVERSION kind=mutex n=1 wait_us=225000"
+  },
+  {
+    "time_ns": 3203945950,
+    "text": "INVERSION kind=mutex n=2 wait_us=225000"
+  },
+  {
+    "time_ns": 3768889925,
+    "text": "INVERSION kind=mutex n=3 wait_us=225000"
+  },
+  {
+    "time_ns": 4333922425,
+    "text": "INVERSION kind=mutex n=4 wait_us=225000"
+  },
+  {
+    "time_ns": 4898910650,
+    "text": "INVERSION kind=mutex n=5 wait_us=225000"
+  },
+  {
+    "time_ns": 5463898875,
+    "text": "INVERSION kind=mutex n=6 wait_us=225000"
+  },
+  {
+    "time_ns": 6028842850,
+    "text": "INVERSION kind=mutex n=7 wait_us=225000"
+  },
+  {
+    "time_ns": 6593875325,
+    "text": "INVERSION kind=mutex n=8 wait_us=225000"
+  },
+  {
+    "time_ns": 7158863550,
+    "text": "INVERSION kind=mutex n=9 wait_us=225000"
+  },
+  {
+    "time_ns": 7723865800,
+    "text": "INVERSION kind=mutex n=10 wait_us=225000"
+  },
+  {
+    "time_ns": 8288854025,
+    "text": "INVERSION kind=mutex n=11 wait_us=225000"
+  },
+  {
+    "time_ns": 8853842250,
+    "text": "INVERSION kind=mutex n=12 wait_us=225000"
+  },
+  {
+    "time_ns": 9418830475,
+    "text": "INVERSION kind=mutex n=13 wait_us=225000"
+  },
+  {
+    "time_ns": 9983818700,
+    "text": "INVERSION kind=mutex n=14 wait_us=225000"
+  },
+  {
+    "time_ns": 10548806925,
+    "text": "INVERSION kind=mutex n=15 wait_us=225000"
+  },
+  {
+    "time_ns": 11113795175,
+    "text": "INVERSION kind=mutex n=16 wait_us=225000"
+  },
+  {
+    "time_ns": 11678783400,
+    "text": "INVERSION kind=mutex n=17 wait_us=225000"
+  },
+  {
+    "time_ns": 12243771625,
+    "text": "INVERSION kind=mutex n=18 wait_us=225000"
+  },
+  {
+    "time_ns": 12808759850,
+    "text": "INVERSION kind=mutex n=19 wait_us=225000"
+  },
+  {
+    "time_ns": 13373757075,
+    "text": "INVERSION kind=mutex n=20 wait_us=225000"
+  },
+  {
+    "time_ns": 13938745300,
+    "text": "INVERSION kind=mutex n=21 wait_us=225000"
+  },
+  {
+    "time_ns": 14503733550,
+    "text": "INVERSION kind=mutex n=22 wait_us=225000"
+  },
+  {
+    "time_ns": 15068721775,
+    "text": "INVERSION kind=mutex n=23 wait_us=225000"
+  },
+  {
+    "time_ns": 15633710000,
+    "text": "INVERSION kind=mutex n=24 wait_us=225000"
+  },
+  {
+    "time_ns": 16198698225,
+    "text": "INVERSION kind=mutex n=25 wait_us=225000"
+  },
+  {
+    "time_ns": 16763686450,
+    "text": "INVERSION kind=mutex n=26 wait_us=225000"
+  },
+  {
+    "time_ns": 17328674675,
+    "text": "INVERSION kind=mutex n=27 wait_us=225000"
+  },
+  {
+    "time_ns": 17893662925,
+    "text": "INVERSION kind=mutex n=28 wait_us=225000"
+  },
+  {
+    "time_ns": 18458651150,
+    "text": "INVERSION kind=mutex n=29 wait_us=225000"
+  },
+  {
+    "time_ns": 19023623375,
+    "text": "INVERSION kind=binary n=0 wait_us=384000"
+  },
+  {
+    "time_ns": 19588611600,
+    "text": "INVERSION kind=binary n=1 wait_us=384000"
+  },
+  {
+    "time_ns": 20153599825,
+    "text": "INVERSION kind=binary n=2 wait_us=384000"
+  },
+  {
+    "time_ns": 20718588050,
+    "text": "INVERSION kind=binary n=3 wait_us=384000"
+  },
+  {
+    "time_ns": 21283576300,
+    "text": "INVERSION kind=binary n=4 wait_us=384000"
+  },
+  {
+    "time_ns": 21848564525,
+    "text": "INVERSION kind=binary n=5 wait_us=384000"
+  },
+  {
+    "time_ns": 22413552750,
+    "text": "INVERSION kind=binary n=6 wait_us=384000"
+  },
+  {
+    "time_ns": 22978540975,
+    "text": "INVERSION kind=binary n=7 wait_us=384000"
+  },
+  {
+    "time_ns": 23543529200,
+    "text": "INVERSION kind=binary n=8 wait_us=384000"
+  },
+  {
+    "time_ns": 24108517425,
+    "text": "INVERSION kind=binary n=9 wait_us=384000"
+  },
+  {
+    "time_ns": 24673519675,
+    "text": "INVERSION kind=binary n=10 wait_us=384000"
+  },
+  {
+    "time_ns": 25238507900,
+    "text": "INVERSION kind=binary n=11 wait_us=384000"
+  },
+  {
+    "time_ns": 25803496125,
+    "text": "INVERSION kind=binary n=12 wait_us=384000"
+  },
+  {
+    "time_ns": 26368448100,
+    "text": "INVERSION kind=binary n=13 wait_us=384000"
+  },
+  {
+    "time_ns": 26933472575,
+    "text": "INVERSION kind=binary n=14 wait_us=384000"
+  },
+  {
+    "time_ns": 27498460800,
+    "text": "INVERSION kind=binary n=15 wait_us=384000"
+  },
+  {
+    "time_ns": 28063449050,
+    "text": "INVERSION kind=binary n=16 wait_us=384000"
+  },
+  {
+    "time_ns": 28628393025,
+    "text": "INVERSION kind=binary n=17 wait_us=384000"
+  },
+  {
+    "time_ns": 29192439025,
+    "text": "INVERSION kind=binary n=18 wait_us=383000"
+  },
+  {
+    "time_ns": 29757413750,
+    "text": "INVERSION kind=binary n=19 wait_us=384000"
+  },
+  {
+    "time_ns": 30322410975,
+    "text": "INVERSION kind=binary n=20 wait_us=384000"
+  },
+  {
+    "time_ns": 30887354950,
+    "text": "INVERSION kind=binary n=21 wait_us=384000"
+  },
+  {
+    "time_ns": 31452387425,
+    "text": "INVERSION kind=binary n=22 wait_us=384000"
+  },
+  {
+    "time_ns": 32017375675,
+    "text": "INVERSION kind=binary n=23 wait_us=384000"
+  },
+  {
+    "time_ns": 32582363900,
+    "text": "INVERSION kind=binary n=24 wait_us=384000"
+  },
+  {
+    "time_ns": 33147307875,
+    "text": "INVERSION kind=binary n=25 wait_us=384000"
+  },
+  {
+    "time_ns": 33712340350,
+    "text": "INVERSION kind=binary n=26 wait_us=384000"
+  },
+  {
+    "time_ns": 34277328575,
+    "text": "INVERSION kind=binary n=27 wait_us=384000"
+  },
+  {
+    "time_ns": 34842316800,
+    "text": "INVERSION kind=binary n=28 wait_us=384000"
+  },
+  {
+    "time_ns": 35407260800,
+    "text": "INVERSION kind=binary n=29 wait_us=384000"
+  },
+  {
+    "time_ns": 35412469675,
+    "text": "OS tick_hz=1000 heap_total=5400 heap_free=1232 heap_min=1232 switches=786 runtime_clock_resolution_us=1000 msp_used=800"
+  },
+  {
+    "time_ns": 35424581900,
+    "text": "TASK name=coord runtime_ms=4 total_ms=35407 free_min_words=84 priority=4 state=0"
+  },
+  {
+    "time_ns": 35432753200,
+    "text": "TASK name=IDLE runtime_ms=12300 total_ms=35407 free_min_words=52 priority=0 state=1"
+  },
+  {
+    "time_ns": 35441223375,
+    "text": "TASK name=front runtime_ms=57 total_ms=35407 free_min_words=220 priority=3 state=3"
+  },
+  {
+    "time_ns": 35449593975,
+    "text": "TASK name=journal runtime_ms=13421 total_ms=35407 free_min_words=156 priority=1 state=3"
+  },
+  {
+    "time_ns": 35458462825,
+    "text": "TASK name=sensor runtime_ms=9621 total_ms=35407 free_min_words=72 priority=2 state=3"
+  },
+  {
+    "time_ns": 35467032500,
+    "text": "DIAG done mode=1"
+  }
+]

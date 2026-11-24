@@ -1,0 +1,19 @@
+{
+  "state": "verified",
+  "starts": 30,
+  "passes": 30,
+  "distinct_captures": 30,
+  "first_valid_sample_wire_ms": {
+    "min": 1023.46925,
+    "avg": 1023.46925,
+    "max": 1023.46925
+  },
+  "first_valid_health_wire_ms": {
+    "min": 1033.0692,
+    "avg": 1033.0692,
+    "max": 1033.0692
+  },
+  "source": "7f13ff77dd0b0553a6187aaa11fdcc5b693a2e93efc932f81cceee1df4a37516",
+  "elf": "3b4edc34714e89e44494c444bf6a1f16ba6bfb4a5c7fa53afe2c293318013041",
+  "input": "scenario0 matches baseline30 normal starts"
+}

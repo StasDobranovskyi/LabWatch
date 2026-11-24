@@ -1,0 +1,42 @@
+[
+  {
+    "time_ns": 5890500,
+    "text": "BOOT product=LabWatch-OS-DIAG source=98c87c26e33f58c620af5adcaf4e7a330762e716b2ceae93af72c157dd6548f8 base=f196637d3d0a"
+  },
+  {
+    "time_ns": 1507534550,
+    "text": "DIAG source=98c87c26e33f58c620af5adcaf4e7a330762e716b2ceae93af72c157dd6548f8"
+  },
+  {
+    "time_ns": 1515398000,
+    "text": "DIAG start mode=8 tick_hz=1000 heap=5400"
+  },
+  {
+    "time_ns": 2005356175,
+    "text": "ISR_NOTIFY n=100"
+  },
+  {
+    "time_ns": 2009953825,
+    "text": "OS tick_hz=1000 heap_total=5400 heap_free=1896 heap_min=1896 switches=206 runtime_clock_resolution_us=1000 msp_used=800"
+  },
+  {
+    "time_ns": 2022074550,
+    "text": "TASK name=coord runtime_ms=4 total_ms=2004 free_min_words=82 priority=4 state=0"
+  },
+  {
+    "time_ns": 2030146175,
+    "text": "TASK name=front runtime_ms=100 total_ms=2004 free_min_words=228 priority=3 state=1"
+  },
+  {
+    "time_ns": 2038516775,
+    "text": "TASK name=IDLE runtime_ms=1897 total_ms=2004 free_min_words=52 priority=0 state=1"
+  },
+  {
+    "time_ns": 2046810450,
+    "text": "TASK name=journal runtime_ms=0 total_ms=2004 free_min_words=170 priority=1 state=3"
+  },
+  {
+    "time_ns": 2055181050,
+    "text": "DIAG done mode=8"
+  }
+]

@@ -1,0 +1,66 @@
+{
+  "date_utc": "2026-11-15T13:28:05.870705+00:00",
+  "mcu": "STM32C031C6",
+  "flash_code_capacity": 28672,
+  "reserved_journal": 4096,
+  "ram_capacity": 12288,
+  "candidates": [
+    {
+      "kernel": "V11.1.0",
+      "configuration": "full initial",
+      "flash": 31652,
+      "ram": 13088,
+      "evidence": "checks/freertos-build-03/output.log"
+    },
+    {
+      "kernel": "V11.1.0",
+      "configuration": "bounded queues; timestamp16ms; taskstacks320/224/320 words; runtime32; heap5400; product no unused mutex",
+      "flash": 31108,
+      "ram": 11776,
+      "evidence": "checks/freertos-memory-02/output.log"
+    },
+    {
+      "kernel": "V10.6.2",
+      "configuration": "same complete FR/interfaces/persistence; smaller classic kernel",
+      "flash": 30808,
+      "ram": 11776,
+      "evidence": "checks/freertos-memory-03-configfixed/output.log"
+    },
+    {
+      "kernel": "V10.6.2",
+      "configuration": "atomicHAL,float, full product",
+      "flash": 30608,
+      "ram": 11760,
+      "evidence": "checks/final-link-audit-atomic-clock/output.log"
+    },
+    {
+      "kernel": "V10.6.2",
+      "configuration": "integer/scheduler-guarded I2C,1000Hz",
+      "flash": 27000,
+      "ram": 11760,
+      "ELF": "6355906b2c5db3ea52194478de0d29488b1cafc36ee12f8cdf5042de6056fe56",
+      "runtime": "S1pass,S3stall15.8s"
+    },
+    {
+      "kernel": "V10.6.2",
+      "configuration": "selected complete product,100Hz",
+      "flash": 27032,
+      "ram": 11760,
+      "ELF": "3b4edc34714e89e44494c444bf6a1f16ba6bfb4a5c7fa53afe2c293318013041",
+      "evidence": "product-build-reproduction.json",
+      "runtime": "S1/S3/rehearsal verified; hour separately validated"
+    }
+  ],
+  "status": "verified",
+  "scope": "Selected complete100Hz image fits; runtime limits and FR failures remain separate",
+  "final_method_audit": {
+    "kernel": "V10.6.2",
+    "clock": "atomic HAL milliseconds, independent fine VCD",
+    "flash": 30608,
+    "ram": 11760,
+    "flash_overflow": 1936,
+    "evidence": "checks/final-link-audit-atomic-clock/output.log",
+    "reason": "required measurement-method correction after reusing the known mutable TIM3 epoch limitation; no further memory optimisation"
+  },
+  "updated_utc": "2026-11-17T20:56:41.324628+00:00"
+}

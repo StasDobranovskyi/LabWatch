@@ -1,0 +1,46 @@
+{
+  "scope": "independent native clock and GPIO over approximate UART HEALTH MCU bounds; UART TX not captured in sparse trace",
+  "vcd_sha256": "b1b961fd65a46e597e51a6b5776ff210e56d18eab02ad322ae9fd5cbd134323a",
+  "native_end_ns": 308327239400,
+  "health_bounds_mcu_ms": [
+    6014,
+    276017
+  ],
+  "health_interval_ms": 270003,
+  "clock_1hz_period_s": {
+    "n": 269,
+    "min": 1.0,
+    "avg": 1.0,
+    "max": 1.0
+  },
+  "clock_first_to_last_ms": 269000.0,
+  "rising_counts": {
+    "PIR": 9,
+    "IMU": 13501,
+    "STORE": 10,
+    "REACT": 18,
+    "ADC": 5401,
+    "CLOCK_1HZ": 270,
+    "UART_RX": 131,
+    "LED": 135
+  },
+  "pir_latency_us": {
+    "n": 9,
+    "min": 51.55,
+    "avg": 745.2972222222222,
+    "max": 1844.7
+  },
+  "imu_period_us": {
+    "n": 13500,
+    "min": 13444.25,
+    "avg": 19999.25427222222,
+    "max": 26691.8
+  },
+  "adc_period_us": {
+    "n": 5400,
+    "min": 41714.775,
+    "avg": 49999.4738287037,
+    "max": 58177.3
+  },
+  "independent_clock_valid": true
+}

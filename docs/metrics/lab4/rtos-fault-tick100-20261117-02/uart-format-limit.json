@@ -1,0 +1,42 @@
+{
+  "scope": "Native UART wire under graded overload; not application sequence rollback",
+  "EEVT_wire_lines": [
+    {
+      "time_ns": 98005903600,
+      "text": "EEVT seq=162 time_ms=97997 mode=idle src=CMD event=status level=INFO value=0 detail=500"
+    },
+    {
+      "time_ns": 110005990400,
+      "text": "EEVT seq=188 time_ms=109997 mode=idle src=CMD event=status level=INFO value=0 detail=500"
+    },
+    {
+      "time_ns": 115005990400,
+      "text": "EEVT seq=291 time_ms=114997 mode=idle src=CMD event=status level=INFO value=0 detail=500"
+    },
+    {
+      "time_ns": 117005990400,
+      "text": "EEVT seq=332 time_ms=116997 mode=idle src=CMD event=status level=INFO value=0 detail=500"
+    },
+    {
+      "time_ns": 134005990400,
+      "text": "EEVT seq=559 time_ms=133997 mode=idle src=CMD event=command_error level=ERROR value=0 detail=0"
+    },
+    {
+      "time_ns": 135005990400,
+      "text": "EEVT seq=600 time_ms=134997 mode=idle src=CMD event=command_error level=ERROR value=0 detail=0"
+    },
+    {
+      "time_ns": 136017952275,
+      "text": "EEVT seq=641 time_ms=135997 mode=idle src=GPIO event=operator_motion level=INFO value=1 detail=0"
+    },
+    {
+      "time_ns": 139005990400,
+      "text": "EEVT seq=760 time_ms=138997 mode=idle src=CMD event=command_error level=ERROR value=0 detail=0"
+    }
+  ],
+  "raw_confirms_prefix": true,
+  "sequence_gap_tuple_meaning": "analyze_short reports(nextseq,previousseq), not backwards order",
+  "first_bad_prefix_wire_ms": 98005.9036,
+  "data_integrity_limit": "At10/s grade one status event not recognized; zero ring/ORE counters do not prove wire-line integrity",
+  "cause": "not established; retain measured load boundary, no claim of lossless10/s"
+}

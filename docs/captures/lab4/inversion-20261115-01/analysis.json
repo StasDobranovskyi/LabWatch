@@ -1,0 +1,557 @@
+{
+  "vcd_sha256": "1a928f26d614880fc7a917c5401872ecd5029223029bd0669c04530d8e06bcb6",
+  "capture_end_ns": 128516582975,
+  "window_start_ns": 1507893800,
+  "window_end_ns": 35467032500,
+  "uart_lines": 70,
+  "uart_bad_stop_bits": 0,
+  "collector_lines_found_on_wire": 70,
+  "collector_nonempty_lines": 70,
+  "tick_width_us": {
+    "n": 33960,
+    "min": 9.925,
+    "avg": 15.291826413427561,
+    "max": 47.45
+  },
+  "tick_period_us": {
+    "n": 33959,
+    "min": 958.525,
+    "avg": 999.9793361111929,
+    "max": 1041.45
+  },
+  "tick_pin_fraction": 0.015292214257483509,
+  "task_pin_shares": {
+    "0": 0.3209201909175629,
+    "1": 0.0005854432933541981,
+    "2": 0.28223344854738613,
+    "3": 0.3962609172416967
+  },
+  "task_pin_scope": "0=IDLE/coord/other;1=front;2=sensor;3=journal; includes IRQ and kernel between hooks",
+  "clock_resolution_note": "HAL-based UART times quantised 1 ms or 10 ms; native VCD is primary fine timing",
+  "inversion": [
+    {
+      "kind": "mutex",
+      "n": 0,
+      "hal_wait_us": 225000,
+      "wire_wait_us": 225465.75,
+      "request_trace_ns": 1508719075,
+      "acquired_trace_ns": 1734184825
+    },
+    {
+      "kind": "mutex",
+      "n": 1,
+      "hal_wait_us": 225000,
+      "wire_wait_us": 224511.85,
+      "request_trace_ns": 2074271450,
+      "acquired_trace_ns": 2298783300
+    },
+    {
+      "kind": "mutex",
+      "n": 2,
+      "hal_wait_us": 225000,
+      "wire_wait_us": 224511.625,
+      "request_trace_ns": 2639259675,
+      "acquired_trace_ns": 2863771300
+    },
+    {
+      "kind": "mutex",
+      "n": 3,
+      "hal_wait_us": 225000,
+      "wire_wait_us": 224511.625,
+      "request_trace_ns": 3204247900,
+      "acquired_trace_ns": 3428759525
+    },
+    {
+      "kind": "mutex",
+      "n": 4,
+      "hal_wait_us": 225000,
+      "wire_wait_us": 224512.125,
+      "request_trace_ns": 3769191875,
+      "acquired_trace_ns": 3993704000
+    },
+    {
+      "kind": "mutex",
+      "n": 5,
+      "hal_wait_us": 225000,
+      "wire_wait_us": 224511.85,
+      "request_trace_ns": 4334224375,
+      "acquired_trace_ns": 4558736225
+    },
+    {
+      "kind": "mutex",
+      "n": 6,
+      "hal_wait_us": 225000,
+      "wire_wait_us": 224511.35,
+      "request_trace_ns": 4899212600,
+      "acquired_trace_ns": 5123723950
+    },
+    {
+      "kind": "mutex",
+      "n": 7,
+      "hal_wait_us": 225000,
+      "wire_wait_us": 224511.85,
+      "request_trace_ns": 5464200825,
+      "acquired_trace_ns": 5688712675
+    },
+    {
+      "kind": "mutex",
+      "n": 8,
+      "hal_wait_us": 225000,
+      "wire_wait_us": 224512.125,
+      "request_trace_ns": 6029144800,
+      "acquired_trace_ns": 6253656925
+    },
+    {
+      "kind": "mutex",
+      "n": 9,
+      "hal_wait_us": 225000,
+      "wire_wait_us": 224511.375,
+      "request_trace_ns": 6594177275,
+      "acquired_trace_ns": 6818688650
+    },
+    {
+      "kind": "mutex",
+      "n": 10,
+      "hal_wait_us": 225000,
+      "wire_wait_us": 224511.625,
+      "request_trace_ns": 7159165500,
+      "acquired_trace_ns": 7383677125
+    },
+    {
+      "kind": "mutex",
+      "n": 11,
+      "hal_wait_us": 225000,
+      "wire_wait_us": 224530.85,
+      "request_trace_ns": 7724167750,
+      "acquired_trace_ns": 7948698600
+    },
+    {
+      "kind": "mutex",
+      "n": 12,
+      "hal_wait_us": 225000,
+      "wire_wait_us": 224530.6,
+      "request_trace_ns": 8289155975,
+      "acquired_trace_ns": 8513686575
+    },
+    {
+      "kind": "mutex",
+      "n": 13,
+      "hal_wait_us": 225000,
+      "wire_wait_us": 224530.85,
+      "request_trace_ns": 8854144200,
+      "acquired_trace_ns": 9078675050
+    },
+    {
+      "kind": "mutex",
+      "n": 14,
+      "hal_wait_us": 225000,
+      "wire_wait_us": 224530.875,
+      "request_trace_ns": 9419132425,
+      "acquired_trace_ns": 9643663300
+    },
+    {
+      "kind": "mutex",
+      "n": 15,
+      "hal_wait_us": 225000,
+      "wire_wait_us": 224530.625,
+      "request_trace_ns": 9984120650,
+      "acquired_trace_ns": 10208651275
+    },
+    {
+      "kind": "mutex",
+      "n": 16,
+      "hal_wait_us": 225000,
+      "wire_wait_us": 224530.875,
+      "request_trace_ns": 10549108875,
+      "acquired_trace_ns": 10773639750
+    },
+    {
+      "kind": "mutex",
+      "n": 17,
+      "hal_wait_us": 225000,
+      "wire_wait_us": 224530.85,
+      "request_trace_ns": 11114097125,
+      "acquired_trace_ns": 11338627975
+    },
+    {
+      "kind": "mutex",
+      "n": 18,
+      "hal_wait_us": 225000,
+      "wire_wait_us": 224530.6,
+      "request_trace_ns": 11679085350,
+      "acquired_trace_ns": 11903615950
+    },
+    {
+      "kind": "mutex",
+      "n": 19,
+      "hal_wait_us": 225000,
+      "wire_wait_us": 224530.85,
+      "request_trace_ns": 12244073575,
+      "acquired_trace_ns": 12468604425
+    },
+    {
+      "kind": "mutex",
+      "n": 20,
+      "hal_wait_us": 225000,
+      "wire_wait_us": 224530.875,
+      "request_trace_ns": 12809061800,
+      "acquired_trace_ns": 13033592675
+    },
+    {
+      "kind": "mutex",
+      "n": 21,
+      "hal_wait_us": 225000,
+      "wire_wait_us": 224531.125,
+      "request_trace_ns": 13374059025,
+      "acquired_trace_ns": 13598590150
+    },
+    {
+      "kind": "mutex",
+      "n": 22,
+      "hal_wait_us": 225000,
+      "wire_wait_us": 224531.125,
+      "request_trace_ns": 13939047250,
+      "acquired_trace_ns": 14163578375
+    },
+    {
+      "kind": "mutex",
+      "n": 23,
+      "hal_wait_us": 225000,
+      "wire_wait_us": 224531.1,
+      "request_trace_ns": 14504035500,
+      "acquired_trace_ns": 14728566600
+    },
+    {
+      "kind": "mutex",
+      "n": 24,
+      "hal_wait_us": 225000,
+      "wire_wait_us": 224531.1,
+      "request_trace_ns": 15069023725,
+      "acquired_trace_ns": 15293554825
+    },
+    {
+      "kind": "mutex",
+      "n": 25,
+      "hal_wait_us": 225000,
+      "wire_wait_us": 224531.1,
+      "request_trace_ns": 15634011950,
+      "acquired_trace_ns": 15858543050
+    },
+    {
+      "kind": "mutex",
+      "n": 26,
+      "hal_wait_us": 225000,
+      "wire_wait_us": 224531.125,
+      "request_trace_ns": 16199000175,
+      "acquired_trace_ns": 16423531300
+    },
+    {
+      "kind": "mutex",
+      "n": 27,
+      "hal_wait_us": 225000,
+      "wire_wait_us": 224531.125,
+      "request_trace_ns": 16763988400,
+      "acquired_trace_ns": 16988519525
+    },
+    {
+      "kind": "mutex",
+      "n": 28,
+      "hal_wait_us": 225000,
+      "wire_wait_us": 224531.125,
+      "request_trace_ns": 17328976625,
+      "acquired_trace_ns": 17553507750
+    },
+    {
+      "kind": "mutex",
+      "n": 29,
+      "hal_wait_us": 225000,
+      "wire_wait_us": 224530.85,
+      "request_trace_ns": 17893964875,
+      "acquired_trace_ns": 18118495725
+    },
+    {
+      "kind": "binary",
+      "n": 0,
+      "hal_wait_us": 384000,
+      "wire_wait_us": 384006.3,
+      "request_trace_ns": 18458952600,
+      "acquired_trace_ns": 18842958900
+    },
+    {
+      "kind": "binary",
+      "n": 1,
+      "hal_wait_us": 384000,
+      "wire_wait_us": 384039.15,
+      "request_trace_ns": 19023907475,
+      "acquired_trace_ns": 19407946625
+    },
+    {
+      "kind": "binary",
+      "n": 2,
+      "hal_wait_us": 384000,
+      "wire_wait_us": 384039.15,
+      "request_trace_ns": 19588895700,
+      "acquired_trace_ns": 19972934850
+    },
+    {
+      "kind": "binary",
+      "n": 3,
+      "hal_wait_us": 384000,
+      "wire_wait_us": 384039.15,
+      "request_trace_ns": 20153883925,
+      "acquired_trace_ns": 20537923075
+    },
+    {
+      "kind": "binary",
+      "n": 4,
+      "hal_wait_us": 384000,
+      "wire_wait_us": 384039.4,
+      "request_trace_ns": 20718872150,
+      "acquired_trace_ns": 21102911550
+    },
+    {
+      "kind": "binary",
+      "n": 5,
+      "hal_wait_us": 384000,
+      "wire_wait_us": 384039.15,
+      "request_trace_ns": 21283860400,
+      "acquired_trace_ns": 21667899550
+    },
+    {
+      "kind": "binary",
+      "n": 6,
+      "hal_wait_us": 384000,
+      "wire_wait_us": 384039.15,
+      "request_trace_ns": 21848848625,
+      "acquired_trace_ns": 22232887775
+    },
+    {
+      "kind": "binary",
+      "n": 7,
+      "hal_wait_us": 384000,
+      "wire_wait_us": 384039.65,
+      "request_trace_ns": 22413836850,
+      "acquired_trace_ns": 22797876500
+    },
+    {
+      "kind": "binary",
+      "n": 8,
+      "hal_wait_us": 384000,
+      "wire_wait_us": 384039.65,
+      "request_trace_ns": 22978825075,
+      "acquired_trace_ns": 23362864725
+    },
+    {
+      "kind": "binary",
+      "n": 9,
+      "hal_wait_us": 384000,
+      "wire_wait_us": 384039.65,
+      "request_trace_ns": 23543813300,
+      "acquired_trace_ns": 23927852950
+    },
+    {
+      "kind": "binary",
+      "n": 10,
+      "hal_wait_us": 384000,
+      "wire_wait_us": 384039.9,
+      "request_trace_ns": 24108801525,
+      "acquired_trace_ns": 24492841425
+    },
+    {
+      "kind": "binary",
+      "n": 11,
+      "hal_wait_us": 384000,
+      "wire_wait_us": 384026.4,
+      "request_trace_ns": 24673803775,
+      "acquired_trace_ns": 25057830175
+    },
+    {
+      "kind": "binary",
+      "n": 12,
+      "hal_wait_us": 384000,
+      "wire_wait_us": 384026.4,
+      "request_trace_ns": 25238792000,
+      "acquired_trace_ns": 25622818400
+    },
+    {
+      "kind": "binary",
+      "n": 13,
+      "hal_wait_us": 384000,
+      "wire_wait_us": 384026.65,
+      "request_trace_ns": 25803780225,
+      "acquired_trace_ns": 26187806875
+    },
+    {
+      "kind": "binary",
+      "n": 14,
+      "hal_wait_us": 384000,
+      "wire_wait_us": 384061.65,
+      "request_trace_ns": 26368732200,
+      "acquired_trace_ns": 26752793850
+    },
+    {
+      "kind": "binary",
+      "n": 15,
+      "hal_wait_us": 384000,
+      "wire_wait_us": 384026.15,
+      "request_trace_ns": 26933756675,
+      "acquired_trace_ns": 27317782825
+    },
+    {
+      "kind": "binary",
+      "n": 16,
+      "hal_wait_us": 384000,
+      "wire_wait_us": 384026.4,
+      "request_trace_ns": 27498744900,
+      "acquired_trace_ns": 27882771300
+    },
+    {
+      "kind": "binary",
+      "n": 17,
+      "hal_wait_us": 384000,
+      "wire_wait_us": 384026.65,
+      "request_trace_ns": 28063733150,
+      "acquired_trace_ns": 28447759800
+    },
+    {
+      "kind": "binary",
+      "n": 18,
+      "hal_wait_us": 383000,
+      "wire_wait_us": 383070.425,
+      "request_trace_ns": 28628677125,
+      "acquired_trace_ns": 29011747550
+    },
+    {
+      "kind": "binary",
+      "n": 19,
+      "hal_wait_us": 384000,
+      "wire_wait_us": 384012.65,
+      "request_trace_ns": 29192723125,
+      "acquired_trace_ns": 29576735775
+    },
+    {
+      "kind": "binary",
+      "n": 20,
+      "hal_wait_us": 384000,
+      "wire_wait_us": 384026.4,
+      "request_trace_ns": 29757697850,
+      "acquired_trace_ns": 30141724250
+    },
+    {
+      "kind": "binary",
+      "n": 21,
+      "hal_wait_us": 384000,
+      "wire_wait_us": 384016.9,
+      "request_trace_ns": 30322695075,
+      "acquired_trace_ns": 30706711975
+    },
+    {
+      "kind": "binary",
+      "n": 22,
+      "hal_wait_us": 384000,
+      "wire_wait_us": 384061.9,
+      "request_trace_ns": 30887639050,
+      "acquired_trace_ns": 31271700950
+    },
+    {
+      "kind": "binary",
+      "n": 23,
+      "hal_wait_us": 384000,
+      "wire_wait_us": 384016.9,
+      "request_trace_ns": 31452671525,
+      "acquired_trace_ns": 31836688425
+    },
+    {
+      "kind": "binary",
+      "n": 24,
+      "hal_wait_us": 384000,
+      "wire_wait_us": 384016.65,
+      "request_trace_ns": 32017659775,
+      "acquired_trace_ns": 32401676425
+    },
+    {
+      "kind": "binary",
+      "n": 25,
+      "hal_wait_us": 384000,
+      "wire_wait_us": 384016.9,
+      "request_trace_ns": 32582648000,
+      "acquired_trace_ns": 32966664900
+    },
+    {
+      "kind": "binary",
+      "n": 26,
+      "hal_wait_us": 384000,
+      "wire_wait_us": 384060.9,
+      "request_trace_ns": 33147591975,
+      "acquired_trace_ns": 33531652875
+    },
+    {
+      "kind": "binary",
+      "n": 27,
+      "hal_wait_us": 384000,
+      "wire_wait_us": 384017.15,
+      "request_trace_ns": 33712624450,
+      "acquired_trace_ns": 34096641600
+    },
+    {
+      "kind": "binary",
+      "n": 28,
+      "hal_wait_us": 384000,
+      "wire_wait_us": 384016.9,
+      "request_trace_ns": 34277612675,
+      "acquired_trace_ns": 34661629575
+    },
+    {
+      "kind": "binary",
+      "n": 29,
+      "hal_wait_us": 384000,
+      "wire_wait_us": 384016.9,
+      "request_trace_ns": 34842600900,
+      "acquired_trace_ns": 35226617800
+    }
+  ],
+  "inversion_pairing": {
+    "admitted_trials": 60,
+    "high_activations": 180,
+    "three_activations_per_trial": true,
+    "method": "ordered request/acquired/post-notify trace activations; source banner to done wire window"
+  },
+  "inversion_summary": {
+    "mutex": {
+      "hal_us": {
+        "n": 30,
+        "min": 225000,
+        "avg": 225000,
+        "max": 225000
+      },
+      "wire_us": {
+        "n": 30,
+        "min": 224511.35,
+        "avg": 224555.6925,
+        "max": 225465.75
+      }
+    },
+    "binary": {
+      "hal_us": {
+        "n": 30,
+        "min": 383000,
+        "avg": 383966.6666666667,
+        "max": 384000
+      },
+      "wire_us": {
+        "n": 30,
+        "min": 383070.425,
+        "avg": 383999.0391666667,
+        "max": 384061.9
+      }
+    }
+  },
+  "notify_wire_us": {
+    "n": 0
+  },
+  "periodic_wire_interval_us": {
+    "n": 0
+  },
+  "native_stop_export_verified": true,
+  "raw_uart_matches_wire": true
+}

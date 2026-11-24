@@ -1,0 +1,123 @@
+[
+  {
+    "seq": "1",
+    "time_ms": "15",
+    "mode": "idle",
+    "src": "SYS",
+    "event": "boot",
+    "level": "INFO",
+    "value": "1",
+    "detail": "0",
+    "wire_ns": 39208700
+  },
+  {
+    "seq": "2",
+    "time_ms": "27",
+    "mode": "idle",
+    "src": "CAL",
+    "event": "calibration_required",
+    "level": "INFO",
+    "value": "0",
+    "detail": "0",
+    "wire_ns": 95105150
+  },
+  {
+    "seq": "3",
+    "time_ms": "1497",
+    "mode": "work",
+    "src": "CMD",
+    "event": "mode_change",
+    "level": "INFO",
+    "value": "0",
+    "detail": "1",
+    "wire_ns": 1503243025
+  },
+  {
+    "seq": "4",
+    "time_ms": "1497",
+    "mode": "work",
+    "src": "CAL",
+    "event": "calibration_required",
+    "level": "INFO",
+    "value": "1",
+    "detail": "0",
+    "wire_ns": 1512047050
+  },
+  {
+    "seq": "5",
+    "time_ms": "1997",
+    "mode": "work",
+    "src": "CAL",
+    "event": "calibrating",
+    "level": "INFO",
+    "value": "1",
+    "detail": "0",
+    "wire_ns": 2003235350
+  },
+  {
+    "seq": "6",
+    "time_ms": "11977",
+    "mode": "work",
+    "src": "CAL",
+    "event": "calibration_ready",
+    "level": "INFO",
+    "value": "300",
+    "detail": "1",
+    "wire_ns": 11985646950
+  },
+  {
+    "seq": "7",
+    "time_ms": "31997",
+    "mode": "work",
+    "src": "GPIO",
+    "event": "operator_motion",
+    "level": "INFO",
+    "value": "1",
+    "detail": "0",
+    "wire_ns": 32003095150
+  },
+  {
+    "seq": "8",
+    "time_ms": "31997",
+    "mode": "work",
+    "src": "IMU",
+    "event": "shock_candidate",
+    "level": "ALARM",
+    "value": "1599",
+    "detail": "1100",
+    "wire_ns": 32012495675
+  },
+  {
+    "seq": "9",
+    "time_ms": "32317",
+    "mode": "work",
+    "src": "ADC",
+    "event": "light_change",
+    "level": "ALARM",
+    "value": "2200",
+    "detail": "1200",
+    "wire_ns": 32326512500
+  },
+  {
+    "seq": "10",
+    "time_ms": "32497",
+    "mode": "work",
+    "src": "IMU",
+    "event": "instrument_motion",
+    "level": "ALARM",
+    "value": "1599",
+    "detail": "500",
+    "wire_ns": 32505966375
+  },
+  {
+    "seq": "11",
+    "time_ms": "34167",
+    "mode": "work",
+    "src": "ADC",
+    "event": "light_normal",
+    "level": "INFO",
+    "value": "1240",
+    "detail": "240",
+    "wire_ns": 34173643750
+  }
+]

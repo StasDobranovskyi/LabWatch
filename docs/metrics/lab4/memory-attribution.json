@@ -1,0 +1,217 @@
+{
+  "scope": "Selected linked complete product100Hz; ARM map plus native S3 runtime",
+  "map_sha256": "2a7d36f7d718995fc81c1f8b8dabd5b723088e2846613bb20544cc9c69dca5d1",
+  "static_data": 120,
+  "bss": 10104,
+  "c_heap_reserve": 256,
+  "MSP_reserve": 1280,
+  "total_reserved_ram": 11760,
+  "os_heap_reserved": 5400,
+  "dynamic_task_stack_requests_inside_os_heap": {
+    "front": 1280,
+    "sensor": 896,
+    "journal": 1280,
+    "idle": 256
+  },
+  "queue_payload_requested_inside_os_heap": {
+    "journal": 448,
+    "sensor": 144
+  },
+  "nested_allocation_note": "Task stacks, TCBs, queue controls/payload and allocation headers are allocated inside ucHeap, never add to 5400 again. Payload sizeof derives ARM ABI field layout.",
+  "flash_attribution": "LTO merged code prevents exclusive object-level kernel split. Named kernel code lower bound3824B; total growth2244B over observedLab3 includes app+kernel+library changes.",
+  "runtime": {
+    "heap_free_min": 648,
+    "heap_used_peak": 4752,
+    "task_free_words": {
+      "front": 50,
+      "sensor": 132,
+      "journal": 82,
+      "IDLE": 52
+    },
+    "MSP_used_bytes": 928,
+    "MSP_reserved": 1280,
+    "source": "runs/rtos-S3-tick100-20261117-01/native-uart.json"
+  },
+  "kernel_flash_named_lower_bound": {
+    "method": "Unique nm text-symbol addresses with identifiable FreeRTOS task/queue/list/heap/port names; excludes inlined merged LTO routines; lower bound only",
+    "ELF": "3b4edc34714e89e44494c444bf6a1f16ba6bfb4a5c7fa53afe2c293318013041",
+    "lower_bound_bytes": 3824,
+    "symbols": [
+      {
+        "symbol": "SVC_Handler",
+        "address": "08005ddc",
+        "bytes": 2
+      },
+      {
+        "symbol": "vClearInterruptMaskFromISR",
+        "address": "08005e44",
+        "bytes": 6
+      },
+      {
+        "symbol": "ulSetInterruptMaskFromISR",
+        "address": "08005e3c",
+        "bytes": 8
+      },
+      {
+        "symbol": "vTaskSuspendAll",
+        "address": "08000b54",
+        "bytes": 16
+      },
+      {
+        "symbol": "prvIdleTask",
+        "address": "08001770",
+        "bytes": 20
+      },
+      {
+        "symbol": "vPortEnterCritical",
+        "address": "08005df8",
+        "bytes": 24
+      },
+      {
+        "symbol": "vPortYield",
+        "address": "08005de0",
+        "bytes": 24
+      },
+      {
+        "symbol": "prvResetNextTaskUnblockTime",
+        "address": "08000c24",
+        "bytes": 28
+      },
+      {
+        "symbol": "vTaskPlaceOnEventList",
+        "address": "08000d1c",
+        "bytes": 28
+      },
+      {
+        "symbol": "pxPortInitialiseStack",
+        "address": "08005dbc",
+        "bytes": 32
+      },
+      {
+        "symbol": "xTaskGetSchedulerState",
+        "address": "08000c40",
+        "bytes": 32
+      },
+      {
+        "symbol": "lw_kernel_tick",
+        "address": "08005e94",
+        "bytes": 36
+      },
+      {
+        "symbol": "prvCopyDataFromQueue",
+        "address": "080018dc",
+        "bytes": 36
+      },
+      {
+        "symbol": "prvTaskExitError",
+        "address": "08005d94",
+        "bytes": 40
+      },
+      {
+        "symbol": "vPortSetupTimerInterrupt",
+        "address": "08005eb8",
+        "bytes": 40
+      },
+      {
+        "symbol": "vPortExitCritical",
+        "address": "08005e10",
+        "bytes": 44
+      },
+      {
+        "symbol": "vListInsert",
+        "address": "08000c60",
+        "bytes": 46
+      },
+      {
+        "symbol": "vPortStartFirstTask",
+        "address": "08005d60",
+        "bytes": 52
+      },
+      {
+        "symbol": "xPortStartScheduler",
+        "address": "08005ee0",
+        "bytes": 60
+      },
+      {
+        "symbol": "PendSV_Handler",
+        "address": "08005e50",
+        "bytes": 68
+      },
+      {
+        "symbol": "prvInsertBlockIntoFreeList",
+        "address": "08000d38",
+        "bytes": 68
+      },
+      {
+        "symbol": "xTaskCheckForTimeOut",
+        "address": "080016a0",
+        "bytes": 88
+      },
+      {
+        "symbol": "xTaskDelayUntil.isra.0",
+        "address": "08004598",
+        "bytes": 92
+      },
+      {
+        "symbol": "prvUnlockQueue",
+        "address": "080016f8",
+        "bytes": 120
+      },
+      {
+        "symbol": "prvAddCurrentTaskToDelayedList",
+        "address": "08000c8e",
+        "bytes": 142
+      },
+      {
+        "symbol": "xQueueGenericReset.constprop.0.isra.0",
+        "address": "08001784",
+        "bytes": 148
+      },
+      {
+        "symbol": "xTaskRemoveFromEventList",
+        "address": "08000b64",
+        "bytes": 192
+      },
+      {
+        "symbol": "vTaskSwitchContext",
+        "address": "08004a6c",
+        "bytes": 200
+      },
+      {
+        "symbol": "prvListTasksWithinSingleList",
+        "address": "08002bb0",
+        "bytes": 204
+      },
+      {
+        "symbol": "xTaskResumeAll",
+        "address": "08002954",
+        "bytes": 260
+      },
+      {
+        "symbol": "pvPortMalloc",
+        "address": "08002c7c",
+        "bytes": 268
+      },
+      {
+        "symbol": "xQueueReceive.constprop.0",
+        "address": "08002fe0",
+        "bytes": 292
+      },
+      {
+        "symbol": "xTaskIncrementTick",
+        "address": "0800281c",
+        "bytes": 312
+      },
+      {
+        "symbol": "xQueueGenericSend.constprop.0",
+        "address": "08002d88",
+        "bytes": 316
+      },
+      {
+        "symbol": "xTaskCreate.constprop.0",
+        "address": "080043b8",
+        "bytes": 480
+      }
+    ]
+  }
+}

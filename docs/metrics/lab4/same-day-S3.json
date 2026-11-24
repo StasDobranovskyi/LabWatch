@@ -1,0 +1,142 @@
+{
+  "scenario": "S3",
+  "window_native_ms": [
+    20000,
+    185000
+  ],
+  "fixture_sha256": {
+    "diagram.json": "72b8334dd28db49da730aec3b7997d277179cff6ee07cfcd194c812747ba67df",
+    "labwatch-input.c": "e61c0c9b09e6e2f01e43da2f7eb5d7eceff97661e67b40be54808c14eb187a03",
+    "labwatch-input.chip.wasm": "f5c81691482116f431c8fb2e8f17164f6e71085acd28726ec82f4c362a27225d"
+  },
+  "superloop": {
+    "run": "observed-S3-20261124-pair-01",
+    "local_date": "2026-11-24",
+    "elf": "68ad56f961cc61401d4180da4f38c57bb263e9e41d264d67172b24f194466a10",
+    "uart": "9bfd839dce8a855e3c7ddb98d87108f56c875184b487bb758adf1e3b97181c8a",
+    "vcd": "b0b3eca096f44c42dc731ab843d5349388d106169da3c0530a6c322c1915582c",
+    "IMU": {
+      "releases": 8250,
+      "period_us": {
+        "n": 8249,
+        "min": 11306.375,
+        "avg": 19999.585846769307,
+        "max": 28724.625
+      },
+      "jitter_us": {
+        "n": 8249,
+        "min": -8693.625,
+        "avg": -0.41415323069464866,
+        "max": 8724.625
+      },
+      "pulse_width_us": {
+        "n": 8250,
+        "min": 2566.075,
+        "avg": 2755.144627272727,
+        "max": 4001.975
+      }
+    },
+    "ADC": {
+      "releases": 3300,
+      "period_us": {
+        "n": 3299,
+        "min": 37298.575,
+        "avg": 49997.78653379812,
+        "max": 62734.35
+      },
+      "jitter_us": {
+        "n": 3299,
+        "min": -12701.425000000003,
+        "avg": -2.21346620187937,
+        "max": 12734.349999999999
+      },
+      "pulse_width_us": {
+        "n": 3300,
+        "min": 51.325,
+        "avg": 58.657848484848486,
+        "max": 116.8
+      }
+    },
+    "PIR": {
+      "inputs": 825,
+      "latency_us": {
+        "n": 825,
+        "min": 15.55,
+        "avg": 532.9069696969697,
+        "max": 2894.05
+      }
+    }
+  },
+  "freertos": {
+    "run": "rtos-S3-io-tick100-bitmap-20261124-01",
+    "local_date": "2026-11-24",
+    "elf": "b55d5d2d3a095f7b82251aaae4c6bb1059a700b99860b4b38915caf307633a93",
+    "uart": "420c1cd3c87b0a7726f3f816c44c48c35220dfa48950ddfde4b859a26f5cf52b",
+    "vcd": "53c82b155cb1662eb2e4b2f3cd135cf68f720de11f8a099c692af3a5acbea5bd",
+    "IMU": {
+      "releases": 8250,
+      "period_us": {
+        "n": 8249,
+        "min": 14152.35,
+        "avg": 19999.831043156748,
+        "max": 25045.075
+      },
+      "jitter_us": {
+        "n": 8249,
+        "min": -5847.65,
+        "avg": -0.16895684325327573,
+        "max": 5045.075000000001
+      },
+      "pulse_width_us": {
+        "n": 8250,
+        "min": 2604.0,
+        "avg": 2805.8353333333334,
+        "max": 4028.725
+      }
+    },
+    "ADC": {
+      "releases": 3300,
+      "period_us": {
+        "n": 3299,
+        "min": 41136.225,
+        "avg": 49997.29944680206,
+        "max": 58910.725
+      },
+      "jitter_us": {
+        "n": 3299,
+        "min": -8863.775000000001,
+        "avg": -2.7005531979388158,
+        "max": 8910.724999999999
+      },
+      "pulse_width_us": {
+        "n": 3300,
+        "min": 48.275,
+        "avg": 53.10609848484849,
+        "max": 116.05
+      }
+    },
+    "PIR": {
+      "inputs": 825,
+      "latency_us": {
+        "n": 825,
+        "min": 2006.575,
+        "avg": 2191.980303030303,
+        "max": 2562.9
+      }
+    }
+  },
+  "differences": {
+    "IMU_jitter_us_max": {
+      "delta": -3679.5499999999993,
+      "delta_percent": -42.17430548590913
+    },
+    "ADC_jitter_us_max": {
+      "delta": -3823.625,
+      "delta_percent": -30.02607121682693
+    },
+    "PIR_latency_us_max": {
+      "delta": -331.1500000000001,
+      "delta_percent": -11.442442252207117
+    }
+  }
+}

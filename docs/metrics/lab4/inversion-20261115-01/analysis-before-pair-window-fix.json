@@ -1,0 +1,429 @@
+{
+  "vcd_sha256": "1a928f26d614880fc7a917c5401872ecd5029223029bd0669c04530d8e06bcb6",
+  "capture_end_ns": 128516582975,
+  "window_start_ns": 1515721250,
+  "window_end_ns": 35467032500,
+  "uart_lines": 70,
+  "uart_bad_stop_bits": 1,
+  "collector_lines_found_on_wire": 70,
+  "collector_nonempty_lines": 70,
+  "tick_width_us": {
+    "n": 33952,
+    "min": 9.925,
+    "avg": 15.291957027568332,
+    "max": 47.45
+  },
+  "tick_period_us": {
+    "n": 33951,
+    "min": 958.525,
+    "avg": 999.9793363965715,
+    "max": 1041.45
+  },
+  "tick_pin_fraction": 0.015292267246379181,
+  "task_pin_shares": {
+    "0": 0.3209724985216882,
+    "1": 0.0005799415184590257,
+    "2": 0.28229851726271693,
+    "3": 0.3961490426971359
+  },
+  "task_pin_scope": "0=IDLE/coord/other;1=front;2=sensor;3=journal; includes IRQ and kernel between hooks",
+  "clock_resolution_note": "HAL-based UART times quantised 1 ms or 10 ms; native VCD is primary fine timing",
+  "inversion": [
+    {
+      "kind": "mutex",
+      "n": 0,
+      "hal_wait_us": 225000,
+      "high_segments": 2,
+      "wire_wait_us": 144.5
+    },
+    {
+      "kind": "mutex",
+      "n": 1,
+      "hal_wait_us": 225000,
+      "high_segments": 3
+    },
+    {
+      "kind": "mutex",
+      "n": 2,
+      "hal_wait_us": 225000,
+      "high_segments": 3
+    },
+    {
+      "kind": "mutex",
+      "n": 3,
+      "hal_wait_us": 225000,
+      "high_segments": 3
+    },
+    {
+      "kind": "mutex",
+      "n": 4,
+      "hal_wait_us": 225000,
+      "high_segments": 3
+    },
+    {
+      "kind": "mutex",
+      "n": 5,
+      "hal_wait_us": 225000,
+      "high_segments": 3
+    },
+    {
+      "kind": "mutex",
+      "n": 6,
+      "hal_wait_us": 225000,
+      "high_segments": 3
+    },
+    {
+      "kind": "mutex",
+      "n": 7,
+      "hal_wait_us": 225000,
+      "high_segments": 3
+    },
+    {
+      "kind": "mutex",
+      "n": 8,
+      "hal_wait_us": 225000,
+      "high_segments": 3
+    },
+    {
+      "kind": "mutex",
+      "n": 9,
+      "hal_wait_us": 225000,
+      "high_segments": 3
+    },
+    {
+      "kind": "mutex",
+      "n": 10,
+      "hal_wait_us": 225000,
+      "high_segments": 3
+    },
+    {
+      "kind": "mutex",
+      "n": 11,
+      "hal_wait_us": 225000,
+      "high_segments": 3
+    },
+    {
+      "kind": "mutex",
+      "n": 12,
+      "hal_wait_us": 225000,
+      "high_segments": 3
+    },
+    {
+      "kind": "mutex",
+      "n": 13,
+      "hal_wait_us": 225000,
+      "high_segments": 3
+    },
+    {
+      "kind": "mutex",
+      "n": 14,
+      "hal_wait_us": 225000,
+      "high_segments": 3
+    },
+    {
+      "kind": "mutex",
+      "n": 15,
+      "hal_wait_us": 225000,
+      "high_segments": 3
+    },
+    {
+      "kind": "mutex",
+      "n": 16,
+      "hal_wait_us": 225000,
+      "high_segments": 3
+    },
+    {
+      "kind": "mutex",
+      "n": 17,
+      "hal_wait_us": 225000,
+      "high_segments": 3
+    },
+    {
+      "kind": "mutex",
+      "n": 18,
+      "hal_wait_us": 225000,
+      "high_segments": 3
+    },
+    {
+      "kind": "mutex",
+      "n": 19,
+      "hal_wait_us": 225000,
+      "high_segments": 3
+    },
+    {
+      "kind": "mutex",
+      "n": 20,
+      "hal_wait_us": 225000,
+      "high_segments": 3
+    },
+    {
+      "kind": "mutex",
+      "n": 21,
+      "hal_wait_us": 225000,
+      "high_segments": 3
+    },
+    {
+      "kind": "mutex",
+      "n": 22,
+      "hal_wait_us": 225000,
+      "high_segments": 3
+    },
+    {
+      "kind": "mutex",
+      "n": 23,
+      "hal_wait_us": 225000,
+      "high_segments": 3
+    },
+    {
+      "kind": "mutex",
+      "n": 24,
+      "hal_wait_us": 225000,
+      "high_segments": 3
+    },
+    {
+      "kind": "mutex",
+      "n": 25,
+      "hal_wait_us": 225000,
+      "high_segments": 3
+    },
+    {
+      "kind": "mutex",
+      "n": 26,
+      "hal_wait_us": 225000,
+      "high_segments": 3
+    },
+    {
+      "kind": "mutex",
+      "n": 27,
+      "hal_wait_us": 225000,
+      "high_segments": 3
+    },
+    {
+      "kind": "mutex",
+      "n": 28,
+      "hal_wait_us": 225000,
+      "high_segments": 3
+    },
+    {
+      "kind": "mutex",
+      "n": 29,
+      "hal_wait_us": 225000,
+      "high_segments": 3
+    },
+    {
+      "kind": "binary",
+      "n": 0,
+      "hal_wait_us": 384000,
+      "high_segments": 3
+    },
+    {
+      "kind": "binary",
+      "n": 1,
+      "hal_wait_us": 384000,
+      "high_segments": 3
+    },
+    {
+      "kind": "binary",
+      "n": 2,
+      "hal_wait_us": 384000,
+      "high_segments": 3
+    },
+    {
+      "kind": "binary",
+      "n": 3,
+      "hal_wait_us": 384000,
+      "high_segments": 3
+    },
+    {
+      "kind": "binary",
+      "n": 4,
+      "hal_wait_us": 384000,
+      "high_segments": 3
+    },
+    {
+      "kind": "binary",
+      "n": 5,
+      "hal_wait_us": 384000,
+      "high_segments": 3
+    },
+    {
+      "kind": "binary",
+      "n": 6,
+      "hal_wait_us": 384000,
+      "high_segments": 3
+    },
+    {
+      "kind": "binary",
+      "n": 7,
+      "hal_wait_us": 384000,
+      "high_segments": 3
+    },
+    {
+      "kind": "binary",
+      "n": 8,
+      "hal_wait_us": 384000,
+      "high_segments": 3
+    },
+    {
+      "kind": "binary",
+      "n": 9,
+      "hal_wait_us": 384000,
+      "high_segments": 3
+    },
+    {
+      "kind": "binary",
+      "n": 10,
+      "hal_wait_us": 384000,
+      "high_segments": 3
+    },
+    {
+      "kind": "binary",
+      "n": 11,
+      "hal_wait_us": 384000,
+      "high_segments": 3
+    },
+    {
+      "kind": "binary",
+      "n": 12,
+      "hal_wait_us": 384000,
+      "high_segments": 3
+    },
+    {
+      "kind": "binary",
+      "n": 13,
+      "hal_wait_us": 384000,
+      "high_segments": 3
+    },
+    {
+      "kind": "binary",
+      "n": 14,
+      "hal_wait_us": 384000,
+      "high_segments": 3
+    },
+    {
+      "kind": "binary",
+      "n": 15,
+      "hal_wait_us": 384000,
+      "high_segments": 3
+    },
+    {
+      "kind": "binary",
+      "n": 16,
+      "hal_wait_us": 384000,
+      "high_segments": 3
+    },
+    {
+      "kind": "binary",
+      "n": 17,
+      "hal_wait_us": 384000,
+      "high_segments": 3
+    },
+    {
+      "kind": "binary",
+      "n": 18,
+      "hal_wait_us": 383000,
+      "high_segments": 3
+    },
+    {
+      "kind": "binary",
+      "n": 19,
+      "hal_wait_us": 384000,
+      "high_segments": 3
+    },
+    {
+      "kind": "binary",
+      "n": 20,
+      "hal_wait_us": 384000,
+      "high_segments": 3
+    },
+    {
+      "kind": "binary",
+      "n": 21,
+      "hal_wait_us": 384000,
+      "high_segments": 3
+    },
+    {
+      "kind": "binary",
+      "n": 22,
+      "hal_wait_us": 384000,
+      "high_segments": 3
+    },
+    {
+      "kind": "binary",
+      "n": 23,
+      "hal_wait_us": 384000,
+      "high_segments": 3
+    },
+    {
+      "kind": "binary",
+      "n": 24,
+      "hal_wait_us": 384000,
+      "high_segments": 3
+    },
+    {
+      "kind": "binary",
+      "n": 25,
+      "hal_wait_us": 384000,
+      "high_segments": 3
+    },
+    {
+      "kind": "binary",
+      "n": 26,
+      "hal_wait_us": 384000,
+      "high_segments": 3
+    },
+    {
+      "kind": "binary",
+      "n": 27,
+      "hal_wait_us": 384000,
+      "high_segments": 3
+    },
+    {
+      "kind": "binary",
+      "n": 28,
+      "hal_wait_us": 384000,
+      "high_segments": 3
+    },
+    {
+      "kind": "binary",
+      "n": 29,
+      "hal_wait_us": 384000,
+      "high_segments": 3
+    }
+  ],
+  "inversion_summary": {
+    "mutex": {
+      "hal_us": {
+        "n": 30,
+        "min": 225000,
+        "avg": 225000,
+        "max": 225000
+      },
+      "wire_us": {
+        "n": 1,
+        "min": 144.5,
+        "avg": 144.5,
+        "max": 144.5
+      }
+    },
+    "binary": {
+      "hal_us": {
+        "n": 30,
+        "min": 383000,
+        "avg": 383966.6666666667,
+        "max": 384000
+      },
+      "wire_us": {
+        "n": 0
+      }
+    }
+  },
+  "notify_wire_us": {
+    "n": 0
+  },
+  "periodic_wire_interval_us": {
+    "n": 0
+  },
+  "native_stop_export_verified": true,
+  "raw_uart_matches_wire": true
+}

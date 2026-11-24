@@ -1,0 +1,38 @@
+[
+  {
+    "time_ns": 1000000000,
+    "text": "version"
+  },
+  {
+    "time_ns": 2000000000,
+    "text": "calibrate"
+  },
+  {
+    "time_ns": 145000000000,
+    "text": "mode work"
+  },
+  {
+    "time_ns": 146000000000,
+    "text": "calibrate"
+  },
+  {
+    "time_ns": 290000000000,
+    "text": "mode service"
+  },
+  {
+    "time_ns": 430000000000,
+    "text": "mode idle"
+  },
+  {
+    "time_ns": 432000000000,
+    "text": "not-a-command"
+  },
+  {
+    "time_ns": 470000000000,
+    "text": "stats"
+  },
+  {
+    "time_ns": 470000520875,
+    "text": "storage"
+  }
+]

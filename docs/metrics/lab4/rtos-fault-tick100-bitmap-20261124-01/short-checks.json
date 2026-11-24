@@ -1,0 +1,333 @@
+{
+  "pir_latency_us": {
+    "n": 118,
+    "min": 1930.075,
+    "avg": 2863.880720338983,
+    "max": 12307.6
+  },
+  "EVT_sequence_gaps": [
+    [
+      122,
+      120
+    ],
+    [
+      163,
+      161
+    ],
+    [
+      230,
+      228
+    ],
+    [
+      252,
+      250
+    ],
+    [
+      333,
+      331
+    ],
+    [
+      399,
+      397
+    ],
+    [
+      439,
+      437
+    ],
+    [
+      520,
+      518
+    ],
+    [
+      560,
+      558
+    ],
+    [
+      602,
+      599
+    ],
+    [
+      640,
+      638
+    ],
+    [
+      683,
+      679
+    ],
+    [
+      721,
+      719
+    ],
+    [
+      764,
+      760
+    ],
+    [
+      778,
+      800
+    ],
+    [
+      807,
+      778
+    ],
+    [
+      860,
+      849
+    ]
+  ],
+  "invalid_event_records": [
+    {
+      "time_ns": 133417933150,
+      "text": "EVT seq=536 time_ms=133157 mode=idle src=CMD vent=command_error level=ERROR value=0 detail=0"
+    },
+    {
+      "time_ns": 134422797250,
+      "text": "EVT seq=577 time_ms=134157 mode=idle src=CMD vent=command_error level=ERROR value=0 detail=0"
+    },
+    {
+      "time_ns": 135404320575,
+      "text": "EVT seq=616 time_ms=135147 mode=idle src=CMD vent=command_error level=ERROR value=0 detail=0"
+    },
+    {
+      "time_ns": 136422806175,
+      "text": "EVT seq=657 time_ms=136157 mode=idle src=CMD vent=command_error level=ERROR value=0 detail=0"
+    },
+    {
+      "time_ns": 137413283875,
+      "text": "EVT seq=697 time_ms=137157 mode=idle src=CMD vent=command_error level=ERROR value=0 detail=0"
+    },
+    {
+      "time_ns": 138422723300,
+      "text": "EVT seq=738 time_ms=138157 mode=idle src=CMD vent=command_error level=ERROR value=0 detail=0"
+    },
+    {
+      "time_ns": 140071336150,
+      "text": "EVT seq=785 time_ms=139227 mode=idle sr=1000 gx_mdps=0 gy_mdps=0 gz_mdps=0 light_raw=1720"
+    },
+    {
+      "time_ns": 141072657275,
+      "text": "EVT seq=791 time_ms=13event=operator_motion level=INFO value=1 detail=0"
+    },
+    {
+      "time_ns": 142009639025,
+      "text": "EVT seq=792 time_ms=139297 mod_mg=1000 gx_mdps=0 gy_mdps=0 gz_mdps=0 light_raw=1000"
+    },
+    {
+      "time_ns": 142073552475,
+      "text": "EVT seq=798 time=1000 gx_mdps=0 gy_mdps=0 gz_mdps=0 light_raw=1720"
+    },
+    {
+      "time_ns": 151071451750,
+      "text": "EVT seq=833 time_ms=150237 mode=idevent=operator_motion level=INFO value=1 detail=0"
+    },
+    {
+      "time_ns": 152008309950,
+      "text": "EVT seq=834 time_ms=150247 mode=idle src=C_mg=1000 gx_mdps=0 gy_mdps=0 gz_mdps=0 light_raw=1000"
+    },
+    {
+      "time_ns": 152072406450,
+      "text": "EVT seq=840 time_ms=150307 m=1000 gx_mdps=0 gy_mdps=0 gz_mdps=0 light_raw=1720"
+    },
+    {
+      "time_ns": 153073789850,
+      "text": "EVT seq=846event=operator_motion level=INFO value=1 detail=0"
+    },
+    {
+      "time_ns": 154010703400,
+      "text": "EVT seq=847 time_ms_mg=1000 gx_mdps=0 gy_mdps=0 gz_mdps=0 light_raw=1000"
+    }
+  ],
+  "longest_SDA_low_ns": [
+    30000000000,
+    50000000000
+  ],
+  "adc_during_SDA_low": 400,
+  "pir_during_SDA_low": 10,
+  "retry_stats": [],
+  "ore_last": {
+    "time_ns": 234062616200,
+    "text": "RXHEALTH time_ms=234017 failures=0 pending=0 state=34 irq=1 ore=0 ore_events=0"
+  },
+  "uart_grades": [
+    {
+      "nominal_burst_commands": 2,
+      "window_ms": [
+        70000,
+        80000
+      ],
+      "decoded_commands": 20,
+      "status_EVTS": 20,
+      "after_health": {
+        "time_ms": "81017",
+        "mode": "idle",
+        "imu": "1",
+        "adc": "1",
+        "base": "0,0",
+        "cal": "0",
+        "light": "1720",
+        "alarm": "0",
+        "stored": "52",
+        "queued": "0",
+        "queue_lost": "0",
+        "rx_loss": "0",
+        "tx_loss": "0",
+        "pir_lost": "0",
+        "storage_fault": "0",
+        "storage_errors": "0",
+        "durable_seq": "73",
+        "crc_bad": "0",
+        "load_estimate_permille": "0",
+        "clock_resolution_us": "10000",
+        "clock_gap_monitor": "unavailable",
+        "init_imu_us": "5027001",
+        "init_adc_us": "17001",
+        "init_pir_us": "17001",
+        "wire_ns": 81033183775
+      }
+    },
+    {
+      "nominal_burst_commands": 10,
+      "window_ms": [
+        90000,
+        100000
+      ],
+      "decoded_commands": 100,
+      "status_EVTS": 99,
+      "after_health": {
+        "time_ms": "101017",
+        "mode": "idle",
+        "imu": "1",
+        "adc": "1",
+        "base": "0,0",
+        "cal": "0",
+        "light": "1720",
+        "alarm": "0",
+        "stored": "62",
+        "queued": "0",
+        "queue_lost": "0",
+        "rx_loss": "0",
+        "tx_loss": "0",
+        "pir_lost": "0",
+        "storage_fault": "0",
+        "storage_errors": "0",
+        "durable_seq": "183",
+        "crc_bad": "0",
+        "load_estimate_permille": "0",
+        "clock_resolution_us": "10000",
+        "clock_gap_monitor": "unavailable",
+        "init_imu_us": "5027001",
+        "init_adc_us": "17001",
+        "init_pir_us": "17001",
+        "wire_ns": 101033256650
+      }
+    },
+    {
+      "nominal_burst_commands": 20,
+      "window_ms": [
+        110000,
+        120000
+      ],
+      "decoded_commands": 200,
+      "status_EVTS": 197,
+      "after_health": {
+        "time_ms": "121017",
+        "mode": "idle",
+        "imu": "1",
+        "adc": "1",
+        "base": "0,0",
+        "cal": "0",
+        "light": "1720",
+        "alarm": "0",
+        "stored": "72",
+        "queued": "0",
+        "queue_lost": "0",
+        "rx_loss": "0",
+        "tx_loss": "0",
+        "pir_lost": "0",
+        "storage_fault": "0",
+        "storage_errors": "0",
+        "durable_seq": "393",
+        "crc_bad": "0",
+        "load_estimate_permille": "0",
+        "clock_resolution_us": "10000",
+        "clock_gap_monitor": "unavailable",
+        "init_imu_us": "5027001",
+        "init_adc_us": "17001",
+        "init_pir_us": "17001",
+        "wire_ns": 121033222425
+      }
+    },
+    {
+      "nominal_burst_commands": 40,
+      "window_ms": [
+        130000,
+        140000
+      ],
+      "decoded_commands": 400,
+      "status_EVTS": 363,
+      "after_health": {
+        "time_ms": "141017",
+        "mode": "idle",
+        "imu": "1",
+        "adc": "1",
+        "base": "0,0",
+        "cal": "0",
+        "light": "1720",
+        "alarm": "0",
+        "stored": "82",
+        "queued": "0",
+        "queue_lost": "0",
+        "rx_loss": "10",
+        "tx_loss": "0",
+        "pir_lost": "0",
+        "storage_fault": "0",
+        "storage_errors": "0",
+        "durable_seq": "801",
+        "crc_bad": "0",
+        "load_estimate_permille": "0",
+        "clock_resolution_us": "10000",
+        "clock_gap_monitor": "unavailable",
+        "init_imu_us": "5027001",
+        "init_adc_us": "17001",
+        "init_pir_us": "17001",
+        "wire_ns": 141028550550
+      }
+    },
+    {
+      "nominal_burst_commands": 100,
+      "window_ms": [
+        150000,
+        151000
+      ],
+      "decoded_commands": 100,
+      "status_EVTS": 35,
+      "after_health": {
+        "time_ms": "152017",
+        "mode": "idle",
+        "imu": "1",
+        "adc": "1",
+        "base": "0,0",
+        "cal": "0",
+        "light": "1000",
+        "alarm": "0",
+        "stored": "88",
+        "queued": "0",
+        "queue_lost": "0",
+        "rx_loss": "13",
+        "tx_loss": "0",
+        "pir_lost": "0",
+        "storage_fault": "0",
+        "storage_errors": "0",
+        "durable_seq": "850",
+        "crc_bad": "0",
+        "load_estimate_permille": "0",
+        "clock_resolution_us": "10000",
+        "clock_gap_monitor": "unavailable",
+        "init_imu_us": "5027001",
+        "init_adc_us": "17001",
+        "init_pir_us": "17001",
+        "wire_ns": 152028896400
+      }
+    }
+  ]
+}

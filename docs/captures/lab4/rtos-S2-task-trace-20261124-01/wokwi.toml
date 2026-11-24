@@ -1,0 +1,11 @@
+[wokwi]
+version = 1
+firmware = 'firmware.hex'
+elf = 'firmware.elf'
+vcdFile = '../runs/rtos-S2-task-trace-20261124-01/capture.vcd'
+rfc2217ServerPort = 48510
+gdbServerPort = 48511
+
+[[chip]]
+name = 'labwatch-input'
+binary = 'labwatch-input.chip.wasm'

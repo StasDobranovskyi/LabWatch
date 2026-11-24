@@ -1,0 +1,417 @@
+{
+  "method": "Same App/Devices/Platform .c/.h; strip block/line comments and blank lines; exclude generated build_id.h and standalone os_experiments.c; no inference of quality from LOC",
+  "superloop": {
+    "files": [
+      {
+        "file": "App/journal.c",
+        "sha256": "b409aaf09839b9496df07e49bcb9640450165b10cad93e20757b1c93d2676945",
+        "physical_lines": 70,
+        "nonblank_noncomment_lines": 68
+      },
+      {
+        "file": "App/instrument.h",
+        "sha256": "e921d8b35e4349989c7878a88c9be03f75c5e4fc81f6df4557cdbfb272cfdf25",
+        "physical_lines": 46,
+        "nonblank_noncomment_lines": 46
+      },
+      {
+        "file": "App/journal.h",
+        "sha256": "46b4d2e020b545423935579c95f3e33946c8a9cf6e01977198f4876d3bcd248f",
+        "physical_lines": 23,
+        "nonblank_noncomment_lines": 22
+      },
+      {
+        "file": "App/instrument.c",
+        "sha256": "2fa246d42aa54521d88c6ac0d4859dde9017fd078fa169dcaa1c80fb82e1ad5f",
+        "physical_lines": 167,
+        "nonblank_noncomment_lines": 164
+      },
+      {
+        "file": "Devices/mpu6050.h",
+        "sha256": "4cf3c1f3d7426c9e37123cd2a7057e60df43ff771c75be65ec8f28e9b422d0f4",
+        "physical_lines": 19,
+        "nonblank_noncomment_lines": 16
+      },
+      {
+        "file": "Devices/mpu6050.c",
+        "sha256": "181d760c142429167578ba7ad6d278b5ceb02b828e5da76d421cd9792b60c052",
+        "physical_lines": 53,
+        "nonblank_noncomment_lines": 50
+      },
+      {
+        "file": "Platform/runtime.c",
+        "sha256": "303f36506b6fb187b0306033ed28b750c4441c5577d2b7d4d254844663aa365d",
+        "physical_lines": 208,
+        "nonblank_noncomment_lines": 203
+      },
+      {
+        "file": "Platform/profile.h",
+        "sha256": "36eb015a71bf52620b7bf5dd5d3e6d4ed182d8c0c47936378f2376099313e7bb",
+        "physical_lines": 5,
+        "nonblank_noncomment_lines": 5
+      },
+      {
+        "file": "Platform/tx_queue.c",
+        "sha256": "4a50fe209079489193e9bcc6d4f9bccafc71d722b477fb3d1207a41206d19dde",
+        "physical_lines": 28,
+        "nonblank_noncomment_lines": 27
+      },
+      {
+        "file": "Platform/cover_light.c",
+        "sha256": "77d6828788d9080fe8595e14ea742eb630d637b36e6e6e73c86e397632571d0e",
+        "physical_lines": 64,
+        "nonblank_noncomment_lines": 60
+      },
+      {
+        "file": "Platform/storage.c",
+        "sha256": "11542a69d801a4a5179940ce8a4a17113b28032a781151691ff20a8ed80bec4d",
+        "physical_lines": 38,
+        "nonblank_noncomment_lines": 38
+      },
+      {
+        "file": "Platform/perf.c",
+        "sha256": "3615a164fceaf6da7803fcc36b93c3fb248449013092e9feba1d5957d0e41564",
+        "physical_lines": 19,
+        "nonblank_noncomment_lines": 19
+      },
+      {
+        "file": "Platform/logfmt.c",
+        "sha256": "cc4cac2da2ff72b8c36aeeb3889e68b19568378b48678674966f30c2a85f5e5e",
+        "physical_lines": 30,
+        "nonblank_noncomment_lines": 28
+      },
+      {
+        "file": "Platform/board.c",
+        "sha256": "83dd951e11ee04b920c1c792533c783eafe3bf8efb77a287331be1842fdc0886",
+        "physical_lines": 102,
+        "nonblank_noncomment_lines": 101
+      },
+      {
+        "file": "Platform/clock16.h",
+        "sha256": "faa6c2fc048f93ab6e3423bd9bb192e5724fc9c3658bcf379872af036b4665b2",
+        "physical_lines": 7,
+        "nonblank_noncomment_lines": 7
+      },
+      {
+        "file": "Platform/mpu_i2c_hal.h",
+        "sha256": "9f39e27aea9f83793eb3f4c7a2041fce74f05f5ea0a2dbf0dbb2db2eebece81c",
+        "physical_lines": 6,
+        "nonblank_noncomment_lines": 5
+      },
+      {
+        "file": "Platform/clock_ms.h",
+        "sha256": "23b40af851d643ad103927de0aa55d31abe32c06764c00d61d733a35a53221ca",
+        "physical_lines": 9,
+        "nonblank_noncomment_lines": 7
+      },
+      {
+        "file": "Platform/rx_rearm.h",
+        "sha256": "3f70934e871ac473b2789b0000ca29f016f28029662e606abff7dfdba13a36f4",
+        "physical_lines": 9,
+        "nonblank_noncomment_lines": 9
+      },
+      {
+        "file": "Platform/runtime.h",
+        "sha256": "d1a84aa6d3513bbb3bc4c6c74b126fede67e765c97c95887ca7b9ba65c873647",
+        "physical_lines": 5,
+        "nonblank_noncomment_lines": 5
+      },
+      {
+        "file": "Platform/cover_light.h",
+        "sha256": "0e515df2014b702f80dca688aa1df879a263c0f70cab2fadf976808b94a24058",
+        "physical_lines": 10,
+        "nonblank_noncomment_lines": 7
+      },
+      {
+        "file": "Platform/tx_queue.h",
+        "sha256": "afb7347ce2609a5ad04b25431102094a864d3d6c066f3c9dcbdfc4ed2105d375",
+        "physical_lines": 17,
+        "nonblank_noncomment_lines": 16
+      },
+      {
+        "file": "Platform/clock16.c",
+        "sha256": "0dcc061ae8e946fb1411570bbed22395318aa04adbc3e42789a397cb7089496a",
+        "physical_lines": 13,
+        "nonblank_noncomment_lines": 10
+      },
+      {
+        "file": "Platform/timing.c",
+        "sha256": "942cf2d665650fec04667c52fe20cd40d6139bbd877fcf6016b03b2aa9a1ed6a",
+        "physical_lines": 43,
+        "nonblank_noncomment_lines": 40
+      },
+      {
+        "file": "Platform/board.h",
+        "sha256": "010c90ed025ac3e874a7c6da41acff280ae49f35f64b2fc9f3313814e2a545a2",
+        "physical_lines": 32,
+        "nonblank_noncomment_lines": 32
+      },
+      {
+        "file": "Platform/logfmt.h",
+        "sha256": "dfad084e23b58687f191d7968d049556d4bf45d3087118dcbdf968569d752be3",
+        "physical_lines": 4,
+        "nonblank_noncomment_lines": 4
+      },
+      {
+        "file": "Platform/perf.h",
+        "sha256": "74721eec58bc8020739cfa2b609dc914280d38de79c0d6a91ac46b7dc8eb68e9",
+        "physical_lines": 14,
+        "nonblank_noncomment_lines": 14
+      },
+      {
+        "file": "Platform/rx_rearm.c",
+        "sha256": "e75bf45a478865e826bc0a56a3585ac8782276f8e011118c15c217e6d944e736",
+        "physical_lines": 10,
+        "nonblank_noncomment_lines": 10
+      },
+      {
+        "file": "Platform/mpu_i2c_hal.c",
+        "sha256": "952272f119721bf03f68fe9670bca833690f56eba09b3f15644bd7f75826fe0d",
+        "physical_lines": 80,
+        "nonblank_noncomment_lines": 71
+      }
+    ],
+    "physical_lines": 1131,
+    "nonblank_noncomment_lines": 1084
+  },
+  "freertos": {
+    "files": [
+      {
+        "file": "App/journal.c",
+        "sha256": "b409aaf09839b9496df07e49bcb9640450165b10cad93e20757b1c93d2676945",
+        "physical_lines": 70,
+        "nonblank_noncomment_lines": 68
+      },
+      {
+        "file": "App/instrument.h",
+        "sha256": "e921d8b35e4349989c7878a88c9be03f75c5e4fc81f6df4557cdbfb272cfdf25",
+        "physical_lines": 46,
+        "nonblank_noncomment_lines": 46
+      },
+      {
+        "file": "App/journal.h",
+        "sha256": "46b4d2e020b545423935579c95f3e33946c8a9cf6e01977198f4876d3bcd248f",
+        "physical_lines": 23,
+        "nonblank_noncomment_lines": 22
+      },
+      {
+        "file": "App/instrument.c",
+        "sha256": "d91b11107c2002eaa6854c4ef593dac81acc225a5a0bc2b22d715b4f06fd928a",
+        "physical_lines": 190,
+        "nonblank_noncomment_lines": 183
+      },
+      {
+        "file": "Devices/mpu6050.h",
+        "sha256": "4cf3c1f3d7426c9e37123cd2a7057e60df43ff771c75be65ec8f28e9b422d0f4",
+        "physical_lines": 19,
+        "nonblank_noncomment_lines": 16
+      },
+      {
+        "file": "Devices/mpu6050.c",
+        "sha256": "181d760c142429167578ba7ad6d278b5ceb02b828e5da76d421cd9792b60c052",
+        "physical_lines": 53,
+        "nonblank_noncomment_lines": 50
+      },
+      {
+        "file": "Platform/rtos_support.c",
+        "sha256": "a1ae32b6b46be96fb1a8f9383da4d49a53cfc5262ffce8640090bf6647963bc0",
+        "physical_lines": 75,
+        "nonblank_noncomment_lines": 69
+      },
+      {
+        "file": "Platform/runtime.c",
+        "sha256": "ecbbd64db7392a99a15161d41282bb6733deb931f9abb78b13fe7f35f0d2bb81",
+        "physical_lines": 411,
+        "nonblank_noncomment_lines": 397
+      },
+      {
+        "file": "Platform/profile.h",
+        "sha256": "36eb015a71bf52620b7bf5dd5d3e6d4ed182d8c0c47936378f2376099313e7bb",
+        "physical_lines": 5,
+        "nonblank_noncomment_lines": 5
+      },
+      {
+        "file": "Platform/tx_queue.c",
+        "sha256": "4a50fe209079489193e9bcc6d4f9bccafc71d722b477fb3d1207a41206d19dde",
+        "physical_lines": 28,
+        "nonblank_noncomment_lines": 27
+      },
+      {
+        "file": "Platform/cover_light.c",
+        "sha256": "77d6828788d9080fe8595e14ea742eb630d637b36e6e6e73c86e397632571d0e",
+        "physical_lines": 64,
+        "nonblank_noncomment_lines": 60
+      },
+      {
+        "file": "Platform/storage.c",
+        "sha256": "11542a69d801a4a5179940ce8a4a17113b28032a781151691ff20a8ed80bec4d",
+        "physical_lines": 38,
+        "nonblank_noncomment_lines": 38
+      },
+      {
+        "file": "Platform/perf.c",
+        "sha256": "3615a164fceaf6da7803fcc36b93c3fb248449013092e9feba1d5957d0e41564",
+        "physical_lines": 19,
+        "nonblank_noncomment_lines": 19
+      },
+      {
+        "file": "Platform/logfmt.c",
+        "sha256": "cc4cac2da2ff72b8c36aeeb3889e68b19568378b48678674966f30c2a85f5e5e",
+        "physical_lines": 30,
+        "nonblank_noncomment_lines": 28
+      },
+      {
+        "file": "Platform/board.c",
+        "sha256": "a225f4e524e96e39f534c0868a4061a151ef58cf1dfcf5a2df7b017c6b4c3a22",
+        "physical_lines": 128,
+        "nonblank_noncomment_lines": 125
+      },
+      {
+        "file": "Platform/clock16.h",
+        "sha256": "faa6c2fc048f93ab6e3423bd9bb192e5724fc9c3658bcf379872af036b4665b2",
+        "physical_lines": 7,
+        "nonblank_noncomment_lines": 7
+      },
+      {
+        "file": "Platform/mpu_i2c_hal.h",
+        "sha256": "9f39e27aea9f83793eb3f4c7a2041fce74f05f5ea0a2dbf0dbb2db2eebece81c",
+        "physical_lines": 6,
+        "nonblank_noncomment_lines": 5
+      },
+      {
+        "file": "Platform/clock_ms.h",
+        "sha256": "23b40af851d643ad103927de0aa55d31abe32c06764c00d61d733a35a53221ca",
+        "physical_lines": 9,
+        "nonblank_noncomment_lines": 7
+      },
+      {
+        "file": "Platform/rx_rearm.h",
+        "sha256": "3f70934e871ac473b2789b0000ca29f016f28029662e606abff7dfdba13a36f4",
+        "physical_lines": 9,
+        "nonblank_noncomment_lines": 9
+      },
+      {
+        "file": "Platform/runtime.h",
+        "sha256": "d1a84aa6d3513bbb3bc4c6c74b126fede67e765c97c95887ca7b9ba65c873647",
+        "physical_lines": 5,
+        "nonblank_noncomment_lines": 5
+      },
+      {
+        "file": "Platform/rtos_support.h",
+        "sha256": "9d2ca2ad13065be781819e109005d3ea02184efa47149895b57a7677b482f71e",
+        "physical_lines": 12,
+        "nonblank_noncomment_lines": 12
+      },
+      {
+        "file": "Platform/cover_light.h",
+        "sha256": "0e515df2014b702f80dca688aa1df879a263c0f70cab2fadf976808b94a24058",
+        "physical_lines": 10,
+        "nonblank_noncomment_lines": 7
+      },
+      {
+        "file": "Platform/FreeRTOSConfig.h",
+        "sha256": "101b799c68c6118895d5386d2cf0407eac6a7a64f9b1086ba7595c2d62e2e7dc",
+        "physical_lines": 67,
+        "nonblank_noncomment_lines": 66
+      },
+      {
+        "file": "Platform/tx_queue.h",
+        "sha256": "afb7347ce2609a5ad04b25431102094a864d3d6c066f3c9dcbdfc4ed2105d375",
+        "physical_lines": 17,
+        "nonblank_noncomment_lines": 16
+      },
+      {
+        "file": "Platform/clock16.c",
+        "sha256": "0dcc061ae8e946fb1411570bbed22395318aa04adbc3e42789a397cb7089496a",
+        "physical_lines": 13,
+        "nonblank_noncomment_lines": 10
+      },
+      {
+        "file": "Platform/timing.c",
+        "sha256": "f7b2fdaa62005abe277fe0d1bcc268bd0a6e2c666099c19c1523fe97d58fbbb9",
+        "physical_lines": 57,
+        "nonblank_noncomment_lines": 54
+      },
+      {
+        "file": "Platform/board.h",
+        "sha256": "3c906cef96c8f24e21665c80ced695b66fdfcd5d9332602d8f3d9719b89b4592",
+        "physical_lines": 32,
+        "nonblank_noncomment_lines": 32
+      },
+      {
+        "file": "Platform/logfmt.h",
+        "sha256": "dfad084e23b58687f191d7968d049556d4bf45d3087118dcbdf968569d752be3",
+        "physical_lines": 4,
+        "nonblank_noncomment_lines": 4
+      },
+      {
+        "file": "Platform/perf.h",
+        "sha256": "74721eec58bc8020739cfa2b609dc914280d38de79c0d6a91ac46b7dc8eb68e9",
+        "physical_lines": 14,
+        "nonblank_noncomment_lines": 14
+      },
+      {
+        "file": "Platform/rx_rearm.c",
+        "sha256": "e75bf45a478865e826bc0a56a3585ac8782276f8e011118c15c217e6d944e736",
+        "physical_lines": 10,
+        "nonblank_noncomment_lines": 10
+      },
+      {
+        "file": "Platform/mpu_i2c_hal.c",
+        "sha256": "7b4d0710ee0a69acaa3cbd65bb20fb281d0557f6833ae7694d5226fde3a85649",
+        "physical_lines": 97,
+        "nonblank_noncomment_lines": 85
+      }
+    ],
+    "physical_lines": 1568,
+    "nonblank_noncomment_lines": 1496
+  },
+  "application_modes": {
+    "superloop": 3,
+    "freertos": 3
+  },
+  "periodic_extension_review": {
+    "scope": "add a simple periodic action without new data exchange",
+    "superloop_edit_sites": [
+      "task enum",
+      "names table",
+      "periods table",
+      "deadlines table",
+      "run_task switch"
+    ],
+    "rtos_edit_sites": [
+      "task function",
+      "runtime_init xTaskCreate"
+    ],
+    "limitation": "source review of this organization, not a measured maintenance experiment"
+  },
+  "explicit_application_state_machine": {
+    "enum": "LwMode",
+    "states": [
+      "LW_IDLE",
+      "LW_WORK",
+      "LW_SERVICE"
+    ],
+    "count_each": 3,
+    "scope": "explicit product mode enum; boolean sensor/calibration flags not added as invented enum states"
+  },
+  "ISR_written_boolean_flags": {
+    "method": "manual transitive UART callback review; static/global boolean control flags in own App/Devices/Platform; exclude payload fields, ring indices/counters, HAL and kernel internals",
+    "superloop": [
+      "board.c rx_overflow",
+      "rx_rearm.c state.pending"
+    ],
+    "freertos": [
+      "board.c rx_overflow",
+      "rx_rearm.c state.pending"
+    ],
+    "count_each": 2,
+    "evidence": [
+      "HAL_UART_RxCpltCallback",
+      "HAL_UART_ErrorCallback",
+      "rx_rearm_request",
+      "rx_rearm_service"
+    ],
+    "note": "RTOS started is read in IRQ but set by task code; tx.rejected is written by task submission, not completion IRQ."
+  }
+}

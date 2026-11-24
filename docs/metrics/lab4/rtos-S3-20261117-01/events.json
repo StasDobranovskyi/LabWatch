@@ -1,0 +1,134 @@
+[
+  {
+    "seq": "1",
+    "time_ms": "15",
+    "mode": "idle",
+    "src": "SYS",
+    "event": "boot",
+    "level": "INFO",
+    "value": "1",
+    "detail": "0",
+    "wire_ns": 39030150
+  },
+  {
+    "seq": "2",
+    "time_ms": "29",
+    "mode": "idle",
+    "src": "CAL",
+    "event": "calibration_required",
+    "level": "INFO",
+    "value": "0",
+    "detail": "0",
+    "wire_ns": 94826050
+  },
+  {
+    "seq": "3",
+    "time_ms": "1997",
+    "mode": "idle",
+    "src": "CAL",
+    "event": "calibrating",
+    "level": "INFO",
+    "value": "0",
+    "detail": "0",
+    "wire_ns": 2002991775
+  },
+  {
+    "seq": "4",
+    "time_ms": "11982",
+    "mode": "idle",
+    "src": "CAL",
+    "event": "calibration_ready",
+    "level": "INFO",
+    "value": "0",
+    "detail": "0",
+    "wire_ns": 11988610850
+  },
+  {
+    "seq": "5",
+    "time_ms": "14996",
+    "mode": "idle",
+    "src": "GPIO",
+    "event": "operator_motion",
+    "level": "INFO",
+    "value": "1",
+    "detail": "0",
+    "wire_ns": 15001698225
+  },
+  {
+    "seq": "6",
+    "time_ms": "15002",
+    "mode": "idle",
+    "src": "IMU",
+    "event": "shock_candidate",
+    "level": "ALARM",
+    "value": "1599",
+    "detail": "800",
+    "wire_ns": 15011099000
+  },
+  {
+    "seq": "7",
+    "time_ms": "15196",
+    "mode": "idle",
+    "src": "GPIO",
+    "event": "operator_motion",
+    "level": "INFO",
+    "value": "1",
+    "detail": "0",
+    "wire_ns": 15201585675
+  },
+  {
+    "seq": "8",
+    "time_ms": "15202",
+    "mode": "idle",
+    "src": "IMU",
+    "event": "shock_candidate",
+    "level": "ALARM",
+    "value": "1599",
+    "detail": "800",
+    "wire_ns": 15210985950
+  },
+  {
+    "seq": "9",
+    "time_ms": "15396",
+    "mode": "idle",
+    "src": "GPIO",
+    "event": "operator_motion",
+    "level": "INFO",
+    "value": "1",
+    "detail": "0",
+    "wire_ns": 15401685650
+  },
+  {
+    "seq": "10",
+    "time_ms": "15402",
+    "mode": "idle",
+    "src": "IMU",
+    "event": "shock_candidate",
+    "level": "ALARM",
+    "value": "1599",
+    "detail": "800",
+    "wire_ns": 15411086175
+  },
+  {
+    "seq": "11",
+    "time_ms": "15596",
+    "mode": "idle",
+    "src": "GPIO",
+    "event": "operator_motion",
+    "level": "INFO",
+    "value": "1",
+    "detail": "0",
+    "wire_ns": 15601699150
+  },
+  {
+    "seq": "12",
+    "time_ms": "15602",
+    "mode": "idle",
+    "src": "IMU",
+    "event": "shock_candidate",
+    "level": "ALARM",
+    "value": "1599",
+    "detail": "800",
+    "wire_ns": 15611198900
+  }
+]

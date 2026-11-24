@@ -1,0 +1,50 @@
+[
+  {
+    "time_ns": 5852750,
+    "text": "BOOT product=LabWatch-OS-DIAG source=3dbe43405fba892f3bd339728551c5f1585acd0f6298264ed294ab4ffe9a8d6a base=f196637d3d0a"
+  },
+  {
+    "time_ns": 1507503150,
+    "text": "DIAG source=3dbe43405fba892f3bd339728551c5f1585acd0f6298264ed294ab4ffe9a8d6a"
+  },
+  {
+    "time_ns": 1515330600,
+    "text": "DIAG start mode=2 tick_hz=1000 heap=5400"
+  },
+  {
+    "time_ns": 1519515900,
+    "text": "STACK before free_words=230 check=2"
+  },
+  {
+    "time_ns": 1523202950,
+    "text": "STACK after free_words=92 checksum=65280"
+  },
+  {
+    "time_ns": 1527388250,
+    "text": "STACK controller_alive check=2"
+  },
+  {
+    "time_ns": 1530631800,
+    "text": "OS tick_hz=1000 heap_total=5400 heap_free=1896 heap_min=1896 switches=9 runtime_clock_resolution_us=1000 msp_used=800"
+  },
+  {
+    "time_ns": 1542490150,
+    "text": "TASK name=coord runtime_ms=4 total_ms=1512 free_min_words=84 priority=4 state=0"
+  },
+  {
+    "time_ns": 1550561800,
+    "text": "TASK name=front runtime_ms=5 total_ms=1512 free_min_words=92 priority=3 state=1"
+  },
+  {
+    "time_ns": 1558633300,
+    "text": "TASK name=IDLE runtime_ms=1501 total_ms=1512 free_min_words=52 priority=0 state=1"
+  },
+  {
+    "time_ns": 1566904250,
+    "text": "TASK name=journal runtime_ms=0 total_ms=1512 free_min_words=168 priority=1 state=3"
+  },
+  {
+    "time_ns": 1575274850,
+    "text": "DIAG done mode=2"
+  }
+]

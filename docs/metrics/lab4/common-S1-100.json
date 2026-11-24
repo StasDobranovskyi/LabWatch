@@ -1,0 +1,474 @@
+{
+  "method": "Same native-clock window, same owned fixture inputs, board/pinout/core/UART. IMU pin spans read through classification in both. PIR→REACT includes scheduling. JREC wire window is ongoing host journal transfer, not flash erase. Full captures and worst-case results remain separate.",
+  "implementation_difference": "RTOS uses integer vector math to fit Flash and bounds task preemption during polling I2C RX; timing differences are those of the complete evaluated implementations, not exclusive kernel cost.",
+  "window_ms": [
+    20000,
+    145000
+  ],
+  "results": {
+    "baseline": {
+      "window_native_ns": [
+        20000000000,
+        145000000000
+      ],
+      "native_capture_end_ns": 215159056300,
+      "raw_native_vcd_sha256": "62a93d4a5daf9d30984d1314541ef9c469dc0faab53c7b7db4a6dc1d7a262421",
+      "bad_uart_stop_bits": 0,
+      "bad_rx_stop_bits": 0,
+      "signals": {
+        "IMU": {
+          "releases": 6250,
+          "width_us": {
+            "n": 6250,
+            "min": 1890.2,
+            "avg": 1893.993936,
+            "max": 1976.75
+          },
+          "interval_us": {
+            "n": 6249,
+            "min": 14540.15,
+            "avg": 19999.60735717715,
+            "max": 25580.65
+          },
+          "interval_minus_nominal_us": {
+            "n": 6249,
+            "min": -5459.85,
+            "avg": -0.39264282285169555,
+            "max": 5580.6500000000015
+          }
+        },
+        "ADC": {
+          "releases": 2500,
+          "width_us": {
+            "n": 2500,
+            "min": 52.675,
+            "avg": 54.85383,
+            "max": 68.525
+          },
+          "interval_us": {
+            "n": 2499,
+            "min": 42673.2,
+            "avg": 49998.224609843935,
+            "max": 57267.3
+          },
+          "interval_minus_nominal_us": {
+            "n": 2499,
+            "min": -7326.800000000003,
+            "avg": -1.7753901560623335,
+            "max": 7267.300000000003
+          }
+        },
+        "STORE": {
+          "releases": 0,
+          "width_us": {
+            "n": 0
+          },
+          "interval_us": {
+            "n": 0
+          }
+        }
+      },
+      "uncaptured_signals": [],
+      "pir_inputs": 0,
+      "pir_matched": 0,
+      "pir_latency_us": {
+        "n": 0
+      },
+      "pir_inside_JREC_wire_windows_us": {
+        "n": 0
+      },
+      "pir_inside_STORE_pin_us": {
+        "n": 0
+      },
+      "events": {},
+      "health_first": {
+        "time_ms": "20016",
+        "mode": "idle",
+        "imu": "1",
+        "adc": "1",
+        "base": "0,0",
+        "cal": "0",
+        "light": "1000",
+        "alarm": "0",
+        "stored": "2",
+        "queued": "0",
+        "queue_lost": "0",
+        "rx_loss": "0",
+        "tx_loss": "0",
+        "pir_lost": "0",
+        "storage_fault": "0",
+        "storage_errors": "0",
+        "durable_seq": "2",
+        "crc_bad": "0",
+        "load_estimate_permille": "94",
+        "clock_resolution_us": "1000",
+        "clock_gap_monitor": "unavailable",
+        "init_imu_us": "23001",
+        "init_adc_us": "23001",
+        "init_pir_us": "16001",
+        "wire_ns": 20029200250
+      },
+      "health_last": {
+        "time_ms": "144016",
+        "mode": "idle",
+        "imu": "1",
+        "adc": "1",
+        "base": "0,0",
+        "cal": "0",
+        "light": "1000",
+        "alarm": "0",
+        "stored": "2",
+        "queued": "0",
+        "queue_lost": "0",
+        "rx_loss": "0",
+        "tx_loss": "0",
+        "pir_lost": "0",
+        "storage_fault": "0",
+        "storage_errors": "0",
+        "durable_seq": "2",
+        "crc_bad": "0",
+        "load_estimate_permille": "103",
+        "clock_resolution_us": "1000",
+        "clock_gap_monitor": "unavailable",
+        "init_imu_us": "23001",
+        "init_adc_us": "23001",
+        "init_pir_us": "16001",
+        "wire_ns": 144026704350
+      },
+      "full_capture_final_health": {
+        "time_ms": "215016",
+        "mode": "idle",
+        "imu": "1",
+        "adc": "1",
+        "base": "0,0",
+        "cal": "0",
+        "light": "1000",
+        "alarm": "0",
+        "stored": "2",
+        "queued": "0",
+        "queue_lost": "0",
+        "rx_loss": "0",
+        "tx_loss": "0",
+        "pir_lost": "0",
+        "storage_fault": "0",
+        "storage_errors": "0",
+        "durable_seq": "2",
+        "crc_bad": "0",
+        "load_estimate_permille": "104",
+        "clock_resolution_us": "1000",
+        "clock_gap_monitor": "unavailable",
+        "init_imu_us": "23001",
+        "init_adc_us": "23001",
+        "init_pir_us": "16001",
+        "wire_ns": 215025176150
+      },
+      "received_commands": 0,
+      "stats_from_full_capture": [
+        {
+          "time_ns": 145002102825,
+          "text": "FLASH erases=0 rejected=0 bad_offset=0 bad_word=0"
+        },
+        {
+          "time_ns": 145017055000,
+          "text": "STAT name=rx n=135151 min_us=0 avg_us=0 max_us=1000 jitter_min_us=0 jitter_max_us=12000 skipped=9850 deadline_misses=0"
+        },
+        {
+          "time_ns": 145080011100,
+          "text": "STAT name=pir n=135808 min_us=0 avg_us=0 max_us=1000 jitter_min_us=0 jitter_max_us=12000 skipped=9213 deadline_misses=0"
+        },
+        {
+          "time_ns": 145092045650,
+          "text": "STAT name=retry n=146 min_us=0 avg_us=27 max_us=4000 jitter_min_us=-7000 jitter_max_us=7000 skipped=0 deadline_misses=0"
+        },
+        {
+          "time_ns": 145104076350,
+          "text": "STAT name=imu n=7254 min_us=1000 avg_us=1747 max_us=3000 jitter_min_us=-6000 jitter_max_us=5000 skipped=0 deadline_misses=0"
+        },
+        {
+          "time_ns": 145116560275,
+          "text": "STAT name=adc n=2902 min_us=0 avg_us=155 max_us=1000 jitter_min_us=-9000 jitter_max_us=7000 skipped=0 deadline_misses=0"
+        },
+        {
+          "time_ns": 145128649250,
+          "text": "STAT name=journal n=7255 min_us=0 avg_us=70 max_us=1000 jitter_min_us=-7000 jitter_max_us=7000 skipped=0 deadline_misses=0"
+        },
+        {
+          "time_ns": 145141033550,
+          "text": "STAT name=telemetry n=146 min_us=4000 avg_us=4890 max_us=5000 jitter_min_us=-8000 jitter_max_us=2000 skipped=0 deadline_misses=0"
+        },
+        {
+          "time_ns": 145156912825,
+          "text": "STAT name=loop n=1443335 min_us=0 avg_us=65 max_us=13000 jitter_min_us=0 jitter_max_us=0 skipped=0 deadline_misses=0"
+        },
+        {
+          "time_ns": 145176487250,
+          "text": "STAT name=pir_irq_to_dispatch n=0 min_us=0 avg_us=0 max_us=0 jitter_min_us=0 jitter_max_us=0 skipped=0 deadline_misses=0"
+        },
+        {
+          "time_ns": 145196581250,
+          "text": "STAT name=command_rx_to_dispatch n=3 min_us=0 avg_us=666 max_us=1000 jitter_min_us=0 jitter_max_us=0 skipped=0 deadline_misses=0"
+        },
+        {
+          "time_ns": 145216509900,
+          "text": "MEM stack_used=1096 stack_reserve=2048 heap_peak=0"
+        }
+      ],
+      "pir_pairs": []
+    },
+    "rtos": {
+      "window_native_ns": [
+        20000000000,
+        145000000000
+      ],
+      "native_capture_end_ns": 546952298925,
+      "raw_native_vcd_sha256": "c97e3b48721204b171b26f1bf5d9148f3209128859fe3b47574f086c7b8e6d31",
+      "bad_uart_stop_bits": 0,
+      "bad_rx_stop_bits": 0,
+      "signals": {
+        "IMU": {
+          "releases": 6250,
+          "width_us": {
+            "n": 6250,
+            "min": 2065.325,
+            "avg": 2070.260704,
+            "max": 2179.175
+          },
+          "interval_us": {
+            "n": 6249,
+            "min": 14666.075,
+            "avg": 19999.95845735318,
+            "max": 25377.65
+          },
+          "interval_minus_nominal_us": {
+            "n": 6249,
+            "min": -5333.924999999999,
+            "avg": -0.04154264682246516,
+            "max": 5377.6500000000015
+          }
+        },
+        "ADC": {
+          "releases": 2500,
+          "width_us": {
+            "n": 2500,
+            "min": 48.3,
+            "avg": 51.94833,
+            "max": 65.175
+          },
+          "interval_us": {
+            "n": 2499,
+            "min": 42389.075,
+            "avg": 49996.891286514605,
+            "max": 57668.625
+          },
+          "interval_minus_nominal_us": {
+            "n": 2499,
+            "min": -7610.925000000003,
+            "avg": -3.108713485393233,
+            "max": 7668.625
+          }
+        },
+        "STORE": {
+          "releases": 0,
+          "width_us": {
+            "n": 0
+          },
+          "interval_us": {
+            "n": 0
+          }
+        }
+      },
+      "uncaptured_signals": [],
+      "pir_inputs": 0,
+      "pir_matched": 0,
+      "pir_latency_us": {
+        "n": 0
+      },
+      "pir_inside_JREC_wire_windows_us": {
+        "n": 0
+      },
+      "pir_inside_STORE_pin_us": {
+        "n": 0
+      },
+      "events": {},
+      "health_first": {
+        "time_ms": "20017",
+        "mode": "idle",
+        "imu": "1",
+        "adc": "1",
+        "base": "0,0",
+        "cal": "0",
+        "light": "1000",
+        "alarm": "0",
+        "stored": "2",
+        "queued": "0",
+        "queue_lost": "0",
+        "rx_loss": "0",
+        "tx_loss": "0",
+        "pir_lost": "0",
+        "storage_fault": "0",
+        "storage_errors": "0",
+        "durable_seq": "2",
+        "crc_bad": "0",
+        "load_estimate_permille": "0",
+        "clock_resolution_us": "10000",
+        "clock_gap_monitor": "unavailable",
+        "init_imu_us": "27001",
+        "init_adc_us": "27001",
+        "init_pir_us": "17001",
+        "wire_ns": 20033228475
+      },
+      "health_last": {
+        "time_ms": "144017",
+        "mode": "idle",
+        "imu": "1",
+        "adc": "1",
+        "base": "0,0",
+        "cal": "0",
+        "light": "1000",
+        "alarm": "0",
+        "stored": "2",
+        "queued": "0",
+        "queue_lost": "0",
+        "rx_loss": "0",
+        "tx_loss": "0",
+        "pir_lost": "0",
+        "storage_fault": "0",
+        "storage_errors": "0",
+        "durable_seq": "2",
+        "crc_bad": "0",
+        "load_estimate_permille": "0",
+        "clock_resolution_us": "10000",
+        "clock_gap_monitor": "unavailable",
+        "init_imu_us": "27001",
+        "init_adc_us": "27001",
+        "init_pir_us": "17001",
+        "wire_ns": 144033132225
+      },
+      "full_capture_final_health": {
+        "time_ms": "546017",
+        "mode": "idle",
+        "imu": "1",
+        "adc": "1",
+        "base": "0,0",
+        "cal": "0",
+        "light": "1000",
+        "alarm": "0",
+        "stored": "2",
+        "queued": "0",
+        "queue_lost": "0",
+        "rx_loss": "0",
+        "tx_loss": "0",
+        "pir_lost": "0",
+        "storage_fault": "0",
+        "storage_errors": "0",
+        "durable_seq": "2",
+        "crc_bad": "0",
+        "load_estimate_permille": "0",
+        "clock_resolution_us": "10000",
+        "clock_gap_monitor": "unavailable",
+        "init_imu_us": "27001",
+        "init_adc_us": "27001",
+        "init_pir_us": "17001",
+        "wire_ns": 546032226025
+      },
+      "received_commands": 0,
+      "stats_from_full_capture": [
+        {
+          "time_ns": 145012571850,
+          "text": "FLASH erases=0 rejected=0 bad_offset=0 bad_word=0"
+        },
+        {
+          "time_ns": 145017698650,
+          "text": "STAT name=rx n=14500 min_us=0 avg_us=0 max_us=0 jitter_min_us=9000 jitter_max_us=9000 skipped=130493 deadline_misses=0"
+        },
+        {
+          "time_ns": 145080556250,
+          "text": "STAT name=pir n=14502 min_us=0 avg_us=0 max_us=0 jitter_min_us=9000 jitter_max_us=9000 skipped=130511 deadline_misses=0"
+        },
+        {
+          "time_ns": 145092587125,
+          "text": "STAT name=retry n=146 min_us=0 avg_us=0 max_us=0 jitter_min_us=0 jitter_max_us=0 skipped=0 deadline_misses=0"
+        },
+        {
+          "time_ns": 145103525175,
+          "text": "STAT name=imu n=7253 min_us=0 avg_us=1 max_us=10000 jitter_min_us=0 jitter_max_us=0 skipped=0 deadline_misses=0"
+        },
+        {
+          "time_ns": 145114816925,
+          "text": "STAT name=adc n=2902 min_us=0 avg_us=0 max_us=0 jitter_min_us=-10000 jitter_max_us=0 skipped=0 deadline_misses=0"
+        },
+        {
+          "time_ns": 145126152550,
+          "text": "STAT name=journal n=7254 min_us=0 avg_us=0 max_us=0 jitter_min_us=0 jitter_max_us=0 skipped=0 deadline_misses=0"
+        },
+        {
+          "time_ns": 145137445850,
+          "text": "STAT name=telemetry n=146 min_us=0 avg_us=0 max_us=0 jitter_min_us=0 jitter_max_us=0 skipped=0 deadline_misses=0"
+        },
+        {
+          "time_ns": 145153140600,
+          "text": "STAT name=loop n=24683 min_us=0 avg_us=0 max_us=0 jitter_min_us=0 jitter_max_us=0 skipped=0 deadline_misses=0"
+        },
+        {
+          "time_ns": 145173595475,
+          "text": "STAT name=pir_irq_to_dispatch n=0 min_us=0 avg_us=0 max_us=0 jitter_min_us=0 jitter_max_us=0 skipped=0 deadline_misses=0"
+        },
+        {
+          "time_ns": 145193656500,
+          "text": "STAT name=command_rx_to_dispatch n=3 min_us=10000 avg_us=13333 max_us=20000 jitter_min_us=0 jitter_max_us=0 skipped=0 deadline_misses=0"
+        },
+        {
+          "time_ns": 145212978225,
+          "text": "MEM stack_used=928 stack_reserve=1280 heap_peak=0"
+        },
+        {
+          "time_ns": 145218104950,
+          "text": "OS tick_hz=100 heap_total=5400 heap_free=648 heap_min=648 switches=71153 runtime_clock_resolution_us=10000 msp_used=928"
+        },
+        {
+          "time_ns": 145230136575,
+          "text": "TASK name=journal runtime_ms=0 total_ms=145207 free_min_words=82 priority=1 state=0"
+        },
+        {
+          "time_ns": 145238644950,
+          "text": "TASK name=IDLE runtime_ms=145180 total_ms=145207 free_min_words=52 priority=0 state=1"
+        },
+        {
+          "time_ns": 145247294225,
+          "text": "TASK name=sensor runtime_ms=10 total_ms=145207 free_min_words=132 priority=2 state=2"
+        },
+        {
+          "time_ns": 145255902025,
+          "text": "TASK name=front runtime_ms=17 total_ms=145207 free_min_words=78 priority=3 state=2"
+        }
+      ],
+      "pir_pairs": []
+    }
+  },
+  "differences": {
+    "PIR max us": {
+      "baseline": null,
+      "rtos": null,
+      "absolute": null,
+      "relative_percent": null
+    },
+    "IMU max interval us": {
+      "baseline": 25580.65,
+      "rtos": 25377.65,
+      "absolute": -203.0,
+      "relative_percent": -0.7935685762480604
+    },
+    "ADC max interval us": {
+      "baseline": 57267.3,
+      "rtos": 57668.625,
+      "absolute": 401.3249999999971,
+      "relative_percent": 0.70079259891771
+    },
+    "IMU max read-through-classification us": {
+      "baseline": 1976.75,
+      "rtos": 2179.175,
+      "absolute": 202.42500000000018,
+      "relative_percent": 10.240293410901735
+    }
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "time_ns": 1507603800,
+    "text": "IAG source=3dbe43405fba892f3bd339728551c5f1585acd0f6298264ed294ab4ffe9a8d6a"
+  },
+  {
+    "time_ns": 1515331600,
+    "text": "DIAG start mode=7 tick_hz=1000 heap=5400"
+  },
+  {
+    "time_ns": 201504466200,
+    "text": "PERIODIC n=10000 period_ms=20 abs_jitter_max_ms=0"
+  },
+  {
+    "time_ns": 201509603100,
+    "text": "OS tick_hz=1000 heap_total=5400 heap_free=1896 heap_min=1896 switches=55460 runtime_clock_resolution_us=1000 msp_used=800"
+  },
+  {
+    "time_ns": 201521914575,
+    "text": "TASK name=coord runtime_ms=4 total_ms=201507 free_min_words=84 priority=4 state=0"
+  },
+  {
+    "time_ns": 201530185350,
+    "text": "TASK name=front runtime_ms=0 total_ms=201507 free_min_words=224 priority=3 state=1"
+  },
+  {
+    "time_ns": 201538555925,
+    "text": "TASK name=journal runtime_ms=181819 total_ms=201507 free_min_words=168 priority=1 state=1"
+  },
+  {
+    "time_ns": 201547624075,
+    "text": "TASK name=IDLE runtime_ms=19681 total_ms=201507 free_min_words=52 priority=0 state=1"
+  },
+  {
+    "time_ns": 201556193975,
+    "text": "DIAG done mode=7"
+  }
+]

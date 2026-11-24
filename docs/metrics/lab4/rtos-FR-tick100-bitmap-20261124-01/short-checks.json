@@ -1,0 +1,10 @@
+{
+  "pir_latency_us": {
+    "n": 190,
+    "min": 1437.375,
+    "avg": 1908.630657894737,
+    "max": 2360.15
+  },
+  "EVT_sequence_gaps": [],
+  "invalid_event_records": []
+}

@@ -1,0 +1,250 @@
+[
+  {
+    "time_ns": 20147500,
+    "text": "BOOT product=LabWatch base=f196637d3d0a source=7f13ff77dd0b0553a6187aaa11fdcc5b693a2e93efc932f81cceee1df4a37516 clock_hz=48000000 timer=HAL_ms resolution_us=1000 image=labwatch-build:lab2"
+  },
+  {
+    "time_ns": 39030150,
+    "text": "EVT seq=1 time_ms=15 mode=idle src=SYS event=boot level=INFO value=1 detail=0"
+  },
+  {
+    "time_ns": 46900375,
+    "text": "SAMPLE time_us=17000 ax_mg=0 ay_mg=0 az_mg=0 gx_mdps=0 gy_mdps=0 gz_mdps=0 light_raw=0"
+  },
+  {
+    "time_ns": 55668975,
+    "text": "HEALTH time_ms=17 mode=idle imu=0 adc=1 base=0,0 cal=0 light=0 alarm=0 stored=0 queued=1 queue_lost=0 rx_loss=0 tx_loss=0 pir_lost=0 storage_fault=0 storage_errors=0 durable_seq=0 crc_bad=0 load_estimate_permille=0 clock_resolution_us=1000 clock_gap_monitor=unavailable init_imu_us=0 init_adc_us=0 init_pir_us=17001"
+  },
+  {
+    "time_ns": 87252800,
+    "text": "RXHEALTH time_ms=17 failures=0 pending=0 state=34 irq=1 ore=0 ore_events=0"
+  },
+  {
+    "time_ns": 94826050,
+    "text": "EVT seq=2 time_ms=29 mode=idle src=CAL event=calibration_required level=INFO value=0 detail=0"
+  },
+  {
+    "time_ns": 1001211925,
+    "text": "VERSION source=7f13ff77dd0b0553a6187aaa11fdcc5b693a2e93efc932f81cceee1df4a37516 base=f196637d3d0a"
+  },
+  {
+    "time_ns": 1021349850,
+    "text": "SAMPLE time_us=1015000 ax_mg=0 ay_mg=0 az_mg=1000 gx_mdps=0 gy_mdps=0 gz_mdps=0 light_raw=1000"
+  },
+  {
+    "time_ns": 1030948525,
+    "text": "HEALTH time_ms=1015 mode=idle imu=1 adc=1 base=0,0 cal=0 light=1000 alarm=0 stored=2 queued=0 queue_lost=0 rx_loss=0 tx_loss=0 pir_lost=0 storage_fault=0 storage_errors=0 durable_seq=2 crc_bad=0 load_estimate_permille=0 clock_resolution_us=1000 clock_gap_monitor=unavailable init_imu_us=29001 init_adc_us=30001 init_pir_us=17001"
+  },
+  {
+    "time_ns": 1063766450,
+    "text": "RXHEALTH time_ms=1015 failures=0 pending=0 state=34 irq=1 ore=0 ore_events=0"
+  },
+  {
+    "time_ns": 2002991775,
+    "text": "EVT seq=3 time_ms=1997 mode=idle src=CAL event=calibrating level=INFO value=0 detail=0"
+  },
+  {
+    "time_ns": 2021348850,
+    "text": "SAMPLE time_us=2015000 ax_mg=0 ay_mg=0 az_mg=1000 gx_mdps=0 gy_mdps=0 gz_mdps=0 light_raw=1000"
+  },
+  {
+    "time_ns": 2030948775,
+    "text": "HEALTH time_ms=2015 mode=idle imu=1 adc=1 base=0,0 cal=1 light=1000 alarm=0 stored=3 queued=0 queue_lost=0 rx_loss=0 tx_loss=0 pir_lost=0 storage_fault=0 storage_errors=0 durable_seq=3 crc_bad=0 load_estimate_permille=0 clock_resolution_us=1000 clock_gap_monitor=unavailable init_imu_us=29001 init_adc_us=30001 init_pir_us=17001"
+  },
+  {
+    "time_ns": 2063766700,
+    "text": "RXHEALTH time_ms=2015 failures=0 pending=0 state=34 irq=1 ore=0 ore_events=0"
+  },
+  {
+    "time_ns": 3021340775,
+    "text": "SAMPLE time_us=3015000 ax_mg=0 ay_mg=0 az_mg=1000 gx_mdps=0 gy_mdps=0 gz_mdps=0 light_raw=1000"
+  },
+  {
+    "time_ns": 3030994050,
+    "text": "HEALTH time_ms=3015 mode=idle imu=1 adc=1 base=0,0 cal=1 light=1000 alarm=0 stored=3 queued=0 queue_lost=0 rx_loss=0 tx_loss=0 pir_lost=0 storage_fault=0 storage_errors=0 durable_seq=3 crc_bad=0 load_estimate_permille=0 clock_resolution_us=1000 clock_gap_monitor=unavailable init_imu_us=29001 init_adc_us=30001 init_pir_us=17001"
+  },
+  {
+    "time_ns": 3063812725,
+    "text": "RXHEALTH time_ms=3015 failures=0 pending=0 state=34 irq=1 ore=0 ore_events=0"
+  },
+  {
+    "time_ns": 4021315600,
+    "text": "SAMPLE time_us=4015000 ax_mg=0 ay_mg=0 az_mg=1000 gx_mdps=0 gy_mdps=0 gz_mdps=0 light_raw=1000"
+  },
+  {
+    "time_ns": 4030915775,
+    "text": "HEALTH time_ms=4015 mode=idle imu=1 adc=1 base=0,0 cal=1 light=1000 alarm=0 stored=3 queued=0 queue_lost=0 rx_loss=0 tx_loss=0 pir_lost=0 storage_fault=0 storage_errors=0 durable_seq=3 crc_bad=0 load_estimate_permille=0 clock_resolution_us=1000 clock_gap_monitor=unavailable init_imu_us=29001 init_adc_us=30001 init_pir_us=17001"
+  },
+  {
+    "time_ns": 4063732700,
+    "text": "RXHEALTH time_ms=4015 failures=0 pending=0 state=34 irq=1 ore=0 ore_events=0"
+  },
+  {
+    "time_ns": 5021311950,
+    "text": "SAMPLE time_us=5015000 ax_mg=0 ay_mg=0 az_mg=1000 gx_mdps=0 gy_mdps=0 gz_mdps=0 light_raw=1000"
+  },
+  {
+    "time_ns": 5030909725,
+    "text": "HEALTH time_ms=5015 mode=idle imu=1 adc=1 base=0,0 cal=1 light=1000 alarm=0 stored=3 queued=0 queue_lost=0 rx_loss=0 tx_loss=0 pir_lost=0 storage_fault=0 storage_errors=0 durable_seq=3 crc_bad=0 load_estimate_permille=0 clock_resolution_us=1000 clock_gap_monitor=unavailable init_imu_us=29001 init_adc_us=30001 init_pir_us=17001"
+  },
+  {
+    "time_ns": 5063729075,
+    "text": "RXHEALTH time_ms=5015 failures=0 pending=0 state=34 irq=1 ore=0 ore_events=0"
+  },
+  {
+    "time_ns": 6021293450,
+    "text": "SAMPLE time_us=6015000 ax_mg=0 ay_mg=0 az_mg=1000 gx_mdps=0 gy_mdps=0 gz_mdps=0 light_raw=1000"
+  },
+  {
+    "time_ns": 6030892650,
+    "text": "HEALTH time_ms=6015 mode=idle imu=1 adc=1 base=0,0 cal=1 light=1000 alarm=0 stored=3 queued=0 queue_lost=0 rx_loss=0 tx_loss=0 pir_lost=0 storage_fault=0 storage_errors=0 durable_seq=3 crc_bad=0 load_estimate_permille=0 clock_resolution_us=1000 clock_gap_monitor=unavailable init_imu_us=29001 init_adc_us=30001 init_pir_us=17001"
+  },
+  {
+    "time_ns": 6063711325,
+    "text": "RXHEALTH time_ms=6015 failures=0 pending=0 state=34 irq=1 ore=0 ore_events=0"
+  },
+  {
+    "time_ns": 7021280725,
+    "text": "SAMPLE time_us=7015000 ax_mg=0 ay_mg=0 az_mg=1000 gx_mdps=0 gy_mdps=0 gz_mdps=0 light_raw=1000"
+  },
+  {
+    "time_ns": 7030879400,
+    "text": "HEALTH time_ms=7015 mode=idle imu=1 adc=1 base=0,0 cal=1 light=1000 alarm=0 stored=3 queued=0 queue_lost=0 rx_loss=0 tx_loss=0 pir_lost=0 storage_fault=0 storage_errors=0 durable_seq=3 crc_bad=0 load_estimate_permille=0 clock_resolution_us=1000 clock_gap_monitor=unavailable init_imu_us=29001 init_adc_us=30001 init_pir_us=17001"
+  },
+  {
+    "time_ns": 7063696750,
+    "text": "RXHEALTH time_ms=7015 failures=0 pending=0 state=34 irq=1 ore=0 ore_events=0"
+  },
+  {
+    "time_ns": 8021257975,
+    "text": "SAMPLE time_us=8015000 ax_mg=0 ay_mg=0 az_mg=1000 gx_mdps=0 gy_mdps=0 gz_mdps=0 light_raw=1000"
+  },
+  {
+    "time_ns": 8030857900,
+    "text": "HEALTH time_ms=8015 mode=idle imu=1 adc=1 base=0,0 cal=1 light=1000 alarm=0 stored=3 queued=0 queue_lost=0 rx_loss=0 tx_loss=0 pir_lost=0 storage_fault=0 storage_errors=0 durable_seq=3 crc_bad=0 load_estimate_permille=0 clock_resolution_us=1000 clock_gap_monitor=unavailable init_imu_us=29001 init_adc_us=30001 init_pir_us=17001"
+  },
+  {
+    "time_ns": 8063675575,
+    "text": "RXHEALTH time_ms=8015 failures=0 pending=0 state=34 irq=1 ore=0 ore_events=0"
+  },
+  {
+    "time_ns": 9021235525,
+    "text": "SAMPLE time_us=9015000 ax_mg=0 ay_mg=0 az_mg=1000 gx_mdps=0 gy_mdps=0 gz_mdps=0 light_raw=1000"
+  },
+  {
+    "time_ns": 9030834725,
+    "text": "HEALTH time_ms=9015 mode=idle imu=1 adc=1 base=0,0 cal=1 light=1000 alarm=0 stored=3 queued=0 queue_lost=0 rx_loss=0 tx_loss=0 pir_lost=0 storage_fault=0 storage_errors=0 durable_seq=3 crc_bad=0 load_estimate_permille=0 clock_resolution_us=1000 clock_gap_monitor=unavailable init_imu_us=29001 init_adc_us=30001 init_pir_us=17001"
+  },
+  {
+    "time_ns": 9063653075,
+    "text": "RXHEALTH time_ms=9015 failures=0 pending=0 state=34 irq=1 ore=0 ore_events=0"
+  },
+  {
+    "time_ns": 10021233400,
+    "text": "SAMPLE time_us=10015000 ax_mg=0 ay_mg=0 az_mg=1000 gx_mdps=0 gy_mdps=0 gz_mdps=0 light_raw=1000"
+  },
+  {
+    "time_ns": 10030931825,
+    "text": "HEALTH time_ms=10015 mode=idle imu=1 adc=1 base=0,0 cal=1 light=1000 alarm=0 stored=3 queued=0 queue_lost=0 rx_loss=0 tx_loss=0 pir_lost=0 storage_fault=0 storage_errors=0 durable_seq=3 crc_bad=0 load_estimate_permille=0 clock_resolution_us=1000 clock_gap_monitor=unavailable init_imu_us=29001 init_adc_us=30001 init_pir_us=17001"
+  },
+  {
+    "time_ns": 10063850175,
+    "text": "RXHEALTH time_ms=10015 failures=0 pending=0 state=34 irq=1 ore=0 ore_events=0"
+  },
+  {
+    "time_ns": 11021222825,
+    "text": "SAMPLE time_us=11015000 ax_mg=0 ay_mg=0 az_mg=1000 gx_mdps=0 gy_mdps=0 gz_mdps=0 light_raw=1000"
+  },
+  {
+    "time_ns": 11030922000,
+    "text": "HEALTH time_ms=11015 mode=idle imu=1 adc=1 base=0,0 cal=1 light=1000 alarm=0 stored=3 queued=0 queue_lost=0 rx_loss=0 tx_loss=0 pir_lost=0 storage_fault=0 storage_errors=0 durable_seq=3 crc_bad=0 load_estimate_permille=0 clock_resolution_us=1000 clock_gap_monitor=unavailable init_imu_us=29001 init_adc_us=30001 init_pir_us=17001"
+  },
+  {
+    "time_ns": 11063839875,
+    "text": "RXHEALTH time_ms=11015 failures=0 pending=0 state=34 irq=1 ore=0 ore_events=0"
+  },
+  {
+    "time_ns": 11988610850,
+    "text": "EVT seq=4 time_ms=11982 mode=idle src=CAL event=calibration_ready level=INFO value=0 detail=0"
+  },
+  {
+    "time_ns": 12021084300,
+    "text": "SAMPLE time_us=12015000 ax_mg=0 ay_mg=0 az_mg=1000 gx_mdps=0 gy_mdps=0 gz_mdps=0 light_raw=1000"
+  },
+  {
+    "time_ns": 12030782475,
+    "text": "HEALTH time_ms=12015 mode=idle imu=1 adc=1 base=1,0 cal=0 light=1000 alarm=0 stored=4 queued=0 queue_lost=0 rx_loss=0 tx_loss=0 pir_lost=0 storage_fault=0 storage_errors=0 durable_seq=4 crc_bad=0 load_estimate_permille=0 clock_resolution_us=1000 clock_gap_monitor=unavailable init_imu_us=29001 init_adc_us=30001 init_pir_us=17001"
+  },
+  {
+    "time_ns": 12063699825,
+    "text": "RXHEALTH time_ms=12015 failures=0 pending=0 state=34 irq=1 ore=0 ore_events=0"
+  },
+  {
+    "time_ns": 13021183575,
+    "text": "SAMPLE time_us=13015000 ax_mg=0 ay_mg=0 az_mg=1000 gx_mdps=0 gy_mdps=0 gz_mdps=0 light_raw=1000"
+  },
+  {
+    "time_ns": 13030882275,
+    "text": "HEALTH time_ms=13015 mode=idle imu=1 adc=1 base=1,0 cal=0 light=1000 alarm=0 stored=4 queued=0 queue_lost=0 rx_loss=0 tx_loss=0 pir_lost=0 storage_fault=0 storage_errors=0 durable_seq=4 crc_bad=0 load_estimate_permille=0 clock_resolution_us=1000 clock_gap_monitor=unavailable init_imu_us=29001 init_adc_us=30001 init_pir_us=17001"
+  },
+  {
+    "time_ns": 13063799625,
+    "text": "RXHEALTH time_ms=13015 failures=0 pending=0 state=34 irq=1 ore=0 ore_events=0"
+  },
+  {
+    "time_ns": 14021162150,
+    "text": "SAMPLE time_us=14015000 ax_mg=0 ay_mg=0 az_mg=1000 gx_mdps=0 gy_mdps=0 gz_mdps=0 light_raw=1000"
+  },
+  {
+    "time_ns": 14030860025,
+    "text": "HEALTH time_ms=14015 mode=idle imu=1 adc=1 base=1,0 cal=0 light=1000 alarm=0 stored=4 queued=0 queue_lost=0 rx_loss=0 tx_loss=0 pir_lost=0 storage_fault=0 storage_errors=0 durable_seq=4 crc_bad=0 load_estimate_permille=0 clock_resolution_us=1000 clock_gap_monitor=unavailable init_imu_us=29001 init_adc_us=30001 init_pir_us=17001"
+  },
+  {
+    "time_ns": 14063776175,
+    "text": "RXHEALTH time_ms=14015 failures=0 pending=0 state=34 irq=1 ore=0 ore_events=0"
+  },
+  {
+    "time_ns": 15001698225,
+    "text": "EVT seq=5 time_ms=14996 mode=idle src=GPIO event=operator_motion level=INFO value=1 detail=0"
+  },
+  {
+    "time_ns": 15011099000,
+    "text": "EVT seq=6 time_ms=15002 mode=idle src=IMU event=shock_candidate level=ALARM value=1599 detail=800"
+  },
+  {
+    "time_ns": 15021376800,
+    "text": "SAMPLE time_us=15015000 ax_mg=1599 ay_mg=0 az_mg=1000 gx_mdps=0 gy_mdps=0 gz_mdps=0 light_raw=1000"
+  },
+  {
+    "time_ns": 15031374550,
+    "text": "HEALTH time_ms=15015 mode=idle imu=1 adc=1 base=1,0 cal=0 light=1000 alarm=1 stored=5 queued=1 queue_lost=0 rx_loss=0 tx_loss=0 pir_lost=0 storage_fault=0 storage_errors=0 durable_seq=5 crc_bad=0 load_estimate_permille=0 clock_resolution_us=1000 clock_gap_monitor=unavailable init_imu_us=29001 init_adc_us=30001 init_pir_us=17001"
+  },
+  {
+    "time_ns": 15064292150,
+    "text": "RXHEALTH time_ms=15015 failures=0 pending=0 state=34 irq=1 ore=0 ore_events=0"
+  },
+  {
+    "time_ns": 15201585675,
+    "text": "EVT seq=7 time_ms=15196 mode=idle src=GPIO event=operator_motion level=INFO value=1 detail=0"
+  },
+  {
+    "time_ns": 15210985950,
+    "text": "EVT seq=8 time_ms=15202 mode=idle src=IMU event=shock_candidate level=ALARM value=1599 detail=800"
+  },
+  {
+    "time_ns": 15401685650,
+    "text": "EVT seq=9 time_ms=15396 mode=idle src=GPIO event=operator_motion level=INFO value=1 detail=0"
+  },
+  {
+    "time_ns": 15411086175,
+    "text": "EVT seq=10 time_ms=15402 mode=idle src=IMU event=shock_candidate level=ALARM value=1599 detail=800"
+  },
+  {
+    "time_ns": 15601699150,
+    "text": "EVT seq=11 time_ms=15596 mode=idle src=GPIO event=operator_motion level=INFO value=1 detail=0"
+  },
+  {
+    "time_ns": 15611198900,
+    "text": "EVT seq=12 time_ms=15602 mode=idle src=IMU event=shock_candidate level=ALARM value=1599 detail=800"
+  }
+]

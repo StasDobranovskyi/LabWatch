@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-17",
+  "board": "STM32C031C6 Nucleo48MHz",
+  "uart": "USART2 1152008N1",
+  "baseline_elf": "68ad56f961cc61401d4180da4f38c57bb263e9e41d264d67172b24f194466a10",
+  "rtos_elf": "3b4edc34714e89e44494c444bf6a1f16ba6bfb4a5c7fa53afe2c293318013041",
+  "nominal_input_wasm": "44af27fa81500ca8d11db9a679854339b2bd0d3a555705ea1f588e30bde2dc9f",
+  "initial_journal": "4096 bytesFF in frozenHEX/BIN, no retained measured journal image",
+  "time_methods": "HALmilliseconds with stated1/10ms quantization and independent nativeGPIO/CLOCK",
+  "product_difference": "integer vector math, FreeRTOS tasks and protected polling RX; compare complete implementations"
+}

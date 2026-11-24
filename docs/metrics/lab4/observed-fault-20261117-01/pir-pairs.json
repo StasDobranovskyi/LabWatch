@@ -1,0 +1,652 @@
+[
+  {
+    "input_ns": 2000000000,
+    "react_ns": 2001688125,
+    "latency_us": 1688.125
+  },
+  {
+    "input_ns": 4000000000,
+    "react_ns": 4000603225,
+    "latency_us": 603.225
+  },
+  {
+    "input_ns": 6000000000,
+    "react_ns": 6000570175,
+    "latency_us": 570.175
+  },
+  {
+    "input_ns": 8000000000,
+    "react_ns": 8000525300,
+    "latency_us": 525.3
+  },
+  {
+    "input_ns": 10000000000,
+    "react_ns": 10000459250,
+    "latency_us": 459.25
+  },
+  {
+    "input_ns": 12000000000,
+    "react_ns": 12000413325,
+    "latency_us": 413.325
+  },
+  {
+    "input_ns": 14000000000,
+    "react_ns": 14000400700,
+    "latency_us": 400.7
+  },
+  {
+    "input_ns": 16000000000,
+    "react_ns": 16000375800,
+    "latency_us": 375.8
+  },
+  {
+    "input_ns": 18000000000,
+    "react_ns": 18000328625,
+    "latency_us": 328.625
+  },
+  {
+    "input_ns": 20000000000,
+    "react_ns": 20000258150,
+    "latency_us": 258.15
+  },
+  {
+    "input_ns": 22000000000,
+    "react_ns": 22000251450,
+    "latency_us": 251.45
+  },
+  {
+    "input_ns": 24000000000,
+    "react_ns": 24000200100,
+    "latency_us": 200.1
+  },
+  {
+    "input_ns": 26000000000,
+    "react_ns": 26000188900,
+    "latency_us": 188.9
+  },
+  {
+    "input_ns": 28000000000,
+    "react_ns": 28000111425,
+    "latency_us": 111.425
+  },
+  {
+    "input_ns": 30000000000,
+    "react_ns": 30000059825,
+    "latency_us": 59.825
+  },
+  {
+    "input_ns": 32000000000,
+    "react_ns": 32000017650,
+    "latency_us": 17.65
+  },
+  {
+    "input_ns": 34000000000,
+    "react_ns": 34000965775,
+    "latency_us": 965.775
+  },
+  {
+    "input_ns": 36000000000,
+    "react_ns": 36000960325,
+    "latency_us": 960.325
+  },
+  {
+    "input_ns": 38000000000,
+    "react_ns": 38000899300,
+    "latency_us": 899.3
+  },
+  {
+    "input_ns": 40000000000,
+    "react_ns": 40000785175,
+    "latency_us": 785.175
+  },
+  {
+    "input_ns": 42000000000,
+    "react_ns": 42000745675,
+    "latency_us": 745.675
+  },
+  {
+    "input_ns": 44000000000,
+    "react_ns": 44000773450,
+    "latency_us": 773.45
+  },
+  {
+    "input_ns": 46000000000,
+    "react_ns": 46000718325,
+    "latency_us": 718.325
+  },
+  {
+    "input_ns": 48000000000,
+    "react_ns": 48000701375,
+    "latency_us": 701.375
+  },
+  {
+    "input_ns": 50000000000,
+    "react_ns": 50000671125,
+    "latency_us": 671.125
+  },
+  {
+    "input_ns": 52000000000,
+    "react_ns": 52000614775,
+    "latency_us": 614.775
+  },
+  {
+    "input_ns": 54000000000,
+    "react_ns": 54000492225,
+    "latency_us": 492.225
+  },
+  {
+    "input_ns": 56000000000,
+    "react_ns": 56000516050,
+    "latency_us": 516.05
+  },
+  {
+    "input_ns": 58000000000,
+    "react_ns": 58000483750,
+    "latency_us": 483.75
+  },
+  {
+    "input_ns": 60000000000,
+    "react_ns": 60000484725,
+    "latency_us": 484.725
+  },
+  {
+    "input_ns": 62000000000,
+    "react_ns": 62000392200,
+    "latency_us": 392.2
+  },
+  {
+    "input_ns": 64000000000,
+    "react_ns": 64000331100,
+    "latency_us": 331.1
+  },
+  {
+    "input_ns": 66000000000,
+    "react_ns": 66000354875,
+    "latency_us": 354.875
+  },
+  {
+    "input_ns": 68000000000,
+    "react_ns": 68000281725,
+    "latency_us": 281.725
+  },
+  {
+    "input_ns": 70000000000,
+    "react_ns": 70000665650,
+    "latency_us": 665.65
+  },
+  {
+    "input_ns": 72000000000,
+    "react_ns": 72000496325,
+    "latency_us": 496.325
+  },
+  {
+    "input_ns": 74000000000,
+    "react_ns": 74000312525,
+    "latency_us": 312.525
+  },
+  {
+    "input_ns": 76000000000,
+    "react_ns": 76000155225,
+    "latency_us": 155.225
+  },
+  {
+    "input_ns": 78000000000,
+    "react_ns": 78000052850,
+    "latency_us": 52.85
+  },
+  {
+    "input_ns": 80000000000,
+    "react_ns": 80000017750,
+    "latency_us": 17.75
+  },
+  {
+    "input_ns": 82000000000,
+    "react_ns": 82000961950,
+    "latency_us": 961.95
+  },
+  {
+    "input_ns": 84000000000,
+    "react_ns": 84000918275,
+    "latency_us": 918.275
+  },
+  {
+    "input_ns": 86000000000,
+    "react_ns": 86000871350,
+    "latency_us": 871.35
+  },
+  {
+    "input_ns": 88000000000,
+    "react_ns": 88000840850,
+    "latency_us": 840.85
+  },
+  {
+    "input_ns": 90000000000,
+    "react_ns": 90000836900,
+    "latency_us": 836.9
+  },
+  {
+    "input_ns": 92000000000,
+    "react_ns": 92003793350,
+    "latency_us": 3793.35
+  },
+  {
+    "input_ns": 94000000000,
+    "react_ns": 94003540075,
+    "latency_us": 3540.075
+  },
+  {
+    "input_ns": 96000000000,
+    "react_ns": 96003717050,
+    "latency_us": 3717.05
+  },
+  {
+    "input_ns": 98000000000,
+    "react_ns": 98003720125,
+    "latency_us": 3720.125
+  },
+  {
+    "input_ns": 100000000000,
+    "react_ns": 100000641775,
+    "latency_us": 641.775
+  },
+  {
+    "input_ns": 102000000000,
+    "react_ns": 102000607525,
+    "latency_us": 607.525
+  },
+  {
+    "input_ns": 104000000000,
+    "react_ns": 104000502825,
+    "latency_us": 502.825
+  },
+  {
+    "input_ns": 106000000000,
+    "react_ns": 106000459900,
+    "latency_us": 459.9
+  },
+  {
+    "input_ns": 108000000000,
+    "react_ns": 108000464050,
+    "latency_us": 464.05
+  },
+  {
+    "input_ns": 110000000000,
+    "react_ns": 110003200025,
+    "latency_us": 3200.025
+  },
+  {
+    "input_ns": 112000000000,
+    "react_ns": 112000673100,
+    "latency_us": 673.1
+  },
+  {
+    "input_ns": 114000000000,
+    "react_ns": 114000754975,
+    "latency_us": 754.975
+  },
+  {
+    "input_ns": 116000000000,
+    "react_ns": 116000599000,
+    "latency_us": 599.0
+  },
+  {
+    "input_ns": 118000000000,
+    "react_ns": 118000598475,
+    "latency_us": 598.475
+  },
+  {
+    "input_ns": 120000000000,
+    "react_ns": 120000197850,
+    "latency_us": 197.85
+  },
+  {
+    "input_ns": 122000000000,
+    "react_ns": 122000175475,
+    "latency_us": 175.475
+  },
+  {
+    "input_ns": 124000000000,
+    "react_ns": 124000131800,
+    "latency_us": 131.8
+  },
+  {
+    "input_ns": 126000000000,
+    "react_ns": 126000088375,
+    "latency_us": 88.375
+  },
+  {
+    "input_ns": 128000000000,
+    "react_ns": 128000022825,
+    "latency_us": 22.825
+  },
+  {
+    "input_ns": 130000000000,
+    "react_ns": 130003899025,
+    "latency_us": 3899.025
+  },
+  {
+    "input_ns": 132000000000,
+    "react_ns": 132003977975,
+    "latency_us": 3977.975
+  },
+  {
+    "input_ns": 134000000000,
+    "react_ns": 134004062200,
+    "latency_us": 4062.2
+  },
+  {
+    "input_ns": 136000000000,
+    "react_ns": 136003722100,
+    "latency_us": 3722.1
+  },
+  {
+    "input_ns": 138000000000,
+    "react_ns": 138003877875,
+    "latency_us": 3877.875
+  },
+  {
+    "input_ns": 140000000000,
+    "react_ns": 140000699350,
+    "latency_us": 699.35
+  },
+  {
+    "input_ns": 142000000000,
+    "react_ns": 142000780150,
+    "latency_us": 780.15
+  },
+  {
+    "input_ns": 144000000000,
+    "react_ns": 144000616425,
+    "latency_us": 616.425
+  },
+  {
+    "input_ns": 146000000000,
+    "react_ns": 146000633025,
+    "latency_us": 633.025
+  },
+  {
+    "input_ns": 148000000000,
+    "react_ns": 148000639175,
+    "latency_us": 639.175
+  },
+  {
+    "input_ns": 150000000000,
+    "react_ns": 150003364450,
+    "latency_us": 3364.45
+  },
+  {
+    "input_ns": 152000000000,
+    "react_ns": 152000496550,
+    "latency_us": 496.55
+  },
+  {
+    "input_ns": 154000000000,
+    "react_ns": 154000513400,
+    "latency_us": 513.4
+  },
+  {
+    "input_ns": 156000000000,
+    "react_ns": 156000416375,
+    "latency_us": 416.375
+  },
+  {
+    "input_ns": 158000000000,
+    "react_ns": 158000384325,
+    "latency_us": 384.325
+  },
+  {
+    "input_ns": 160000000000,
+    "react_ns": 160000360250,
+    "latency_us": 360.25
+  },
+  {
+    "input_ns": 162000000000,
+    "react_ns": 162000360975,
+    "latency_us": 360.975
+  },
+  {
+    "input_ns": 164000000000,
+    "react_ns": 164000315550,
+    "latency_us": 315.55
+  },
+  {
+    "input_ns": 166000000000,
+    "react_ns": 166000267125,
+    "latency_us": 267.125
+  },
+  {
+    "input_ns": 168000000000,
+    "react_ns": 168000206600,
+    "latency_us": 206.6
+  },
+  {
+    "input_ns": 170000000000,
+    "react_ns": 170000325450,
+    "latency_us": 325.45
+  },
+  {
+    "input_ns": 172000000000,
+    "react_ns": 172000126525,
+    "latency_us": 126.525
+  },
+  {
+    "input_ns": 174000000000,
+    "react_ns": 174000053050,
+    "latency_us": 53.05
+  },
+  {
+    "input_ns": 176000000000,
+    "react_ns": 176000041350,
+    "latency_us": 41.35
+  },
+  {
+    "input_ns": 178000000000,
+    "react_ns": 178000912175,
+    "latency_us": 912.175
+  },
+  {
+    "input_ns": 180000000000,
+    "react_ns": 180000913850,
+    "latency_us": 913.85
+  },
+  {
+    "input_ns": 182000000000,
+    "react_ns": 182000887775,
+    "latency_us": 887.775
+  },
+  {
+    "input_ns": 184000000000,
+    "react_ns": 184000885250,
+    "latency_us": 885.25
+  },
+  {
+    "input_ns": 186000000000,
+    "react_ns": 186000800675,
+    "latency_us": 800.675
+  },
+  {
+    "input_ns": 188000000000,
+    "react_ns": 188000807325,
+    "latency_us": 807.325
+  },
+  {
+    "input_ns": 190000000000,
+    "react_ns": 190000769825,
+    "latency_us": 769.825
+  },
+  {
+    "input_ns": 192000000000,
+    "react_ns": 192000703550,
+    "latency_us": 703.55
+  },
+  {
+    "input_ns": 194000000000,
+    "react_ns": 194000576550,
+    "latency_us": 576.55
+  },
+  {
+    "input_ns": 196000000000,
+    "react_ns": 196000627875,
+    "latency_us": 627.875
+  },
+  {
+    "input_ns": 198000000000,
+    "react_ns": 198000593050,
+    "latency_us": 593.05
+  },
+  {
+    "input_ns": 200000000000,
+    "react_ns": 200000567750,
+    "latency_us": 567.75
+  },
+  {
+    "input_ns": 202000000000,
+    "react_ns": 202000510125,
+    "latency_us": 510.125
+  },
+  {
+    "input_ns": 204000000000,
+    "react_ns": 204000456275,
+    "latency_us": 456.275
+  },
+  {
+    "input_ns": 206000000000,
+    "react_ns": 206000429700,
+    "latency_us": 429.7
+  },
+  {
+    "input_ns": 208000000000,
+    "react_ns": 208000356050,
+    "latency_us": 356.05
+  },
+  {
+    "input_ns": 210000000000,
+    "react_ns": 210000244375,
+    "latency_us": 244.375
+  },
+  {
+    "input_ns": 212000000000,
+    "react_ns": 212000203675,
+    "latency_us": 203.675
+  },
+  {
+    "input_ns": 214000000000,
+    "react_ns": 214000221700,
+    "latency_us": 221.7
+  },
+  {
+    "input_ns": 216000000000,
+    "react_ns": 216000214000,
+    "latency_us": 214.0
+  },
+  {
+    "input_ns": 218000000000,
+    "react_ns": 218000178500,
+    "latency_us": 178.5
+  },
+  {
+    "input_ns": 220000000000,
+    "react_ns": 220000145775,
+    "latency_us": 145.775
+  },
+  {
+    "input_ns": 222000000000,
+    "react_ns": 222000102775,
+    "latency_us": 102.775
+  },
+  {
+    "input_ns": 224000000000,
+    "react_ns": 224000951725,
+    "latency_us": 951.725
+  },
+  {
+    "input_ns": 226000000000,
+    "react_ns": 226000031025,
+    "latency_us": 31.025
+  },
+  {
+    "input_ns": 228000000000,
+    "react_ns": 228000915725,
+    "latency_us": 915.725
+  },
+  {
+    "input_ns": 230000000000,
+    "react_ns": 230000904250,
+    "latency_us": 904.25
+  },
+  {
+    "input_ns": 232000000000,
+    "react_ns": 232000899050,
+    "latency_us": 899.05
+  },
+  {
+    "input_ns": 234000000000,
+    "react_ns": 234000810225,
+    "latency_us": 810.225
+  },
+  {
+    "input_ns": 236000000000,
+    "react_ns": 236000822825,
+    "latency_us": 822.825
+  },
+  {
+    "input_ns": 238000000000,
+    "react_ns": 238000716375,
+    "latency_us": 716.375
+  },
+  {
+    "input_ns": 240000000000,
+    "react_ns": 240000735475,
+    "latency_us": 735.475
+  },
+  {
+    "input_ns": 242000000000,
+    "react_ns": 242000691725,
+    "latency_us": 691.725
+  },
+  {
+    "input_ns": 244000000000,
+    "react_ns": 244000537175,
+    "latency_us": 537.175
+  },
+  {
+    "input_ns": 246000000000,
+    "react_ns": 246000602875,
+    "latency_us": 602.875
+  },
+  {
+    "input_ns": 248000000000,
+    "react_ns": 248000514775,
+    "latency_us": 514.775
+  },
+  {
+    "input_ns": 250000000000,
+    "react_ns": 250000466925,
+    "latency_us": 466.925
+  },
+  {
+    "input_ns": 252000000000,
+    "react_ns": 252000436850,
+    "latency_us": 436.85
+  },
+  {
+    "input_ns": 254000000000,
+    "react_ns": 254000404800,
+    "latency_us": 404.8
+  },
+  {
+    "input_ns": 256000000000,
+    "react_ns": 256000367050,
+    "latency_us": 367.05
+  },
+  {
+    "input_ns": 258000000000,
+    "react_ns": 258000367025,
+    "latency_us": 367.025
+  },
+  {
+    "input_ns": 260000000000,
+    "react_ns": 260000280700,
+    "latency_us": 280.7
+  }
+]

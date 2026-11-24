@@ -1,0 +1,132 @@
+{
+  "scenario": "S1",
+  "window_native_ms": [
+    20000,
+    145000
+  ],
+  "fixture_sha256": {
+    "diagram.json": "63f6069481034cc1ecb19f71fc12eecc3d6e06fab6cd8eb910c3dd8f26778c5b",
+    "labwatch-input.c": "e61c0c9b09e6e2f01e43da2f7eb5d7eceff97661e67b40be54808c14eb187a03",
+    "labwatch-input.chip.wasm": "f5c81691482116f431c8fb2e8f17164f6e71085acd28726ec82f4c362a27225d"
+  },
+  "superloop": {
+    "run": "observed-S1-20261124-pair-01",
+    "local_date": "2026-11-24",
+    "elf": "68ad56f961cc61401d4180da4f38c57bb263e9e41d264d67172b24f194466a10",
+    "uart": "67018e57b893a3d32d4bbb9ebdffc1760124d94e1f08aa72a227b20ca82dd635",
+    "vcd": "7ef229193e382da8deb1403d0532ccf66d6fa15f35ab5b858c991725f5af4b9d",
+    "IMU": {
+      "releases": 6250,
+      "period_us": {
+        "n": 6249,
+        "min": 14638.625,
+        "avg": 19999.577504400702,
+        "max": 25457.025
+      },
+      "jitter_us": {
+        "n": 6249,
+        "min": -5361.375,
+        "avg": -0.4224955992959271,
+        "max": 5457.0250000000015
+      },
+      "pulse_width_us": {
+        "n": 6250,
+        "min": 1890.2,
+        "avg": 1894.071984,
+        "max": 1961.775
+      }
+    },
+    "ADC": {
+      "releases": 2500,
+      "period_us": {
+        "n": 2499,
+        "min": 42689.15,
+        "avg": 49998.23038215286,
+        "max": 57279.675
+      },
+      "jitter_us": {
+        "n": 2499,
+        "min": -7310.8499999999985,
+        "avg": -1.7696178471388242,
+        "max": 7279.675000000003
+      },
+      "pulse_width_us": {
+        "n": 2500,
+        "min": 51.325,
+        "avg": 54.95823,
+        "max": 68.125
+      }
+    },
+    "PIR": {
+      "inputs": 0,
+      "latency_us": {
+        "n": 0
+      }
+    }
+  },
+  "freertos": {
+    "run": "rtos-S1-tick100-bitmap-20261124-01",
+    "local_date": "2026-11-24",
+    "elf": "b55d5d2d3a095f7b82251aaae4c6bb1059a700b99860b4b38915caf307633a93",
+    "uart": "89f52e91e2f26c549bce3d9982f44e5f0a21d3dee1772c3a454ef417d603a679",
+    "vcd": "6fc2268866b4cf2d3fd6a2965a9549a09cc4daab9b30b2c0e8fb38b4e97433b9",
+    "IMU": {
+      "releases": 6250,
+      "period_us": {
+        "n": 6249,
+        "min": 14666.8,
+        "avg": 19999.95845735318,
+        "max": 25377.35
+      },
+      "jitter_us": {
+        "n": 6249,
+        "min": -5333.200000000001,
+        "avg": -0.04154264682246749,
+        "max": 5377.3499999999985
+      },
+      "pulse_width_us": {
+        "n": 6250,
+        "min": 2067.825,
+        "avg": 2073.114408,
+        "max": 2183.125
+      }
+    },
+    "ADC": {
+      "releases": 2500,
+      "period_us": {
+        "n": 2499,
+        "min": 42376.975,
+        "avg": 49996.891346538614,
+        "max": 57681.275
+      },
+      "jitter_us": {
+        "n": 2499,
+        "min": -7623.0250000000015,
+        "avg": -3.1086534613854044,
+        "max": 7681.2750000000015
+      },
+      "pulse_width_us": {
+        "n": 2500,
+        "min": 48.3,
+        "avg": 51.86584,
+        "max": 65.025
+      }
+    },
+    "PIR": {
+      "inputs": 0,
+      "latency_us": {
+        "n": 0
+      }
+    }
+  },
+  "differences": {
+    "IMU_jitter_us_max": {
+      "delta": -79.67500000000291,
+      "delta_percent": -1.4600446213825828
+    },
+    "ADC_jitter_us_max": {
+      "delta": 401.59999999999854,
+      "delta_percent": 5.51672979906381
+    }
+  }
+}

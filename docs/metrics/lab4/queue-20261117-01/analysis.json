@@ -1,0 +1,39 @@
+{
+  "vcd_sha256": "f2265a754f3ff24345480a35264bcd49f9f6410eaf0eb63664683ba6ef7e9194",
+  "capture_end_ns": 20887361775,
+  "window_start_ns": 1507555025,
+  "window_end_ns": 4913507925,
+  "uart_lines": 39,
+  "uart_bad_stop_bits": 0,
+  "collector_lines_found_on_wire": 39,
+  "collector_nonempty_lines": 39,
+  "tick_width_us": {
+    "n": 3406,
+    "min": 9.95,
+    "avg": 15.716918672930124,
+    "max": 47.275
+  },
+  "tick_period_us": {
+    "n": 3405,
+    "min": 963.1,
+    "avg": 999.9791629955947,
+    "max": 1036.775
+  },
+  "tick_pin_fraction": 0.015717136017940822,
+  "task_pin_shares": {
+    "0": 0.9979680282719118,
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0020319717280881952
+  },
+  "task_pin_scope": "0=IDLE/coord/other;1=front;2=sensor;3=journal; includes IRQ and kernel between hooks",
+  "clock_resolution_note": "HAL-based UART times quantised 1 ms or 10 ms; native VCD is primary fine timing",
+  "notify_wire_us": {
+    "n": 0
+  },
+  "periodic_wire_interval_us": {
+    "n": 0
+  },
+  "native_stop_export_verified": true,
+  "raw_uart_matches_wire": true
+}

@@ -1,0 +1,25 @@
+{
+  "health_n": 3624,
+  "load_estimate_permille": {
+    "min": 105,
+    "avg": 111.2342715231788,
+    "max": 134,
+    "scope": "instrumented work estimate, not total CPU utilization"
+  },
+  "last_statistics": {
+    "FLASH": "FLASH erases=0 rejected=0 bad_offset=0 bad_word=0",
+    "rx": "STAT name=rx n=3361843 min_us=0 avg_us=5 max_us=2000 jitter_min_us=0 jitter_max_us=12000 skipped=248218 deadline_misses=0",
+    "pir": "STAT name=pir n=3353293 min_us=0 avg_us=0 max_us=2000 jitter_min_us=0 jitter_max_us=12000 skipped=256788 deadline_misses=0",
+    "retry": "STAT name=retry n=3611 min_us=0 avg_us=7 max_us=4000 jitter_min_us=-9000 jitter_max_us=9000 skipped=0 deadline_misses=0",
+    "imu": "STAT name=imu n=180507 min_us=1000 avg_us=2003 max_us=3000 jitter_min_us=-8000 jitter_max_us=8000 skipped=0 deadline_misses=0",
+    "adc": "STAT name=adc n=72203 min_us=0 avg_us=0 max_us=1000 jitter_min_us=-10000 jitter_max_us=10000 skipped=0 deadline_misses=0",
+    "journal": "STAT name=journal n=180508 min_us=0 avg_us=2 max_us=2000 jitter_min_us=-9000 jitter_max_us=9000 skipped=0 deadline_misses=0",
+    "telemetry": "STAT name=telemetry n=3611 min_us=4000 avg_us=5639 max_us=7000 jitter_min_us=-8000 jitter_max_us=4000 skipped=0 deadline_misses=0",
+    "loop": "STAT name=loop n=31944113 min_us=0 avg_us=69 max_us=13000 jitter_min_us=0 jitter_max_us=0 skipped=0 deadline_misses=0",
+    "pir_irq_to_dispatch": "STAT name=pir_irq_to_dispatch n=120 min_us=0 avg_us=1783 max_us=9000 jitter_min_us=0 jitter_max_us=0 skipped=0 deadline_misses=0",
+    "command_rx_to_dispatch": "STAT name=command_rx_to_dispatch n=93 min_us=0 avg_us=913 max_us=7000 jitter_min_us=0 jitter_max_us=0 skipped=0 deadline_misses=0",
+    "MEM": "MEM stack_used=1116 stack_reserve=2048 heap_peak=0"
+  },
+  "errors_first": null,
+  "ELF_sha256": "68ad56f961cc61401d4180da4f38c57bb263e9e41d264d67172b24f194466a10"
+}

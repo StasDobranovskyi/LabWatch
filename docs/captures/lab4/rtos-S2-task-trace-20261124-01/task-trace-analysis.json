@@ -1,0 +1,134 @@
+{
+  "source": "capture.saved.vcd",
+  "vcd_sha256": "c83bcfa7cad8e787729736085b39608b91340ca9d0787f9b3acb72dbbf2d28b2",
+  "native_end_ns": 2399628986175,
+  "task_ids": {
+    "0": "idle",
+    "1": "front",
+    "2": "sensor",
+    "3": "journal"
+  },
+  "method": "GPIO state emitted by FreeRTOS task switches; durations include interrupt time while that state is displayed.",
+  "windows": {
+    "before": {
+      "start_ns": 2290017556950,
+      "end_ns": 2310017556950,
+      "scheduled_task_gpio": {
+        "idle": {
+          "duration_ns": 16724273925,
+          "segments": 2000
+        },
+        "front": {
+          "duration_ns": 840364450,
+          "segments": 3399
+        },
+        "sensor": {
+          "duration_ns": 2308645875,
+          "segments": 3401
+        },
+        "journal": {
+          "duration_ns": 126715750,
+          "segments": 1000
+        }
+      },
+      "rising_edges": {
+        "PIR": 1,
+        "IMU": 1000,
+        "REACT": 0,
+        "ADC": 400,
+        "CLOCK_1HZ": 20,
+        "LED": 10
+      }
+    },
+    "immediate": {
+      "start_ns": 2310017556950,
+      "end_ns": 2311017556950,
+      "scheduled_task_gpio": {
+        "idle": {
+          "duration_ns": 970830025,
+          "segments": 90
+        },
+        "front": {
+          "duration_ns": 0,
+          "segments": 0
+        },
+        "sensor": {
+          "duration_ns": 22944500,
+          "segments": 82
+        },
+        "journal": {
+          "duration_ns": 6225475,
+          "segments": 50
+        }
+      },
+      "rising_edges": {
+        "PIR": 0,
+        "IMU": 1,
+        "REACT": 0,
+        "ADC": 20,
+        "CLOCK_1HZ": 1,
+        "LED": 0
+      }
+    },
+    "next_20_seconds": {
+      "start_ns": 2311017556950,
+      "end_ns": 2331017556950,
+      "scheduled_task_gpio": {
+        "idle": {
+          "duration_ns": 19448836525,
+          "segments": 1800
+        },
+        "front": {
+          "duration_ns": 0,
+          "segments": 0
+        },
+        "sensor": {
+          "duration_ns": 426652825,
+          "segments": 1581
+        },
+        "journal": {
+          "duration_ns": 124510650,
+          "segments": 1000
+        }
+      },
+      "rising_edges": {
+        "PIR": 0,
+        "IMU": 0,
+        "REACT": 0,
+        "ADC": 400,
+        "CLOCK_1HZ": 20,
+        "LED": 0
+      }
+    },
+    "tail": {
+      "start_ns": 2331017556950,
+      "end_ns": 2399628986175,
+      "scheduled_task_gpio": {
+        "idle": {
+          "duration_ns": 66719191775,
+          "segments": 6176
+        },
+        "front": {
+          "duration_ns": 0,
+          "segments": 0
+        },
+        "sensor": {
+          "duration_ns": 1465042200,
+          "segments": 5420
+        },
+        "journal": {
+          "duration_ns": 427195250,
+          "segments": 3431
+        }
+      },
+      "rising_edges": {
+        "PIR": 2,
+        "IMU": 0,
+        "REACT": 0,
+        "ADC": 1373,
+        "CLOCK_1HZ": 69,
+        "LED": 0
+      }
+    }
+  }
+}

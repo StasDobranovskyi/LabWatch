@@ -1,0 +1,1 @@
+{"name":"LabWatch deterministic inputs","author":"LabWatch","pins":["PIR","ADC","SCL","SDA","SDA_FORCE","UART_TX"],"controls":[{"id":"scenario","label":"Scenario","type":"range","min":0,"max":6,"step":1}]}

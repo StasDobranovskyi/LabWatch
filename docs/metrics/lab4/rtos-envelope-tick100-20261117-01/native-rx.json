@@ -1,0 +1,22 @@
+[
+  {
+    "time_ns": 1000034725,
+    "text": "W\ufffd\ufffd\ufffd\ufffd\ufffd"
+  },
+  {
+    "time_ns": 1500000000,
+    "text": "mode work"
+  },
+  {
+    "time_ns": 2000000000,
+    "text": "calibrate"
+  },
+  {
+    "time_ns": 35000000000,
+    "text": "stats"
+  },
+  {
+    "time_ns": 35000520875,
+    "text": "storage"
+  }
+]

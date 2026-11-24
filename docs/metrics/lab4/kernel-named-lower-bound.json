@@ -1,0 +1,182 @@
+{
+  "method": "Unique nm text-symbol addresses with identifiable FreeRTOS task/queue/list/heap/port names; excludes inlined merged LTO routines; lower bound only",
+  "ELF": "3b4edc34714e89e44494c444bf6a1f16ba6bfb4a5c7fa53afe2c293318013041",
+  "lower_bound_bytes": 3824,
+  "symbols": [
+    {
+      "symbol": "SVC_Handler",
+      "address": "08005ddc",
+      "bytes": 2
+    },
+    {
+      "symbol": "vClearInterruptMaskFromISR",
+      "address": "08005e44",
+      "bytes": 6
+    },
+    {
+      "symbol": "ulSetInterruptMaskFromISR",
+      "address": "08005e3c",
+      "bytes": 8
+    },
+    {
+      "symbol": "vTaskSuspendAll",
+      "address": "08000b54",
+      "bytes": 16
+    },
+    {
+      "symbol": "prvIdleTask",
+      "address": "08001770",
+      "bytes": 20
+    },
+    {
+      "symbol": "vPortEnterCritical",
+      "address": "08005df8",
+      "bytes": 24
+    },
+    {
+      "symbol": "vPortYield",
+      "address": "08005de0",
+      "bytes": 24
+    },
+    {
+      "symbol": "prvResetNextTaskUnblockTime",
+      "address": "08000c24",
+      "bytes": 28
+    },
+    {
+      "symbol": "vTaskPlaceOnEventList",
+      "address": "08000d1c",
+      "bytes": 28
+    },
+    {
+      "symbol": "pxPortInitialiseStack",
+      "address": "08005dbc",
+      "bytes": 32
+    },
+    {
+      "symbol": "xTaskGetSchedulerState",
+      "address": "08000c40",
+      "bytes": 32
+    },
+    {
+      "symbol": "lw_kernel_tick",
+      "address": "08005e94",
+      "bytes": 36
+    },
+    {
+      "symbol": "prvCopyDataFromQueue",
+      "address": "080018dc",
+      "bytes": 36
+    },
+    {
+      "symbol": "prvTaskExitError",
+      "address": "08005d94",
+      "bytes": 40
+    },
+    {
+      "symbol": "vPortSetupTimerInterrupt",
+      "address": "08005eb8",
+      "bytes": 40
+    },
+    {
+      "symbol": "vPortExitCritical",
+      "address": "08005e10",
+      "bytes": 44
+    },
+    {
+      "symbol": "vListInsert",
+      "address": "08000c60",
+      "bytes": 46
+    },
+    {
+      "symbol": "vPortStartFirstTask",
+      "address": "08005d60",
+      "bytes": 52
+    },
+    {
+      "symbol": "xPortStartScheduler",
+      "address": "08005ee0",
+      "bytes": 60
+    },
+    {
+      "symbol": "PendSV_Handler",
+      "address": "08005e50",
+      "bytes": 68
+    },
+    {
+      "symbol": "prvInsertBlockIntoFreeList",
+      "address": "08000d38",
+      "bytes": 68
+    },
+    {
+      "symbol": "xTaskCheckForTimeOut",
+      "address": "080016a0",
+      "bytes": 88
+    },
+    {
+      "symbol": "xTaskDelayUntil.isra.0",
+      "address": "08004598",
+      "bytes": 92
+    },
+    {
+      "symbol": "prvUnlockQueue",
+      "address": "080016f8",
+      "bytes": 120
+    },
+    {
+      "symbol": "prvAddCurrentTaskToDelayedList",
+      "address": "08000c8e",
+      "bytes": 142
+    },
+    {
+      "symbol": "xQueueGenericReset.constprop.0.isra.0",
+      "address": "08001784",
+      "bytes": 148
+    },
+    {
+      "symbol": "xTaskRemoveFromEventList",
+      "address": "08000b64",
+      "bytes": 192
+    },
+    {
+      "symbol": "vTaskSwitchContext",
+      "address": "08004a6c",
+      "bytes": 200
+    },
+    {
+      "symbol": "prvListTasksWithinSingleList",
+      "address": "08002bb0",
+      "bytes": 204
+    },
+    {
+      "symbol": "xTaskResumeAll",
+      "address": "08002954",
+      "bytes": 260
+    },
+    {
+      "symbol": "pvPortMalloc",
+      "address": "08002c7c",
+      "bytes": 268
+    },
+    {
+      "symbol": "xQueueReceive.constprop.0",
+      "address": "08002fe0",
+      "bytes": 292
+    },
+    {
+      "symbol": "xTaskIncrementTick",
+      "address": "0800281c",
+      "bytes": 312
+    },
+    {
+      "symbol": "xQueueGenericSend.constprop.0",
+      "address": "08002d88",
+      "bytes": 316
+    },
+    {
+      "symbol": "xTaskCreate.constprop.0",
+      "address": "080043b8",
+      "bytes": 480
+    }
+  ]
+}

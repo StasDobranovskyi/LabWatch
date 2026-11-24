@@ -1,0 +1,18 @@
+[
+  {
+    "time_ns": 1507506500,
+    "text": "IAG source=3dbe43405fba892f3bd339728551c5f1585acd0f6298264ed294ab4ffe9a8d6a"
+  },
+  {
+    "time_ns": 1515234300,
+    "text": "DIAG start mode=2 tick_hz=1000 heap=5400"
+  },
+  {
+    "time_ns": 1519419600,
+    "text": "STACK before free_words=38 check=2"
+  },
+  {
+    "time_ns": 1523033000,
+    "text": "FATAL stack front"
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "time_ns": 5852750,
+    "text": "BOOT product=LabWatch-OS-DIAG source=3dbe43405fba892f3bd339728551c5f1585acd0f6298264ed294ab4ffe9a8d6a base=f196637d3d0a"
+  },
+  {
+    "time_ns": 1507555025,
+    "text": "DIAG source=3dbe43405fba892f3bd339728551c5f1585acd0f6298264ed294ab4ffe9a8d6a"
+  },
+  {
+    "time_ns": 1515382475,
+    "text": "DIAG start mode=4 tick_hz=1000 heap=5400"
+  },
+  {
+    "time_ns": 1520196000,
+    "text": "QUEUE n=0 accepted=4 lost=96 timeout=1 wait_us=10000 drained=4"
+  },
+  {
+    "time_ns": 1632092925,
+    "text": "QUEUE n=1 accepted=4 lost=96 timeout=1 wait_us=10000 drained=8"
+  },
+  {
+    "time_ns": 1744104575,
+    "text": "QUEUE n=2 accepted=4 lost=96 timeout=1 wait_us=10000 drained=12"
+  },
+  {
+    "time_ns": 1856102250,
+    "text": "QUEUE n=3 accepted=4 lost=96 timeout=1 wait_us=10000 drained=16"
+  },
+  {
+    "time_ns": 1968125650,
+    "text": "QUEUE n=4 accepted=4 lost=96 timeout=1 wait_us=10000 drained=20"
+  },
+  {
+    "time_ns": 2080028350,
+    "text": "QUEUE n=5 accepted=4 lost=96 timeout=1 wait_us=10000 drained=24"
+  },
+  {
+    "time_ns": 2191121025,
+    "text": "QUEUE n=6 accepted=4 lost=96 timeout=1 wait_us=10000 drained=28"
+  },
+  {
+    "time_ns": 2303118175,
+    "text": "QUEUE n=7 accepted=4 lost=96 timeout=1 wait_us=10000 drained=32"
+  },
+  {
+    "time_ns": 2415115850,
+    "text": "QUEUE n=8 accepted=4 lost=96 timeout=1 wait_us=10000 drained=36"
+  },
+  {
+    "time_ns": 2527019025,
+    "text": "QUEUE n=9 accepted=4 lost=96 timeout=1 wait_us=10000 drained=40"
+  },
+  {
+    "time_ns": 2638125700,
+    "text": "QUEUE n=10 accepted=4 lost=96 timeout=1 wait_us=10000 drained=44"
+  },
+  {
+    "time_ns": 2750123375,
+    "text": "QUEUE n=11 accepted=4 lost=96 timeout=1 wait_us=10000 drained=48"
+  },
+  {
+    "time_ns": 2862120525,
+    "text": "QUEUE n=12 accepted=4 lost=96 timeout=1 wait_us=10000 drained=52"
+  },
+  {
+    "time_ns": 2974118200,
+    "text": "QUEUE n=13 accepted=4 lost=96 timeout=1 wait_us=10000 drained=56"
+  },
+  {
+    "time_ns": 3086117375,
+    "text": "QUEUE n=14 accepted=4 lost=96 timeout=1 wait_us=10000 drained=60"
+  },
+  {
+    "time_ns": 3198115025,
+    "text": "QUEUE n=15 accepted=4 lost=96 timeout=1 wait_us=10000 drained=64"
+  },
+  {
+    "time_ns": 3310112700,
+    "text": "QUEUE n=16 accepted=4 lost=96 timeout=1 wait_us=10000 drained=68"
+  },
+  {
+    "time_ns": 3422109875,
+    "text": "QUEUE n=17 accepted=4 lost=96 timeout=1 wait_us=10000 drained=72"
+  },
+  {
+    "time_ns": 3534107525,
+    "text": "QUEUE n=18 accepted=4 lost=96 timeout=1 wait_us=10000 drained=76"
+  },
+  {
+    "time_ns": 3646104700,
+    "text": "QUEUE n=19 accepted=4 lost=96 timeout=1 wait_us=10000 drained=80"
+  },
+  {
+    "time_ns": 3758111375,
+    "text": "QUEUE n=20 accepted=4 lost=96 timeout=1 wait_us=10000 drained=84"
+  },
+  {
+    "time_ns": 3870109025,
+    "text": "QUEUE n=21 accepted=4 lost=96 timeout=1 wait_us=10000 drained=88"
+  },
+  {
+    "time_ns": 3982106200,
+    "text": "QUEUE n=22 accepted=4 lost=96 timeout=1 wait_us=10000 drained=92"
+  },
+  {
+    "time_ns": 4094103875,
+    "text": "QUEUE n=23 accepted=4 lost=96 timeout=1 wait_us=10000 drained=96"
+  },
+  {
+    "time_ns": 4206117025,
+    "text": "QUEUE n=24 accepted=4 lost=96 timeout=1 wait_us=10000 drained=100"
+  },
+  {
+    "time_ns": 4318019725,
+    "text": "QUEUE n=25 accepted=4 lost=96 timeout=1 wait_us=10000 drained=104"
+  },
+  {
+    "time_ns": 4429112375,
+    "text": "QUEUE n=26 accepted=4 lost=96 timeout=1 wait_us=10000 drained=108"
+  },
+  {
+    "time_ns": 4541112050,
+    "text": "QUEUE n=27 accepted=4 lost=96 timeout=1 wait_us=10000 drained=112"
+  },
+  {
+    "time_ns": 4653107225,
+    "text": "QUEUE n=28 accepted=4 lost=96 timeout=1 wait_us=10000 drained=116"
+  },
+  {
+    "time_ns": 4765010400,
+    "text": "QUEUE n=29 accepted=4 lost=96 timeout=1 wait_us=10000 drained=120"
+  },
+  {
+    "time_ns": 4868411500,
+    "text": "OS tick_hz=1000 heap_total=5400 heap_free=1800 heap_min=1800 switches=215 runtime_clock_resolution_us=1000 msp_used=800"
+  },
+  {
+    "time_ns": 4880523900,
+    "text": "TASK name=coord runtime_ms=62 total_ms=4862 free_min_words=80 priority=4 state=0"
+  },
+  {
+    "time_ns": 4888695200,
+    "text": "TASK name=IDLE runtime_ms=4796 total_ms=4862 free_min_words=52 priority=0 state=1"
+  },
+  {
+    "time_ns": 4896966150,
+    "text": "TASK name=journal runtime_ms=2 total_ms=4862 free_min_words=158 priority=1 state=3"
+  },
+  {
+    "time_ns": 4905336675,
+    "text": "TASK name=front runtime_ms=0 total_ms=4862 free_min_words=234 priority=3 state=3"
+  },
+  {
+    "time_ns": 4913507925,
+    "text": "DIAG done mode=4"
+  }
+]

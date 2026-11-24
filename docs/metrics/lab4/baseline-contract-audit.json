@@ -1,0 +1,43 @@
+{
+  "normal-S1": {
+    "window_ms": [
+      1000,
+      140000
+    ],
+    "LED_transitions": 140,
+    "transition_interval_ms": {
+      "n": 139,
+      "min": 999.8218,
+      "avg": 999.9796694244604,
+      "max": 1000.136775
+    },
+    "LED_level_at_start": 0
+  },
+  "error-FR": {
+    "window_ms": [
+      451000,
+      459000
+    ],
+    "LED_transitions": 40,
+    "transition_interval_ms": {
+      "n": 39,
+      "min": 198.209275,
+      "avg": 199.99421346153846,
+      "max": 201.785675
+    },
+    "LED_level_at_start": 1
+  },
+  "alarm-FR": {
+    "window_ms": [
+      17000,
+      50000
+    ],
+    "LED_transitions": 0,
+    "LED_level_at_start": 1
+  },
+  "IMU_retry": {
+    "retries_in_18s": 0,
+    "intervals_ms": [],
+    "scope": "Read marker not raised around initialization retries; rate is checked in portable transport test and source, not inferred from absent GPIO edges."
+  }
+}

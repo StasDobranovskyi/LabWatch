@@ -1,0 +1,14 @@
+[
+  {
+    "time_ns": 1000000000,
+    "text": "version"
+  },
+  {
+    "time_ns": 145000000000,
+    "text": "stats"
+  },
+  {
+    "time_ns": 145000520875,
+    "text": "storage"
+  }
+]

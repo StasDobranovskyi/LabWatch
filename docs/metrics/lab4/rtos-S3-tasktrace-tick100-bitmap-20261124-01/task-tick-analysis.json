@@ -1,0 +1,92 @@
+{
+  "scope": "Same S3 load; GPIO task states include time taken by overlapping interrupts.",
+  "capture_end_ns": 280255249850,
+  "native_vcd_sha256": "e6d540f71a778e9828f8cec85364f97476322f034442fe5d2f22eaf173f0c421",
+  "common_loaded_window_ns": [
+    20000000000,
+    185000000000
+  ],
+  "task_gpio_share_percent": {
+    "IDLE": 76.97165483333333,
+    "front": 10.107780318181819,
+    "sensor": 11.713559651515151,
+    "journal": 1.2070051969696969
+  },
+  "tick_pulses": 16500,
+  "tick_width_us": {
+    "n": 16500,
+    "min": 60.5,
+    "avg": 73.54240151515151,
+    "max": 255.85
+  },
+  "tick_share_percent": 0.7354240151515151,
+  "bad_uart_stop_bits": 0,
+  "native_os_statistics": [
+    {
+      "time_ns": 200433087500,
+      "text": "MEM stack_used=928 stack_reserve=1280 heap_peak=0"
+    },
+    {
+      "time_ns": 200438159950,
+      "text": "OS tick_hz=100 heap_total=5400 heap_free=648 heap_min=648 switches=101581 runtime_clock_resolution_us=10000 msp_used=928"
+    },
+    {
+      "time_ns": 200450291050,
+      "text": "TASK name=journal runtime_ms=0 total_ms=200407 free_min_words=82 priority=1 state=0"
+    },
+    {
+      "time_ns": 200458799175,
+      "text": "TASK name=IDLE runtime_ms=198730 total_ms=200407 free_min_words=52 priority=0 state=1"
+    },
+    {
+      "time_ns": 200467448900,
+      "text": "TASK name=sensor runtime_ms=10 total_ms=200407 free_min_words=132 priority=2 state=2"
+    },
+    {
+      "time_ns": 200476002425,
+      "text": "TASK name=front runtime_ms=1667 total_ms=200407 free_min_words=50 priority=3 state=2"
+    }
+  ],
+  "selected_fragment": {
+    "pir_edge_ns": 20600000000,
+    "bounds_ns": [
+      20599000000,
+      20604000000
+    ],
+    "tasks": [
+      {
+        "start_ns": 20599000000,
+        "end_ns": 20600066575,
+        "id": 0,
+        "name": "IDLE"
+      },
+      {
+        "start_ns": 20600066575,
+        "end_ns": 20600201000,
+        "id": 1,
+        "name": "front"
+      },
+      {
+        "start_ns": 20600201000,
+        "end_ns": 20602256925,
+        "id": 0,
+        "name": "IDLE"
+      },
+      {
+        "start_ns": 20602256925,
+        "end_ns": 20603390725,
+        "id": 1,
+        "name": "front"
+      },
+      {
+        "start_ns": 20603390725,
+        "end_ns": 20604000000,
+        "id": 2,
+        "name": "sensor"
+      }
+    ],
+    "rising_REACT_ns": [
+      20602370150
+    ]
+  }
+}

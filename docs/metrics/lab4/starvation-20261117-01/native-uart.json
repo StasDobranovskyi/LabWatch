@@ -1,0 +1,154 @@
+[
+  {
+    "time_ns": 1507603550,
+    "text": "IAG source=3dbe43405fba892f3bd339728551c5f1585acd0f6298264ed294ab4ffe9a8d6a"
+  },
+  {
+    "time_ns": 1515331350,
+    "text": "DIAG start mode=3 tick_hz=1000 heap=5400"
+  },
+  {
+    "time_ns": 1837671275,
+    "text": "STARVE n=0 blocked_progress=0 recovery_progress=100 low_us=0 idle_us=0"
+  },
+  {
+    "time_ns": 2149664775,
+    "text": "STARVE n=1 blocked_progress=0 recovery_progress=100 low_us=0 idle_us=0"
+  },
+  {
+    "time_ns": 2461658275,
+    "text": "STARVE n=2 blocked_progress=0 recovery_progress=100 low_us=0 idle_us=0"
+  },
+  {
+    "time_ns": 2773651750,
+    "text": "STARVE n=3 blocked_progress=0 recovery_progress=100 low_us=0 idle_us=0"
+  },
+  {
+    "time_ns": 3085645250,
+    "text": "STARVE n=4 blocked_progress=0 recovery_progress=100 low_us=0 idle_us=0"
+  },
+  {
+    "time_ns": 3397638750,
+    "text": "STARVE n=5 blocked_progress=0 recovery_progress=100 low_us=0 idle_us=0"
+  },
+  {
+    "time_ns": 3709632250,
+    "text": "STARVE n=6 blocked_progress=0 recovery_progress=100 low_us=0 idle_us=0"
+  },
+  {
+    "time_ns": 4021625750,
+    "text": "STARVE n=7 blocked_progress=0 recovery_progress=100 low_us=0 idle_us=0"
+  },
+  {
+    "time_ns": 4333619250,
+    "text": "STARVE n=8 blocked_progress=0 recovery_progress=100 low_us=0 idle_us=0"
+  },
+  {
+    "time_ns": 4645612750,
+    "text": "STARVE n=9 blocked_progress=0 recovery_progress=100 low_us=0 idle_us=0"
+  },
+  {
+    "time_ns": 4957620250,
+    "text": "STARVE n=10 blocked_progress=0 recovery_progress=100 low_us=0 idle_us=0"
+  },
+  {
+    "time_ns": 5269613775,
+    "text": "STARVE n=11 blocked_progress=0 recovery_progress=100 low_us=0 idle_us=0"
+  },
+  {
+    "time_ns": 5581607275,
+    "text": "STARVE n=12 blocked_progress=0 recovery_progress=100 low_us=0 idle_us=0"
+  },
+  {
+    "time_ns": 5893515025,
+    "text": "STARVE n=13 blocked_progress=0 recovery_progress=100 low_us=0 idle_us=0"
+  },
+  {
+    "time_ns": 6205594275,
+    "text": "STARVE n=14 blocked_progress=0 recovery_progress=100 low_us=0 idle_us=0"
+  },
+  {
+    "time_ns": 6517587775,
+    "text": "STARVE n=15 blocked_progress=0 recovery_progress=100 low_us=0 idle_us=0"
+  },
+  {
+    "time_ns": 6829581275,
+    "text": "STARVE n=16 blocked_progress=0 recovery_progress=100 low_us=0 idle_us=0"
+  },
+  {
+    "time_ns": 7141489025,
+    "text": "STARVE n=17 blocked_progress=0 recovery_progress=100 low_us=0 idle_us=0"
+  },
+  {
+    "time_ns": 7453568275,
+    "text": "STARVE n=18 blocked_progress=0 recovery_progress=100 low_us=0 idle_us=0"
+  },
+  {
+    "time_ns": 7765561775,
+    "text": "STARVE n=19 blocked_progress=0 recovery_progress=100 low_us=0 idle_us=0"
+  },
+  {
+    "time_ns": 8077564275,
+    "text": "STARVE n=20 blocked_progress=0 recovery_progress=100 low_us=0 idle_us=0"
+  },
+  {
+    "time_ns": 8389472025,
+    "text": "STARVE n=21 blocked_progress=0 recovery_progress=100 low_us=0 idle_us=0"
+  },
+  {
+    "time_ns": 8701551275,
+    "text": "STARVE n=22 blocked_progress=0 recovery_progress=100 low_us=0 idle_us=0"
+  },
+  {
+    "time_ns": 9013544775,
+    "text": "STARVE n=23 blocked_progress=0 recovery_progress=100 low_us=0 idle_us=0"
+  },
+  {
+    "time_ns": 9325538775,
+    "text": "STARVE n=24 blocked_progress=0 recovery_progress=100 low_us=0 idle_us=0"
+  },
+  {
+    "time_ns": 9637446025,
+    "text": "STARVE n=25 blocked_progress=0 recovery_progress=100 low_us=0 idle_us=0"
+  },
+  {
+    "time_ns": 9949525275,
+    "text": "STARVE n=26 blocked_progress=0 recovery_progress=100 low_us=0 idle_us=0"
+  },
+  {
+    "time_ns": 10261518775,
+    "text": "STARVE n=27 blocked_progress=0 recovery_progress=100 low_us=0 idle_us=0"
+  },
+  {
+    "time_ns": 10573512250,
+    "text": "STARVE n=28 blocked_progress=0 recovery_progress=100 low_us=0 idle_us=0"
+  },
+  {
+    "time_ns": 10885420000,
+    "text": "STARVE n=29 blocked_progress=0 recovery_progress=100 low_us=0 idle_us=0"
+  },
+  {
+    "time_ns": 10892749200,
+    "text": "OS tick_hz=1000 heap_total=5400 heap_free=1896 heap_min=1896 switches=6164 runtime_clock_resolution_us=1000 msp_used=800"
+  },
+  {
+    "time_ns": 10904906500,
+    "text": "TASK name=coord runtime_ms=362 total_ms=10884 free_min_words=80 priority=4 state=0"
+  },
+  {
+    "time_ns": 10913331850,
+    "text": "TASK name=journal runtime_ms=0 total_ms=10884 free_min_words=168 priority=1 state=1"
+  },
+  {
+    "time_ns": 10921802100,
+    "text": "TASK name=IDLE runtime_ms=4519 total_ms=10884 free_min_words=52 priority=0 state=1"
+  },
+  {
+    "time_ns": 10930172700,
+    "text": "TASK name=front runtime_ms=6000 total_ms=10884 free_min_words=228 priority=3 state=3"
+  },
+  {
+    "time_ns": 10938742550,
+    "text": "DIAG done mode=3"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "state": "passed",
+  "default_tick_hz": 100,
+  "clean_builds": [
+    {
+      "elf": "3b4edc34714e89e44494c444bf6a1f16ba6bfb4a5c7fa53afe2c293318013041",
+      "hex": "0c770a85e092c9f2bb20d0d326bbb6f6082ba7846df42e00afd4bd76f2127346",
+      "bin": "12a5fec6714f3df94e1a667f593767c5b6f18af0dac36b93e47fdb6d8b6bcd9f"
+    },
+    {
+      "elf": "3b4edc34714e89e44494c444bf6a1f16ba6bfb4a5c7fa53afe2c293318013041",
+      "hex": "0c770a85e092c9f2bb20d0d326bbb6f6082ba7846df42e00afd4bd76f2127346",
+      "bin": "12a5fec6714f3df94e1a667f593767c5b6f18af0dac36b93e47fdb6d8b6bcd9f"
+    }
+  ],
+  "source_header": "#define GIT_BASE \"f196637d3d0a\"\n#define BUILD_ID \"7f13ff77dd0b0553a6187aaa11fdcc5b693a2e93efc932f81cceee1df4a37516\"\n",
+  "utc": "2026-11-17T18:53:42.793418+00:00",
+  "head": "f196637d3d0aa1a1b680fd328aac5cadfd0f4b7d",
+  "build_environment": "Ubuntu24.04/Docker/arm-none-eabi-gcc10.3.1 20210621 (15:10.3-2021.07-4)",
+  "flash_bytes": 27032,
+  "ram_bytes": 11760
+}

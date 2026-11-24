@@ -1,0 +1,434 @@
+[
+  {
+    "time_ns": 1507603800,
+    "text": "IAG source=3dbe43405fba892f3bd339728551c5f1585acd0f6298264ed294ab4ffe9a8d6a"
+  },
+  {
+    "time_ns": 1515331600,
+    "text": "DIAG start mode=6 tick_hz=1000 heap=5400"
+  },
+  {
+    "time_ns": 1519516900,
+    "text": "NOTIFY n=0 delay_us=0"
+  },
+  {
+    "time_ns": 1521808850,
+    "text": "NOTIFY n=1 delay_us=0"
+  },
+  {
+    "time_ns": 1524155550,
+    "text": "NOTIFY n=2 delay_us=0"
+  },
+  {
+    "time_ns": 1526447350,
+    "text": "NOTIFY n=3 delay_us=0"
+  },
+  {
+    "time_ns": 1528794050,
+    "text": "NOTIFY n=4 delay_us=0"
+  },
+  {
+    "time_ns": 1533448850,
+    "text": "NOTIFY n=5 delay_us=0"
+  },
+  {
+    "time_ns": 1538467750,
+    "text": "NOTIFY n=6 delay_us=0"
+  },
+  {
+    "time_ns": 1543467650,
+    "text": "NOTIFY n=7 delay_us=0"
+  },
+  {
+    "time_ns": 1548467525,
+    "text": "NOTIFY n=8 delay_us=0"
+  },
+  {
+    "time_ns": 1553448425,
+    "text": "NOTIFY n=9 delay_us=0"
+  },
+  {
+    "time_ns": 1558481325,
+    "text": "NOTIFY n=10 delay_us=0"
+  },
+  {
+    "time_ns": 1563481225,
+    "text": "NOTIFY n=11 delay_us=0"
+  },
+  {
+    "time_ns": 1568481125,
+    "text": "NOTIFY n=12 delay_us=0"
+  },
+  {
+    "time_ns": 1573481025,
+    "text": "NOTIFY n=13 delay_us=0"
+  },
+  {
+    "time_ns": 1578480900,
+    "text": "NOTIFY n=14 delay_us=0"
+  },
+  {
+    "time_ns": 1583480800,
+    "text": "NOTIFY n=15 delay_us=0"
+  },
+  {
+    "time_ns": 1588480700,
+    "text": "NOTIFY n=16 delay_us=0"
+  },
+  {
+    "time_ns": 1593480600,
+    "text": "NOTIFY n=17 delay_us=0"
+  },
+  {
+    "time_ns": 1598480500,
+    "text": "NOTIFY n=18 delay_us=0"
+  },
+  {
+    "time_ns": 1603480400,
+    "text": "NOTIFY n=19 delay_us=0"
+  },
+  {
+    "time_ns": 1608489275,
+    "text": "NOTIFY n=20 delay_us=0"
+  },
+  {
+    "time_ns": 1613489175,
+    "text": "NOTIFY n=21 delay_us=0"
+  },
+  {
+    "time_ns": 1618489075,
+    "text": "NOTIFY n=22 delay_us=0"
+  },
+  {
+    "time_ns": 1623488975,
+    "text": "NOTIFY n=23 delay_us=0"
+  },
+  {
+    "time_ns": 1628488875,
+    "text": "NOTIFY n=24 delay_us=0"
+  },
+  {
+    "time_ns": 1633488775,
+    "text": "NOTIFY n=25 delay_us=0"
+  },
+  {
+    "time_ns": 1638488650,
+    "text": "NOTIFY n=26 delay_us=0"
+  },
+  {
+    "time_ns": 1643488550,
+    "text": "NOTIFY n=27 delay_us=0"
+  },
+  {
+    "time_ns": 1648488450,
+    "text": "NOTIFY n=28 delay_us=0"
+  },
+  {
+    "time_ns": 1653488350,
+    "text": "NOTIFY n=29 delay_us=0"
+  },
+  {
+    "time_ns": 1658487750,
+    "text": "NOTIFY n=30 delay_us=0"
+  },
+  {
+    "time_ns": 1663487650,
+    "text": "NOTIFY n=31 delay_us=0"
+  },
+  {
+    "time_ns": 1668487525,
+    "text": "NOTIFY n=32 delay_us=0"
+  },
+  {
+    "time_ns": 1673487425,
+    "text": "NOTIFY n=33 delay_us=0"
+  },
+  {
+    "time_ns": 1678487325,
+    "text": "NOTIFY n=34 delay_us=0"
+  },
+  {
+    "time_ns": 1683487225,
+    "text": "NOTIFY n=35 delay_us=0"
+  },
+  {
+    "time_ns": 1688487125,
+    "text": "NOTIFY n=36 delay_us=0"
+  },
+  {
+    "time_ns": 1693487025,
+    "text": "NOTIFY n=37 delay_us=0"
+  },
+  {
+    "time_ns": 1698486900,
+    "text": "NOTIFY n=38 delay_us=0"
+  },
+  {
+    "time_ns": 1703486800,
+    "text": "NOTIFY n=39 delay_us=0"
+  },
+  {
+    "time_ns": 1708487200,
+    "text": "NOTIFY n=40 delay_us=0"
+  },
+  {
+    "time_ns": 1713487100,
+    "text": "NOTIFY n=41 delay_us=0"
+  },
+  {
+    "time_ns": 1718487000,
+    "text": "NOTIFY n=42 delay_us=0"
+  },
+  {
+    "time_ns": 1723486900,
+    "text": "NOTIFY n=43 delay_us=0"
+  },
+  {
+    "time_ns": 1728486775,
+    "text": "NOTIFY n=44 delay_us=0"
+  },
+  {
+    "time_ns": 1733486675,
+    "text": "NOTIFY n=45 delay_us=0"
+  },
+  {
+    "time_ns": 1738486575,
+    "text": "NOTIFY n=46 delay_us=0"
+  },
+  {
+    "time_ns": 1743486475,
+    "text": "NOTIFY n=47 delay_us=0"
+  },
+  {
+    "time_ns": 1748486375,
+    "text": "NOTIFY n=48 delay_us=0"
+  },
+  {
+    "time_ns": 1753486275,
+    "text": "NOTIFY n=49 delay_us=0"
+  },
+  {
+    "time_ns": 1758485650,
+    "text": "NOTIFY n=50 delay_us=0"
+  },
+  {
+    "time_ns": 1763485550,
+    "text": "NOTIFY n=51 delay_us=0"
+  },
+  {
+    "time_ns": 1768485450,
+    "text": "NOTIFY n=52 delay_us=0"
+  },
+  {
+    "time_ns": 1773485350,
+    "text": "NOTIFY n=53 delay_us=0"
+  },
+  {
+    "time_ns": 1778485250,
+    "text": "NOTIFY n=54 delay_us=0"
+  },
+  {
+    "time_ns": 1783485150,
+    "text": "NOTIFY n=55 delay_us=0"
+  },
+  {
+    "time_ns": 1788485025,
+    "text": "NOTIFY n=56 delay_us=0"
+  },
+  {
+    "time_ns": 1793484925,
+    "text": "NOTIFY n=57 delay_us=0"
+  },
+  {
+    "time_ns": 1798484825,
+    "text": "NOTIFY n=58 delay_us=0"
+  },
+  {
+    "time_ns": 1803484725,
+    "text": "NOTIFY n=59 delay_us=0"
+  },
+  {
+    "time_ns": 1808486125,
+    "text": "NOTIFY n=60 delay_us=0"
+  },
+  {
+    "time_ns": 1813486025,
+    "text": "NOTIFY n=61 delay_us=0"
+  },
+  {
+    "time_ns": 1818485900,
+    "text": "NOTIFY n=62 delay_us=0"
+  },
+  {
+    "time_ns": 1823485800,
+    "text": "NOTIFY n=63 delay_us=0"
+  },
+  {
+    "time_ns": 1828485700,
+    "text": "NOTIFY n=64 delay_us=0"
+  },
+  {
+    "time_ns": 1833485600,
+    "text": "NOTIFY n=65 delay_us=0"
+  },
+  {
+    "time_ns": 1838485500,
+    "text": "NOTIFY n=66 delay_us=0"
+  },
+  {
+    "time_ns": 1843485400,
+    "text": "NOTIFY n=67 delay_us=0"
+  },
+  {
+    "time_ns": 1848485275,
+    "text": "NOTIFY n=68 delay_us=0"
+  },
+  {
+    "time_ns": 1853485175,
+    "text": "NOTIFY n=69 delay_us=0"
+  },
+  {
+    "time_ns": 1858484575,
+    "text": "NOTIFY n=70 delay_us=0"
+  },
+  {
+    "time_ns": 1863484475,
+    "text": "NOTIFY n=71 delay_us=0"
+  },
+  {
+    "time_ns": 1868484375,
+    "text": "NOTIFY n=72 delay_us=0"
+  },
+  {
+    "time_ns": 1873484275,
+    "text": "NOTIFY n=73 delay_us=0"
+  },
+  {
+    "time_ns": 1878484150,
+    "text": "NOTIFY n=74 delay_us=0"
+  },
+  {
+    "time_ns": 1883484550,
+    "text": "NOTIFY n=75 delay_us=0"
+  },
+  {
+    "time_ns": 1888483950,
+    "text": "NOTIFY n=76 delay_us=0"
+  },
+  {
+    "time_ns": 1893483850,
+    "text": "NOTIFY n=77 delay_us=0"
+  },
+  {
+    "time_ns": 1898483750,
+    "text": "NOTIFY n=78 delay_us=0"
+  },
+  {
+    "time_ns": 1903483650,
+    "text": "NOTIFY n=79 delay_us=0"
+  },
+  {
+    "time_ns": 1908483025,
+    "text": "NOTIFY n=80 delay_us=0"
+  },
+  {
+    "time_ns": 1913482925,
+    "text": "NOTIFY n=81 delay_us=0"
+  },
+  {
+    "time_ns": 1918482825,
+    "text": "NOTIFY n=82 delay_us=0"
+  },
+  {
+    "time_ns": 1923482725,
+    "text": "NOTIFY n=83 delay_us=0"
+  },
+  {
+    "time_ns": 1928482625,
+    "text": "NOTIFY n=84 delay_us=0"
+  },
+  {
+    "time_ns": 1933482525,
+    "text": "NOTIFY n=85 delay_us=0"
+  },
+  {
+    "time_ns": 1938482400,
+    "text": "NOTIFY n=86 delay_us=0"
+  },
+  {
+    "time_ns": 1943482300,
+    "text": "NOTIFY n=87 delay_us=0"
+  },
+  {
+    "time_ns": 1948482200,
+    "text": "NOTIFY n=88 delay_us=0"
+  },
+  {
+    "time_ns": 1953482100,
+    "text": "NOTIFY n=89 delay_us=0"
+  },
+  {
+    "time_ns": 1958481500,
+    "text": "NOTIFY n=90 delay_us=0"
+  },
+  {
+    "time_ns": 1963481400,
+    "text": "NOTIFY n=91 delay_us=0"
+  },
+  {
+    "time_ns": 1968481275,
+    "text": "NOTIFY n=92 delay_us=0"
+  },
+  {
+    "time_ns": 1973481175,
+    "text": "NOTIFY n=93 delay_us=0"
+  },
+  {
+    "time_ns": 1978481075,
+    "text": "NOTIFY n=94 delay_us=0"
+  },
+  {
+    "time_ns": 1983480975,
+    "text": "NOTIFY n=95 delay_us=0"
+  },
+  {
+    "time_ns": 1988480875,
+    "text": "NOTIFY n=96 delay_us=0"
+  },
+  {
+    "time_ns": 1993480775,
+    "text": "NOTIFY n=97 delay_us=0"
+  },
+  {
+    "time_ns": 1998480650,
+    "text": "NOTIFY n=98 delay_us=0"
+  },
+  {
+    "time_ns": 2003480550,
+    "text": "NOTIFY n=99 delay_us=0"
+  },
+  {
+    "time_ns": 2011805400,
+    "text": "OS tick_hz=1000 heap_total=5400 heap_free=1896 heap_min=1896 switches=407 runtime_clock_resolution_us=1000 msp_used=800"
+  },
+  {
+    "time_ns": 2023917800,
+    "text": "TASK name=coord runtime_ms=4 total_ms=2006 free_min_words=84 priority=4 state=0"
+  },
+  {
+    "time_ns": 2031989450,
+    "text": "TASK name=journal runtime_ms=0 total_ms=2006 free_min_words=26 priority=1 state=1"
+  },
+  {
+    "time_ns": 2040260400,
+    "text": "TASK name=IDLE runtime_ms=2000 total_ms=2006 free_min_words=52 priority=0 state=1"
+  },
+  {
+    "time_ns": 2048531125,
+    "text": "TASK name=front runtime_ms=0 total_ms=2006 free_min_words=232 priority=3 state=3"
+  },
+  {
+    "time_ns": 2056702425,
+    "text": "DIAG done mode=6"
+  }
+]

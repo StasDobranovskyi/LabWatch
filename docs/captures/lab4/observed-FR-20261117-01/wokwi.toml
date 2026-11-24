@@ -1,0 +1,10 @@
+[wokwi]
+version = 1
+firmware = 'firmware.hex'
+elf = 'firmware.elf'
+vcdFile = '../runs/observed-FR-20261117-01/capture.vcd'
+rfc2217ServerPort = 48510
+
+[[chip]]
+name = 'labwatch-input'
+binary = 'labwatch-input.chip.wasm'

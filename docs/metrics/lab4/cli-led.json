@@ -1,0 +1,38 @@
+{
+  "observed-S3-20261117-01": {
+    "commands": 1650,
+    "responses": 1650,
+    "physical_last_RX_stop_to_reply_first_start_us": {
+      "n": 1650,
+      "min": 2324.011111111111,
+      "avg": 40925.916535353535,
+      "max": 89342.4361111111
+    }
+  },
+  "rtos-S3-io-tick100-20261117-01": {
+    "commands": 1650,
+    "responses": 1650,
+    "physical_last_RX_stop_to_reply_first_start_us": {
+      "n": 1650,
+      "min": 4948.711111111111,
+      "avg": 45690.1123080808,
+      "max": 118581.5611111111
+    }
+  },
+  "LED": {
+    "normal_interval_ms": {
+      "n": 12,
+      "min": 999.969025,
+      "avg": 999.9955083333333,
+      "max": 999.998875
+    },
+    "error_interval_ms": {
+      "n": 49,
+      "min": 199.964975,
+      "avg": 199.99885357142858,
+      "max": 200.03535
+    },
+    "alarm16..20s_level": 1,
+    "alarm_changes": []
+  }
+}

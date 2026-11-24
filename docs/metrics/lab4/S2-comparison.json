@@ -1,0 +1,393 @@
+{
+  "minimum_mcu_ms": 3600000,
+  "same_day": true,
+  "measurement_days": [
+    "2026-11-24"
+  ],
+  "same_fixture": true,
+  "baseline": {
+    "run": "observed-S2-20261124-pair-01",
+    "qualified_hour": true,
+    "nominal_pass": true,
+    "local_start": "2026-11-24T20:42:59.449027+02:00",
+    "local_finish": "2026-11-24T21:43:49.534696+02:00",
+    "start_day": "2026-11-24",
+    "finish_day": "2026-11-24",
+    "sha256": {
+      "firmware.elf": "68ad56f961cc61401d4180da4f38c57bb263e9e41d264d67172b24f194466a10",
+      "uart.raw": "61dc60550c66080d40a2c68ee66581afbce9710629d752f2b4113a4091333a2f",
+      "capture.saved.vcd": "4092675d4efe43ad0344373fb450d77b018a99fffea07273042c74a84a7dd757"
+    },
+    "common_files": {
+      "diagram.json": "1b7c7847c5284cce4998da563580476ac6b639891b6df2b9539b08f8fdc217f2",
+      "labwatch-input.c": "8a8fc48bf7c8ef5c24d850de753dceb011d60c794842daf6fbeee6e74c35e52c",
+      "labwatch-input.chip.wasm": "44af27fa81500ca8d11db9a679854339b2bd0d3a555705ea1f588e30bde2dc9f"
+    },
+    "result": {
+      "state": "collected",
+      "started_utc": "2026-11-24T18:42:59.449027+00:00",
+      "stand": "../../captures/lab4/observed-S2-20261124-pair-01",
+      "scenario": {
+        "name": "observed-S2-sparse-nominal6",
+        "scope": "LabWatch observed baseline with controlled sensor/physical UART inputs",
+        "actions": [],
+        "host_timeout_seconds": 14400,
+        "stop_prefixes": [],
+        "s2": true,
+        "required_mcu_ms": 3600000,
+        "final_commands_route": "fixture-physical-rx"
+      },
+      "hashes": {
+        "firmware.elf": "68ad56f961cc61401d4180da4f38c57bb263e9e41d264d67172b24f194466a10",
+        "firmware.hex": "eba9d1527b5b917789e2467936a5b5978fd5084016eee44a2197ae4ba2f9b7f3",
+        "diagram.json": "1b7c7847c5284cce4998da563580476ac6b639891b6df2b9539b08f8fdc217f2",
+        "wokwi.toml": "32de6804db673ef2b091e098b91f4116f450c0e54bb365b2a4b88858c174b419",
+        "labwatch-input.chip.wasm": "44af27fa81500ca8d11db9a679854339b2bd0d3a555705ea1f588e30bde2dc9f",
+        "labwatch-input.chip.json": "b2365cefbacc9e0d82051091e27dcd43899fd3e977b28fc49b77193b5ce7c19f",
+        "labwatch-input.c": "8a8fc48bf7c8ef5c24d850de753dceb011d60c794842daf6fbeee6e74c35e52c"
+      },
+      "timing": "HAL MCU milliseconds; independent native VCD required",
+      "boots": 1,
+      "collector_sha256": "dcd48e61d153bf0f8d5661326b6e21ca8e2d70ab4499686bed8f7e2c8d8a1eae",
+      "scenario_sha256": "92b6049ac7fcc679b07d7a23781546230d61070239d489b54fe2a41224e8bb28",
+      "max_silent_host_seconds": 90,
+      "last_uart_utc": "2026-11-24T19:43:49.233655+00:00",
+      "interval_valid": true,
+      "errors": [],
+      "elapsed_mcu_ms": 3623002,
+      "health_records": 3624,
+      "max_gap_ms": 1004,
+      "first_mcu_ms": 14014,
+      "last_mcu_ms": 3637016,
+      "nominal_pass": true,
+      "final_health": {
+        "time_ms": 3637016,
+        "mode": "work",
+        "imu": "1",
+        "adc": "1",
+        "base": "0,1",
+        "cal": "0",
+        "light": "1000",
+        "alarm": "0",
+        "stored": "127",
+        "queued": "0",
+        "queue_lost": "0",
+        "rx_loss": "0",
+        "tx_loss": "0",
+        "pir_lost": "0",
+        "storage_fault": "0",
+        "storage_errors": "0",
+        "durable_seq": "187",
+        "crc_bad": "0",
+        "load_estimate_permille": "112",
+        "clock_resolution_us": "1000",
+        "clock_gap_monitor": "unavailable",
+        "init_imu_us": "23001",
+        "init_adc_us": "23001",
+        "init_pir_us": "16001"
+      },
+      "os_tasks_observed": [],
+      "os_statistics_complete": true,
+      "final_statistics_complete": true,
+      "required_mcu_ms": 3600000,
+      "host_elapsed_s": 3650.085668833,
+      "bytes_received": 1918092,
+      "total_health_records": 3638,
+      "actions_sent": 0,
+      "uart_sha256": "61dc60550c66080d40a2c68ee66581afbce9710629d752f2b4113a4091333a2f",
+      "firmware_unchanged": true
+    },
+    "native": {
+      "scope": "independent native clock and GPIO over approximate UART HEALTH MCU bounds; UART TX not captured in sparse trace",
+      "vcd_sha256": "4092675d4efe43ad0344373fb450d77b018a99fffea07273042c74a84a7dd757",
+      "native_end_ns": 3686159946025,
+      "health_bounds_mcu_ms": [
+        14014,
+        3637016
+      ],
+      "health_interval_ms": 3623002,
+      "clock_1hz_period_s": {
+        "n": 3622,
+        "min": 1.0,
+        "avg": 1.0,
+        "max": 1.0
+      },
+      "clock_first_to_last_ms": 3622000.0,
+      "rising_counts": {
+        "PIR": 121,
+        "IMU": 181154,
+        "STORE": 121,
+        "REACT": 242,
+        "ADC": 72462,
+        "CLOCK_1HZ": 3623,
+        "UART_RX": 1965,
+        "LED": 1812
+      },
+      "pir_latency_us": {
+        "n": 121,
+        "min": 15.25,
+        "avg": 1625.3737603305785,
+        "max": 8687.9
+      },
+      "imu_period_us": {
+        "n": 181153,
+        "min": 11891.95,
+        "avg": 19999.55798951715,
+        "max": 28100.15
+      },
+      "adc_period_us": {
+        "n": 72461,
+        "min": 39184.525,
+        "avg": 49998.857820068726,
+        "max": 60966.0
+      },
+      "independent_clock_valid": true,
+      "native_full_clock_span_ms": 3685000.0,
+      "native_full_clock_edges": 3686,
+      "continuous_imu_marker": true,
+      "native_markers_after_last_uart_health": {
+        "IMU": {
+          "rises": 2408,
+          "last_ns": 3686159869375,
+          "period_ms": {
+            "n": 2407,
+            "min": 14.051,
+            "avg": 19.999556906938096,
+            "max": 25.869775
+          }
+        },
+        "ADC": {
+          "rises": 963,
+          "last_ns": 3686142538350,
+          "period_ms": {
+            "n": 962,
+            "min": 41.2691,
+            "avg": 50.001785914760916,
+            "max": 58.57915
+          }
+        },
+        "CLOCK_1HZ": {
+          "rises": 48,
+          "last_ns": 3685500000000,
+          "period_ms": {
+            "n": 47,
+            "min": 1000.0,
+            "avg": 1000.0,
+            "max": 1000.0
+          }
+        },
+        "scope": "Approximate MCU to VCD alignment with 1s buffer. Sparse capture cannot distinguish physical TX failure from RFC2217 failure if MCU markers continue."
+      },
+      "PIR_clock_crosscheck": {
+        "pairs": 121,
+        "native_elapsed_ms": 3600000.0,
+        "MCU_elapsed_ms": 3600078,
+        "difference_ms": 78.0,
+        "relative_difference_ppm": 21.666666666586565,
+        "MCU_minus_native_offset_ms": {
+          "n": 121,
+          "min": -2.0,
+          "avg": 36.85123966942149,
+          "max": 76.0
+        },
+        "scope": "Same sparse physical PIR fronts paired to EVT timestamps. Includes HAL quantization and ISR timestamp latency; TX wire time not measured."
+      },
+      "hour_supported_independently": true
+    }
+  },
+  "freertos": {
+    "run": "rtos-S2-tick100-bitmap-20261124-01",
+    "qualified_hour": false,
+    "nominal_pass": false,
+    "local_start": "2026-11-24T19:36:46.364818+02:00",
+    "local_finish": "2026-11-24T20:18:58.682196+02:00",
+    "start_day": "2026-11-24",
+    "finish_day": "2026-11-24",
+    "sha256": {
+      "firmware.elf": "b55d5d2d3a095f7b82251aaae4c6bb1059a700b99860b4b38915caf307633a93",
+      "uart.raw": "de1634248fdc4e7455663622f587ec3e82191dae5a7fa4d69acd6ca04ffdd606",
+      "capture.saved.vcd": "3f37c47d1ea11e98294fd135880c3680e2664f452a7543cd19278ba0d30b3805"
+    },
+    "common_files": {
+      "diagram.json": "1b7c7847c5284cce4998da563580476ac6b639891b6df2b9539b08f8fdc217f2",
+      "labwatch-input.c": "8a8fc48bf7c8ef5c24d850de753dceb011d60c794842daf6fbeee6e74c35e52c",
+      "labwatch-input.chip.wasm": "44af27fa81500ca8d11db9a679854339b2bd0d3a555705ea1f588e30bde2dc9f"
+    },
+    "result": {
+      "state": "incomplete",
+      "started_utc": "2026-11-24T17:36:46.364818+00:00",
+      "stand": "../../captures/lab4/rtos-S2-tick100-bitmap-20261124-01",
+      "scenario": {
+        "name": "observed-rtos-S2-tick100-final",
+        "scope": "Complete product at100Hz; same7f13 source; S2",
+        "actions": [],
+        "host_timeout_seconds": 14400,
+        "stop_prefixes": [
+          "FATAL "
+        ],
+        "s2": true,
+        "required_mcu_ms": 3600000,
+        "final_commands_route": "fixture-physical-rx",
+        "required_os_tasks": [
+          "front",
+          "sensor",
+          "journal",
+          "IDLE"
+        ]
+      },
+      "hashes": {
+        "firmware.elf": "b55d5d2d3a095f7b82251aaae4c6bb1059a700b99860b4b38915caf307633a93",
+        "firmware.hex": "5da9547a77da8861a5e15dde43d41470129fbfbbba4fb074fe8870f3a1015220",
+        "diagram.json": "1b7c7847c5284cce4998da563580476ac6b639891b6df2b9539b08f8fdc217f2",
+        "wokwi.toml": "3f0ac99a833e634de95f9b6fdec82890145baa48950a12c65a81f3251ea8c71d",
+        "labwatch-input.chip.wasm": "44af27fa81500ca8d11db9a679854339b2bd0d3a555705ea1f588e30bde2dc9f",
+        "labwatch-input.chip.json": "b2365cefbacc9e0d82051091e27dcd43899fd3e977b28fc49b77193b5ce7c19f",
+        "labwatch-input.c": "8a8fc48bf7c8ef5c24d850de753dceb011d60c794842daf6fbeee6e74c35e52c"
+      },
+      "timing": "HAL MCU milliseconds; independent native VCD required",
+      "boots": 1,
+      "collector_sha256": "dcd48e61d153bf0f8d5661326b6e21ca8e2d70ab4499686bed8f7e2c8d8a1eae",
+      "scenario_sha256": "0a693f59006a35797f7b04939f0b94a5493644a20708fc817da808e2212494be",
+      "max_silent_host_seconds": 90,
+      "last_uart_utc": "2026-11-24T18:18:58.373314+00:00",
+      "stop_line": "FATAL stack ",
+      "error": "RuntimeError: Firmware reported a fatal error before S2 completion",
+      "required_mcu_ms": 3600000,
+      "last_health_mcu_ms": 2519017,
+      "interval_valid": false,
+      "errors": [
+        "insufficient continuous MCU interval"
+      ],
+      "elapsed_mcu_ms": 2505000,
+      "health_records": 2506,
+      "max_gap_ms": 1000,
+      "first_mcu_ms": 14017,
+      "last_mcu_ms": 2519017,
+      "nominal_pass": false,
+      "final_health": {
+        "time_ms": 2519017,
+        "mode": "work",
+        "imu": "1",
+        "adc": "1",
+        "base": "0,1",
+        "cal": "0",
+        "light": "1000",
+        "alarm": "0",
+        "stored": "89",
+        "queued": "0",
+        "queue_lost": "0",
+        "rx_loss": "0",
+        "tx_loss": "0",
+        "pir_lost": "0",
+        "storage_fault": "0",
+        "storage_errors": "0",
+        "durable_seq": "130",
+        "crc_bad": "0",
+        "load_estimate_permille": "0",
+        "clock_resolution_us": "10000",
+        "clock_gap_monitor": "unavailable",
+        "init_imu_us": "27001",
+        "init_adc_us": "27001",
+        "init_pir_us": "17001"
+      },
+      "host_elapsed_s": 2532.317377959,
+      "bytes_received": 1327832,
+      "total_health_records": 2520,
+      "actions_sent": 0,
+      "uart_sha256": "de1634248fdc4e7455663622f587ec3e82191dae5a7fa4d69acd6ca04ffdd606",
+      "firmware_unchanged": true
+    },
+    "native": {
+      "scope": "independent native clock and GPIO over approximate UART HEALTH MCU bounds; UART TX not captured in sparse trace",
+      "vcd_sha256": "3f37c47d1ea11e98294fd135880c3680e2664f452a7543cd19278ba0d30b3805",
+      "native_end_ns": 3879274447750,
+      "health_bounds_mcu_ms": [
+        17,
+        2519017
+      ],
+      "health_interval_ms": 2519000,
+      "clock_1hz_period_s": {
+        "n": 2518,
+        "min": 1.0,
+        "avg": 1.0,
+        "max": 1.0
+      },
+      "clock_first_to_last_ms": 2518000.0,
+      "rising_counts": {
+        "PIR": 83,
+        "IMU": 125950,
+        "STORE": 89,
+        "REACT": 166,
+        "ADC": 50380,
+        "CLOCK_1HZ": 2519,
+        "UART_RX": 1422,
+        "LED": 1260
+      },
+      "pir_latency_us": {
+        "n": 83,
+        "min": 32.925,
+        "avg": 5733.989457831325,
+        "max": 10981.975
+      },
+      "imu_period_us": {
+        "n": 125949,
+        "min": 11514.375,
+        "avg": 19999.890688095977,
+        "max": 26494.05
+      },
+      "adc_period_us": {
+        "n": 50379,
+        "min": 38186.575,
+        "avg": 49999.660686496354,
+        "max": 59401.15
+      },
+      "independent_clock_valid": true,
+      "native_full_clock_span_ms": 3878000.0,
+      "native_full_clock_edges": 3879,
+      "continuous_imu_marker": true,
+      "native_markers_after_last_uart_health": {
+        "IMU": {
+          "rises": 0,
+          "last_ns": null,
+          "period_ms": {
+            "n": 0
+          }
+        },
+        "ADC": {
+          "rises": 0,
+          "last_ns": null,
+          "period_ms": {
+            "n": 0
+          }
+        },
+        "CLOCK_1HZ": {
+          "rises": 1359,
+          "last_ns": 3878500000000,
+          "period_ms": {
+            "n": 1358,
+            "min": 1000.0,
+            "avg": 1000.0,
+            "max": 1000.0
+          }
+        },
+        "scope": "Approximate MCU to VCD alignment with 1s buffer. Sparse capture cannot distinguish physical TX failure from RFC2217 failure if MCU markers continue."
+      },
+      "PIR_clock_crosscheck": {
+        "pairs": 84,
+        "native_elapsed_ms": 2490000.0,
+        "MCU_elapsed_ms": 2490010,
+        "difference_ms": 10.0,
+        "relative_difference_ppm": 4.016064256928686,
+        "MCU_minus_native_offset_ms": {
+          "n": 84,
+          "min": -3.0,
+          "avg": 2.4761904761904763,
+          "max": 7.0
+        },
+        "scope": "Same sparse physical PIR fronts paired to EVT timestamps. Includes HAL quantization and ISR timestamp latency; TX wire time not measured."
+      }
+    }
+  },
+  "continuous_hours_valid": false,
+  "nominal_comparison_passed": false
+}

@@ -1,0 +1,97 @@
+{
+  "scope": "independent native clock and GPIO over approximate UART HEALTH MCU bounds; UART TX not captured in sparse trace",
+  "vcd_sha256": "4092675d4efe43ad0344373fb450d77b018a99fffea07273042c74a84a7dd757",
+  "native_end_ns": 3686159946025,
+  "health_bounds_mcu_ms": [
+    14014,
+    3637016
+  ],
+  "health_interval_ms": 3623002,
+  "clock_1hz_period_s": {
+    "n": 3622,
+    "min": 1.0,
+    "avg": 1.0,
+    "max": 1.0
+  },
+  "clock_first_to_last_ms": 3622000.0,
+  "rising_counts": {
+    "PIR": 121,
+    "IMU": 181154,
+    "STORE": 121,
+    "REACT": 242,
+    "ADC": 72462,
+    "CLOCK_1HZ": 3623,
+    "UART_RX": 1965,
+    "LED": 1812
+  },
+  "pir_latency_us": {
+    "n": 121,
+    "min": 15.25,
+    "avg": 1625.3737603305785,
+    "max": 8687.9
+  },
+  "imu_period_us": {
+    "n": 181153,
+    "min": 11891.95,
+    "avg": 19999.55798951715,
+    "max": 28100.15
+  },
+  "adc_period_us": {
+    "n": 72461,
+    "min": 39184.525,
+    "avg": 49998.857820068726,
+    "max": 60966.0
+  },
+  "independent_clock_valid": true,
+  "native_full_clock_span_ms": 3685000.0,
+  "native_full_clock_edges": 3686,
+  "continuous_imu_marker": true,
+  "native_markers_after_last_uart_health": {
+    "IMU": {
+      "rises": 2408,
+      "last_ns": 3686159869375,
+      "period_ms": {
+        "n": 2407,
+        "min": 14.051,
+        "avg": 19.999556906938096,
+        "max": 25.869775
+      }
+    },
+    "ADC": {
+      "rises": 963,
+      "last_ns": 3686142538350,
+      "period_ms": {
+        "n": 962,
+        "min": 41.2691,
+        "avg": 50.001785914760916,
+        "max": 58.57915
+      }
+    },
+    "CLOCK_1HZ": {
+      "rises": 48,
+      "last_ns": 3685500000000,
+      "period_ms": {
+        "n": 47,
+        "min": 1000.0,
+        "avg": 1000.0,
+        "max": 1000.0
+      }
+    },
+    "scope": "Approximate MCU to VCD alignment with 1s buffer. Sparse capture cannot distinguish physical TX failure from RFC2217 failure if MCU markers continue."
+  },
+  "PIR_clock_crosscheck": {
+    "pairs": 121,
+    "native_elapsed_ms": 3600000.0,
+    "MCU_elapsed_ms": 3600078,
+    "difference_ms": 78.0,
+    "relative_difference_ppm": 21.666666666586565,
+    "MCU_minus_native_offset_ms": {
+      "n": 121,
+      "min": -2.0,
+      "avg": 36.85123966942149,
+      "max": 76.0
+    },
+    "scope": "Same sparse physical PIR fronts paired to EVT timestamps. Includes HAL quantization and ISR timestamp latency; TX wire time not measured."
+  },
+  "hour_supported_independently": true
+}

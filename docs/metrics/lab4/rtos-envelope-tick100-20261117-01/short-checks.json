@@ -1,0 +1,36 @@
+{
+  "pir_latency_us": {
+    "n": 1,
+    "min": 2320.55,
+    "avg": 2320.55,
+    "max": 2320.55
+  },
+  "EVT_sequence_gaps": [],
+  "calibration_ready": [
+    {
+      "seq": "6",
+      "time_ms": "11977",
+      "mode": "work",
+      "src": "CAL",
+      "event": "calibration_ready",
+      "level": "INFO",
+      "value": "300",
+      "detail": "1",
+      "wire_ns": 11985646950
+    }
+  ],
+  "normal_work_alarm_events": [],
+  "shock_events": [
+    {
+      "seq": "8",
+      "time_ms": "31997",
+      "mode": "work",
+      "src": "IMU",
+      "event": "shock_candidate",
+      "level": "ALARM",
+      "value": "1599",
+      "detail": "1100",
+      "wire_ns": 32012495675
+    }
+  ]
+}

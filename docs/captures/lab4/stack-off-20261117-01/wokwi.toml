@@ -1,0 +1,6 @@
+[wokwi]
+version = 1
+firmware = 'firmware.hex'
+elf = 'firmware.elf'
+vcdFile = '../runs/stack-off-20261117-01/capture.vcd'
+rfc2217ServerPort = 48510
