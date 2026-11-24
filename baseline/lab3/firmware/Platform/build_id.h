@@ -1,0 +1,2 @@
+#define GIT_BASE "fa895f7c93b1"
+#define BUILD_ID "df603ff16b3ac0866674e4a8febe26a44259d9ddbe0dd5897d921d8ed248a668"

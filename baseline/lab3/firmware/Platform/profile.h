@@ -1,0 +1,5 @@
+#ifndef LABWATCH_PROFILE_H
+#define LABWATCH_PROFILE_H
+#define IMU_PERIOD_MS 20u
+#define ADC_PERIOD_MS 50u
+#endif

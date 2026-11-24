@@ -8,7 +8,13 @@ image:
 build: image stamp
 	docker run --rm -v "$(CURDIR):/workspace" -w /workspace \
 		--user "$(shell id -u):$(shell id -g)" $(IMAGE) \
-		make -C firmware all
+		make -C firmware all TICK_HZ=$(or $(TICK_HZ),100) KERNEL=$(or $(KERNEL),10.6.2) DIAG=$(or $(DIAG),0) HEAP_BYTES=$(HEAP_BYTES) STACK_CHECK=$(STACK_CHECK) STACK_WORDS=$(STACK_WORDS) VARIANT=$(VARIANT) READY_BITMAP=$(READY_BITMAP)
+
+.PHONY: build-lab3
+build-lab3:
+	docker run --rm -v "$(CURDIR):/workspace" -w /workspace \
+		--user "$(shell id -u):$(shell id -g)" $(IMAGE) \
+		make -C baseline/lab3/firmware all
 
 clean:
 	$(MAKE) -C firmware clean
@@ -23,8 +29,14 @@ sanitize: check
 test-linux: image
 	docker run --rm -v "$(CURDIR):/workspace" -w /workspace --user "$(shell id -u):$(shell id -g)" $(IMAGE) make test sanitize
 coverage: image
-	docker run --rm -v "$(CURDIR):/workspace" -w /workspace --user "$(shell id -u):$(shell id -g)" $(IMAGE) python3 tools/coverage.py
+	docker run --rm -v "$(CURDIR):/workspace" -w /workspace --user "$(shell id -u):$(shell id -g)" $(IMAGE) sh tools/coverage.sh
 
 .PHONY: stamp
 stamp:
 	python3 tools/stamp.py
+
+.PHONY: build-lab3-observed
+build-lab3-observed:
+	docker run --rm -v "$(CURDIR):/workspace" -w /workspace \
+		--user "$(shell id -u):$(shell id -g)" $(IMAGE) \
+		make -C baseline/lab3-observed/firmware all

@@ -1,4 +1,5 @@
 #include "board.h"
+#include "mpu_i2c_hal.h"
 #include "runtime.h"
 #include "flash_fake.h"
 #include <stdarg.h>
@@ -26,21 +27,24 @@ int runtime_test_printf(const char *format,...) {
     int n=vsnprintf(output+out_count,sizeof output-out_count,format,args);va_end(args);
     assert(n>=0&&(size_t)n<sizeof output-out_count);out_count+=(size_t)n;return n;
 }
-static BusResult read_bus(void *ctx,uint8_t address,uint8_t reg,uint8_t *p,size_t n) {
+static MpuIoStatus read_bus(void *ctx,uint8_t address,uint8_t reg,uint8_t *p,size_t n) {
     (void)ctx;time_us+=420;
     if(reg==0x75)++probes;
-    if(bus_failure||address!=0x68)return BUS_NACK;
+    if(bus_failure||address!=0x68)return MPU_IO_NACK;
     memset(p,0,n);
     if(reg==0x75)p[0]=0x68;
     else if(reg==0x19){assert(n==4);p[0]=19;p[1]=3;}
     else if(reg==0x6b){assert(n==1);p[0]=1;}
     else {assert(n==14);p[4]=0x40;}
-    return BUS_OK;
+    return MPU_IO_OK;
 }
-static BusResult write_bus(void *ctx,uint8_t a,uint8_t reg,const uint8_t *p,size_t n) {
-    (void)ctx;(void)p;assert((reg==0x6b&&n==1)||(reg==0x19&&n==4));time_us+=100;return bus_failure||a!=0x68?BUS_NACK:BUS_OK;
+static MpuIoStatus write_bus(void *ctx,uint8_t a,uint8_t reg,const uint8_t *p,size_t n) {
+    (void)ctx;(void)p;assert((reg==0x6b&&n==1)||(reg==0x19&&n==4));time_us+=100;return bus_failure||a!=0x68?MPU_IO_NACK:MPU_IO_OK;
 }
-SensorBus board_sensor_bus(void) { return (SensorBus){NULL,read_bus,write_bus}; }
+static MpuIoStatus test_exchange(void *ctx,uint8_t address,MpuDirection direction,uint8_t reg,uint8_t *p,size_t n) {
+    return direction==MPU_REG_READ?read_bus(ctx,address,reg,p,n):write_bus(ctx,address,reg,p,n);
+}
+MpuPort mpu_i2c_port(void) { return (MpuPort){NULL,test_exchange}; }
 bool board_read_light(uint16_t *p) { time_us+=65;if(adc_failure){++adc_failures;return false;}*p=1000;return true; }
 bool board_motion(void) { return pir_level; }
 void board_led(bool high) { (void)high; }

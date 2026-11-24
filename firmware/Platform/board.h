@@ -5,7 +5,6 @@
 #include <stdbool.h>
 #include <stdint.h>
 void board_init(void);
-SensorBus board_sensor_bus(void);
 bool board_read_light(uint16_t *value);
 bool board_motion(void);
 void board_led(bool on);
@@ -25,7 +24,7 @@ uint32_t board_stack_used(void);
 uint32_t board_heap_peak(void);
 bool board_rx_overflow(void);
 void board_rx_service(void);
-typedef struct { uint32_t attempts, failures, hal_state, hal_error; int last_status; bool pending, irq_enabled, overrun; } LwRxDiagnostic;
+typedef struct { uint32_t attempts, failures, hal_state, hal_error; int last_status; bool pending, irq_enabled, overrun; uint32_t ore_events; } LwRxDiagnostic;
 LwRxDiagnostic board_rx_diagnostic(void);
 int board_put_char(int value);
 bool board_write_line(const char *,size_t);

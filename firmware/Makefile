@@ -30,6 +30,10 @@ OPT = -Os
 #######################################
 # Build path
 BUILD_DIR = build
+RTOS ?= 1
+TICK_HZ ?= 1000
+KERNEL ?= 10.6.2
+DIAG ?= 0
 
 ######################################
 # source
@@ -38,6 +42,8 @@ BUILD_DIR = build
 C_SOURCES =  \
 Devices/mpu6050.c \
 Platform/board.c \
+Platform/cover_light.c \
+Platform/mpu_i2c_hal.c \
 Platform/runtime.c \
 App/instrument.c \
 App/journal.c \
@@ -45,6 +51,7 @@ Platform/perf.c \
 Platform/timing.c \
 Platform/clock16.c \
 Platform/rx_rearm.c \
+Platform/tx_queue.c \
 Platform/storage.c \
 Platform/logfmt.c \
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c \
@@ -140,7 +147,7 @@ C_INCLUDES =  \
 # compile gcc flags
 ASFLAGS = $(MCU) $(AS_DEFS) $(AS_INCLUDES) $(OPT) -Wall -Wextra -fdata-sections -ffunction-sections
 
-CFLAGS += $(MCU) $(C_DEFS) $(C_INCLUDES) $(OPT) -Wall -Wextra -fdata-sections -ffunction-sections
+CFLAGS += $(MCU) $(C_DEFS) $(C_INCLUDES) $(OPT) -flto -Wall -Wextra -fdata-sections -ffunction-sections
 
 ifeq ($(DEBUG), 1)
 CFLAGS += -g -gdwarf-2
@@ -161,7 +168,40 @@ LDSCRIPT = STM32C031C6Tx_FLASH.ld
 # libraries
 LIBS = -lc -lm -lnosys 
 LIBDIR = 
-LDFLAGS = $(MCU) -specs=nano.specs -T$(LDSCRIPT) $(LIBDIR) $(LIBS) -Wl,-Map=$(BUILD_DIR)/$(TARGET).map,--cref -Wl,--gc-sections,--print-memory-usage
+LDFLAGS = $(MCU) -flto -specs=nano.specs -T$(LDSCRIPT) $(LIBDIR) $(LIBS) -Wl,-Map=$(BUILD_DIR)/$(TARGET).map,--cref -Wl,--gc-sections,--print-memory-usage
+
+ifeq ($(RTOS),1)
+BUILD_DIR = build-freertos-$(KERNEL)-$(TICK_HZ)
+LDSCRIPT = STM32C031C6Tx_RTOS.ld
+C_DEFS += -DLW_FREERTOS -DLW_TICK_HZ=$(TICK_HZ)
+ifeq ($(KERNEL),10.6.2)
+KERNEL_DIR = Middlewares/FreeRTOS-10.6.2
+C_DEFS += -DLW_KERNEL_10
+else
+KERNEL_DIR = Middlewares/FreeRTOS
+C_SOURCES += $(KERNEL_DIR)/portable/GCC/ARM_CM0/portasm.c
+endif
+C_INCLUDES += -I$(KERNEL_DIR)/include -I$(KERNEL_DIR)/portable/GCC/ARM_CM0
+C_SOURCES += Platform/rtos_support.c $(KERNEL_DIR)/tasks.c $(KERNEL_DIR)/queue.c $(KERNEL_DIR)/list.c $(KERNEL_DIR)/portable/MemMang/heap_4.c $(KERNEL_DIR)/portable/GCC/ARM_CM0/port.c
+ifneq ($(DIAG),0)
+BUILD_DIR = build-os$(DIAG)-$(KERNEL)-$(TICK_HZ)$(VARIANT)
+C_DEFS += -DLW_OS_DIAG=$(DIAG)
+C_SOURCES := $(filter-out Platform/runtime.c,$(C_SOURCES)) Platform/os_experiments.c
+endif
+ifeq ($(READY_BITMAP),1)
+BUILD_DIR := $(BUILD_DIR)-ready-bitmap
+C_DEFS += -DLW_READY_BITMAP
+endif
+ifneq ($(HEAP_BYTES),)
+C_DEFS += -DLW_HEAP_BYTES=$(HEAP_BYTES)
+endif
+ifneq ($(STACK_CHECK),)
+C_DEFS += -DLW_STACK_CHECK=$(STACK_CHECK)
+endif
+ifneq ($(STACK_WORDS),)
+C_DEFS += -DLW_DIAG_STACK_WORDS=$(STACK_WORDS)
+endif
+endif
 
 # default action: build all
 all: $(BUILD_DIR)/$(TARGET).elf $(BUILD_DIR)/$(TARGET).hex $(BUILD_DIR)/$(TARGET).bin
@@ -179,6 +219,12 @@ vpath %.s $(sort $(dir $(ASM_SOURCES)))
 
 $(BUILD_DIR)/%.o: %.c Makefile | $(BUILD_DIR) 
 	$(CC) -c $(CFLAGS) -Wa,-a,-ad,-alms=$(BUILD_DIR)/$(notdir $(<:.c=.lst)) $< -o $@
+
+ifeq ($(RTOS),1)
+# Keep naked port assembly in separate objects with local literal pools.
+$(BUILD_DIR)/port.o $(BUILD_DIR)/portasm.o: $(BUILD_DIR)/%.o: $(KERNEL_DIR)/portable/GCC/ARM_CM0/%.c Makefile | $(BUILD_DIR)
+	$(CC) -c $(filter-out -flto,$(CFLAGS)) $< -o $@
+endif
 
 $(BUILD_DIR)/%.o: %.s Makefile | $(BUILD_DIR)
 	$(AS) -c $(CFLAGS) $< -o $@

@@ -1,47 +1,79 @@
-"""Record actual RFC2217 UART bytes; optionally send a timed command schedule."""
-from pathlib import Path
+#!/usr/bin/env python3
+"""Capture raw UART and a host-clock command timeline with pySerial 3.5."""
 import argparse
-import datetime
+from datetime import datetime, timezone
+import hashlib
 import json
+from pathlib import Path
 import time
 import serial
 
-parser = argparse.ArgumentParser()
-parser.add_argument('--port', type=int, required=True)
-parser.add_argument('--output', type=Path, required=True)
-parser.add_argument('--seconds', type=float, default=65)
-parser.add_argument('--schedule', type=Path)
-args = parser.parse_args()
-schedule = json.loads(args.schedule.read_text()) if args.schedule else []
-assert schedule == sorted(schedule, key=lambda item: item['after_seconds'])
-args.output.parent.mkdir(parents=True, exist_ok=True)
-events = []
-started = datetime.datetime.now().astimezone().isoformat()
-reason = 'duration_elapsed'
-session = args.output.with_suffix('.session.json')
-session.write_text(json.dumps({'started_at': started, 'port': args.port, 'state': 'recording'}, indent=2)+'\n')
-with serial.serial_for_url(f'rfc2217://localhost:{args.port}', baudrate=115200, timeout=0.05) as connection:
-    epoch = time.monotonic()
-    with args.output.open('wb') as stream:
-        while (elapsed := time.monotonic() - epoch) < args.seconds:
-            while schedule and elapsed >= schedule[0]['after_seconds']:
-                item = schedule.pop(0)
-                connection.write((item['text'] + '\n').encode())
-                events.append({'wall_seconds': elapsed, 'command': item['text']})
-                print(f'{elapsed:.3f}s sent {item["text"]}', flush=True)
-            try:
-                received = connection.read(connection.in_waiting or 1)
-            except serial.SerialException as error:
-                reason = str(error)
-                break
-            if received:
-                stream.write(received)
-                stream.flush()
-    duration = time.monotonic() - epoch
-session.write_text(json.dumps({
-    'started_at': started, 'duration_seconds': duration, 'port': args.port,
-    'end_reason': reason,
-    'commands': events, 'uart_bytes': args.output.stat().st_size,
-    'clock': 'Host monotonic schedule; UART time_ms comes from the simulated MCU'
-}, indent=2) + '\n')
-print(f'Captured {args.output.stat().st_size} bytes', flush=True)
+
+def parse_plan(path, duration):
+    entries = json.loads(path.read_text()) if path else []
+    if not isinstance(entries, list):
+        raise ValueError('schedule must be a list')
+    previous = -1.0
+    for item in entries:
+        at = float(item['after_seconds'])
+        if at < previous or at < 0 or at >= duration or not isinstance(item['text'], str):
+            raise ValueError('schedule times must be ordered and within the capture')
+        item['text'].encode('ascii')
+        previous = at
+    return entries
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--port', required=True, help='RFC2217 local port number or pySerial URL')
+    parser.add_argument('--output', required=True, type=Path)
+    parser.add_argument('--seconds', type=float, default=65)
+    parser.add_argument('--schedule', type=Path)
+    args = parser.parse_args()
+    if args.seconds <= 0:
+        parser.error('--seconds must be positive')
+    try:
+        plan = parse_plan(args.schedule, args.seconds)
+    except (ValueError, KeyError, TypeError, UnicodeError) as error:
+        parser.error(str(error))
+    endpoint = f'rfc2217://localhost:{args.port}' if args.port.isdecimal() else args.port
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    manifest = args.output.with_suffix('.session.json')
+    info = {'started_utc': datetime.now(timezone.utc).isoformat(), 'endpoint': endpoint,
+            'state': 'recording', 'commands': [], 'clock': 'host monotonic; not MCU time'}
+    manifest.write_text(json.dumps(info, indent=2) + '\n')
+    begin = time.monotonic()
+    reason = 'duration_elapsed'
+    try:
+        with serial.serial_for_url(endpoint, baudrate=115200, timeout=.05) as uart, args.output.open('wb') as out:
+            next_command = 0
+            while True:
+                elapsed = time.monotonic() - begin
+                if elapsed >= args.seconds:
+                    break
+                if next_command < len(plan) and elapsed >= float(plan[next_command]['after_seconds']):
+                    command = plan[next_command]['text']
+                    payload = (command + '\n').encode('ascii')
+                    actual = uart.write(payload)
+                    info['commands'].append({'wall_seconds': elapsed, 'command': command, 'bytes_written': actual})
+                    if actual != len(payload):
+                        raise IOError('short UART write')
+                    next_command += 1
+                    continue
+                chunk = uart.read(max(1, min(uart.in_waiting, 4096)))
+                if chunk:
+                    out.write(chunk)
+                    out.flush()
+    except (OSError, serial.SerialException) as error:
+        reason = str(error)
+    finally:
+        info.update(state='finished', duration_seconds=time.monotonic()-begin, end_reason=reason)
+        if args.output.exists():
+            data=args.output.read_bytes();info.update(uart_bytes=len(data), sha256=hashlib.sha256(data).hexdigest())
+        manifest.write_text(json.dumps(info, indent=2)+'\n')
+    if reason != 'duration_elapsed':
+        raise SystemExit(reason)
+
+
+if __name__ == '__main__':
+    main()

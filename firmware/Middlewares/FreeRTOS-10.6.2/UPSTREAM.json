@@ -1,0 +1,8 @@
+{
+  "version": "V10.6.2",
+  "url": "https://codeload.github.com/FreeRTOS/FreeRTOS-Kernel/tar.gz/refs/tags/V10.6.2",
+  "archive_sha256": "219dfc5d6f51d1e7664cdb162c33725ea7e89703bb5a2becfa6a755a0f765c45",
+  "port": "portable/GCC/ARM_CM0",
+  "license": "MIT",
+  "source_files": "unmodified"
+}

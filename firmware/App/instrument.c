@@ -1,10 +1,26 @@
 #include "instrument.h"
 #include <limits.h>
-#include <math.h>
 #include <string.h>
 
+/* Floor square root, with no floating-point runtime on Cortex-M0+. */
+static uint32_t root64(uint64_t value) {
+    uint64_t root=0,bit=UINT64_C(1)<<62;
+    while(bit>value)bit>>=2;
+    while(bit) {
+        if(value>=root+bit){value-=root+bit;root=(root>>1)+bit;}
+        else root>>=1;
+        bit>>=2;
+    }
+    return (uint32_t)root;
+}
+static uint64_t squared(const int32_t v[3]) {
+    uint64_t sum=0;
+    for(unsigned a=0;a<3;++a)sum+=(uint64_t)((int64_t)v[a]*v[a]);
+    return sum;
+}
 static int32_t length(const int32_t v[3]) {
-    return (int32_t)sqrtf((float)v[0]*v[0]+(float)v[1]*v[1]+(float)v[2]*v[2]);
+    uint32_t value=root64(squared(v));
+    return value>INT32_MAX?INT32_MAX:(int32_t)value;
 }
 const char *instrument_mode(LwMode m) {
     static const char *const n[]={"idle","work","service"};
@@ -100,10 +116,17 @@ void instrument_imu(Instrument *s,const ImuSample *p,uint32_t t) {
     int32_t deviation=length(delta),limit=r->envelope+800;
     if(!s->shock&&deviation>limit){s->shock=true;instrument_note(s,LW_SHOCK,mechanical(s),deviation,limit,t);}
     if(deviation<limit/2)s->shock=false;
-    /* Normalise before comparing angles: avoids overflowing a product of squared raw vectors. */
-    float dot=0,aa=0,bb=0;
-    for(unsigned a=0;a<3;++a){float x=p->accel_mg[a],y=r->center[a];dot+=x*y;aa+=x*x;bb+=y*y;}
-    bool tilted=aa>250000&&bb>250000&&dot/sqrtf(aa*bb)<0.98480775f;
+    /* MPU configuration is +/-2g: each acceleration component and calibrated
+     * centre is in [-2000,2000] mg. Thus aa*bb*65536 <= 9.438e18 < 2^64.
+     * The Q8 norm product retains <1/256 mg^2 error; cos(10deg) is rounded
+     * to six decimals. Negative dot products are always beyond 10 degrees. */
+    uint64_t aa=squared(p->accel_mg),bb=squared(r->center);
+    int64_t dot=0;
+    for(unsigned a=0;a<3;++a)dot+=(int64_t)p->accel_mg[a]*r->center[a];
+    bool tilted=false;
+    if(aa>250000&&bb>250000)
+        tilted=dot<0 || (uint64_t)dot*256000000u <
+                       (uint64_t)root64((aa*bb)<<16)*984808u;
     if(tilted) {
         if(!s->tilt_wait){s->tilt_wait=true;s->tilt_since=t;}
         if(!s->tilted&&(uint32_t)(t-s->tilt_since)>=500){

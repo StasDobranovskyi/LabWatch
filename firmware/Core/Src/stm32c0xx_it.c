@@ -20,6 +20,12 @@
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
 #include "stm32c0xx_it.h"
+#ifdef LW_FREERTOS
+#include "FreeRTOS.h"
+#undef SysTick_Handler
+#include "rtos_support.h"
+void lw_kernel_tick(void);
+#endif
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
 /* USER CODE END Includes */
@@ -96,6 +102,7 @@ void HardFault_Handler(void)
 /**
   * @brief This function handles System service call via SWI instruction.
   */
+#ifndef LW_FREERTOS
 void SVC_Handler(void)
 {
   /* USER CODE BEGIN SVC_IRQn 0 */
@@ -118,12 +125,21 @@ void PendSV_Handler(void)
 
   /* USER CODE END PendSV_IRQn 1 */
 }
+#endif
 
 /**
   * @brief This function handles System tick timer.
   */
 void SysTick_Handler(void)
 {
+#ifdef LW_FREERTOS
+  lw_os_tick_begin();
+  /* HAL time remains milliseconds at either RTOS tick frequency. */
+  unsigned ms=lw_os_started()?1000/configTICK_RATE_HZ:1;
+  for (unsigned i=0;i<ms;++i) HAL_IncTick();
+  if (lw_os_started()) lw_kernel_tick();
+  lw_os_tick_end();
+#else
   /* USER CODE BEGIN SysTick_IRQn 0 */
 
   /* USER CODE END SysTick_IRQn 0 */
@@ -131,6 +147,7 @@ void SysTick_Handler(void)
   /* USER CODE BEGIN SysTick_IRQn 1 */
 
   /* USER CODE END SysTick_IRQn 1 */
+#endif
 }
 
 /******************************************************************************/
