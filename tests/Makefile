@@ -1,4 +1,5 @@
-BUILD ?= build/host
+PLATFORM := $(shell uname -s)-$(shell uname -m)
+BUILD ?= build/$(PLATFORM)/host
 CFLAGS ?= -std=c11 -O0 -g -Wall -Wextra -Werror
 CPPFLAGS += -I../firmware/App -I../firmware/Devices
 .PHONY: test sanitize clean
@@ -14,7 +15,7 @@ $(BUILD)/registers: test_registers.c ../firmware/Devices/mpu6050.c ../firmware/D
 $(BUILD)/inspection: test_inspection.c ../firmware/App/app.c ../firmware/App/app.h ../firmware/Devices/mpu6050.h | $(BUILD)
 	$(CC) $(CPPFLAGS) $(CFLAGS) $(filter %.c,$^) -o $@
 sanitize:
-	$(MAKE) test BUILD=build/sanitize CFLAGS='$(CFLAGS) -fsanitize=address,undefined -fno-omit-frame-pointer'
+	$(MAKE) test BUILD=build/$(PLATFORM)/sanitize CFLAGS='$(CFLAGS) -fsanitize=address,undefined -fno-omit-frame-pointer'
 clean:
 	rm -rf build
 
