@@ -30,6 +30,16 @@ int main(void) {
     train(&m,0,12); last("reference_mg","INFO",192);
     command(&m,10001,"mode work"); assert(m.mode==WORK && !m.ref[WORK].valid);
     train(&m,10100,88); last("reference_mg","INFO",268);
+    /* Replay one accepted work envelope after learning, then introduce movement. */
+    unsigned quiet_count=count;
+    for (unsigned j=0;j<50;++j) {
+        ImuSample cycle={.accel_mg={j%2 ? 83 : -83,0,1000}};
+        movement(&m,20101+j,&cycle);
+    }
+    assert(count==quiet_count);
+    ImuSample work_impulse={.accel_mg={340,0,1000}};
+    movement(&m,20160,&work_impulse);
+    last("impact_mg","ALARM",340);
     train(&m,20200,277); assert(!m.ref[WORK].valid);
     command(&m,30201,"mode idle"); assert(m.ref[IDLE].valid);
     unsigned before=count;
