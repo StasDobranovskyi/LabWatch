@@ -1,0 +1,4 @@
+*.pdf binary
+*.elf binary
+*.hex -text whitespace=cr-at-eol
+docs/lab2/validation/combined-host.txt -text whitespace=cr-at-eol

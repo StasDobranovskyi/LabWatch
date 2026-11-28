@@ -1,0 +1,210 @@
+{
+  "firmware": "904fd14913e46f59ba5847d73ca74b66aa6a7720c0a34506396a02a69c2b71ce",
+  "vcd": "53c4cb374df24a82f22a564536f920fe31b870ca8bd7f9c675e291201e9270da",
+  "diagram": "0f510e29bef11f06d00e1cae6e78c40bfadbf3425ad6942120f146ae0a155db2",
+  "end_ns": 31550215225,
+  "n_read": 1426,
+  "burst": {
+    "start_ns": 22263075,
+    "bytes": [
+      209,
+      20,
+      0,
+      244,
+      0,
+      60,
+      0,
+      239,
+      92,
+      4,
+      155,
+      249,
+      89,
+      0,
+      0
+    ],
+    "acks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
+    "byte_end_ns": [
+      22353075,
+      22443075,
+      22533075,
+      22623075,
+      22713075,
+      22803075,
+      22893075,
+      22983075,
+      23073075,
+      23163075,
+      23253075,
+      23343075,
+      23433075,
+      23523075,
+      23613075
+    ],
+    "end_ns": 23628075,
+    "end": "STOP"
+  },
+  "who": {
+    "start_ns": 9988850,
+    "bytes": [
+      208,
+      117
+    ],
+    "acks": [
+      true,
+      true
+    ],
+    "byte_end_ns": [
+      10078850,
+      10242850
+    ],
+    "end_ns": 10257850,
+    "end": "STOP"
+  },
+  "who_reply": {
+    "start_ns": 10498875,
+    "bytes": [
+      209,
+      104
+    ],
+    "acks": [
+      true,
+      false
+    ],
+    "byte_end_ns": [
+      10588875,
+      10678875
+    ],
+    "end_ns": 10693875,
+    "end": "STOP"
+  },
+  "nack": {
+    "start_ns": 13017916850,
+    "bytes": [
+      210
+    ],
+    "acks": [
+      false
+    ],
+    "byte_end_ns": [
+      13018006850
+    ],
+    "end_ns": 13018021850,
+    "end": "STOP"
+  },
+  "adc_count": 632,
+  "adc_period_ns": 49993725,
+  "adc_width_ns": 62475.0,
+  "imu_period_ns": 19994825,
+  "scl_period_ns": 10000.0,
+  "pir": [],
+  "uart_lines": 50,
+  "events": [
+    {
+      "time_ns": 3663475,
+      "text": "E 1 0 idle pir input INFO 0"
+    },
+    {
+      "time_ns": 7203150,
+      "text": "E 2 0 idle adc selftest INFO 1"
+    },
+    {
+      "time_ns": 13818025,
+      "text": "E 3 0 idle imu identified INFO 0"
+    },
+    {
+      "time_ns": 17886425,
+      "text": "E 4 0 idle imu calibration_required INFO 0"
+    },
+    {
+      "time_ns": 2018372025,
+      "text": "E 5 2016 idle imu learning INFO 10000"
+    },
+    {
+      "time_ns": 12037925525,
+      "text": "E 6 12034 idle imu calibration_required INFO 180"
+    },
+    {
+      "time_ns": 13019259825,
+      "text": "E 7 13017 idle imu sensor_error ERROR 1"
+    },
+    {
+      "time_ns": 14018702500,
+      "text": "E 8 14017 idle imu sensor_error ERROR 1"
+    },
+    {
+      "time_ns": 15018681150,
+      "text": "E 9 15017 idle imu sensor_error ERROR 1"
+    },
+    {
+      "time_ns": 16018808575,
+      "text": "E 10 16017 idle imu sensor_error ERROR 1"
+    },
+    {
+      "time_ns": 16026498900,
+      "text": "E 11 16022 idle imu identified INFO 0"
+    },
+    {
+      "time_ns": 17019524225,
+      "text": "E 12 17017 work mode previous INFO 0"
+    },
+    {
+      "time_ns": 17024050150,
+      "text": "E 13 17017 work imu calibration_required INFO 0"
+    },
+    {
+      "time_ns": 17029689275,
+      "text": "E 14 17017 work imu learning INFO 10000"
+    },
+    {
+      "time_ns": 27036580800,
+      "text": "E 15 27033 work imu reference_mg INFO 180"
+    },
+    {
+      "time_ns": 28018754825,
+      "text": "E 16 28017 service mode previous INFO 1"
+    },
+    {
+      "time_ns": 28023577225,
+      "text": "E 17 28017 service imu calibration_required INFO 0"
+    },
+    {
+      "time_ns": 29019073475,
+      "text": "E 18 29017 idle mode previous INFO 2"
+    },
+    {
+      "time_ns": 29023613150,
+      "text": "E 19 29017 idle imu calibration_required INFO 0"
+    }
+  ],
+  "firststat": {
+    "time_ns": 1002878150,
+    "text": "S 1000 idle imu=1 a_mg=313,-188,938 g_mdps=9000,-13000,0 adc_ok=1 adc=2330 pir=0"
+  },
+  "adc_first": [
+    {
+      "start_ns": 2303075,
+      "width_ns": 62475
+    },
+    {
+      "start_ns": 50635250,
+      "width_ns": 62475
+    }
+  ]
+}

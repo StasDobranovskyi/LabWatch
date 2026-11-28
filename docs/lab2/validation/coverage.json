@@ -3,54 +3,30 @@
   "files": [
     {
       "source": "firmware/App/app.c",
-      "lines": 74,
-      "executed": 74,
-      "branches": 90,
-      "taken": 88,
-      "uncovered_lines": []
-    },
-    {
-      "source": "firmware/App/commands.c",
-      "lines": 89,
-      "executed": 82,
-      "branches": 162,
-      "taken": 101,
+      "lines": 97,
+      "executed": 96,
+      "branches": 96,
+      "taken": 83,
       "uncovered_lines": [
-        74,
-        75,
-        78,
-        79,
-        92,
-        94,
-        113
-      ]
-    },
-    {
-      "source": "firmware/App/events.c",
-      "lines": 77,
-      "executed": 76,
-      "branches": 169,
-      "taken": 141,
-      "uncovered_lines": [
-        15
+        51
       ]
     },
     {
       "source": "firmware/Devices/mpu6050.c",
-      "lines": 23,
-      "executed": 23,
+      "lines": 22,
+      "executed": 22,
       "branches": 14,
       "taken": 14,
       "uncovered_lines": []
     }
   ],
   "totals": {
-    "lines": 263,
-    "executed": 255,
-    "branches": 435,
-    "taken": 344,
-    "line_percent": 96.96,
-    "branch_taken_percent": 79.08
+    "lines": 119,
+    "executed": 118,
+    "branches": 110,
+    "taken": 97,
+    "line_percent": 99.16,
+    "branch_taken_percent": 88.18
   },
   "gate": {
     "line_percent": 85,

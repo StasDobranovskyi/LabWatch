@@ -1,0 +1,8 @@
+[1000, "status"]
+[2000, "calibrate"]
+[13000, "address 69"]
+[16000, "address 68"]
+[17000, "mode work"]
+[17000, "calibrate"]
+[28000, "mode service"]
+[29000, "mode idle"]

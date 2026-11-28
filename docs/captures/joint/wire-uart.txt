@@ -1,0 +1,50 @@
+3.663475 E 1 0 idle pir input INFO 0
+7.203150 E 2 0 idle adc selftest INFO 1
+13.818025 E 3 0 idle imu identified INFO 0
+17.886425 E 4 0 idle imu calibration_required INFO 0
+802.148225 E 5 800 idle imu learning INFO 10000
+1002.634925 S 1000 idle imu=1 a_mg=0,0,1000 g_mdps=0,0,0 adc_ok=1 adc=2457 pir=0
+2002.617175 S 2000 idle imu=1 a_mg=0,0,1000 g_mdps=0,0,0 adc_ok=1 adc=2457 pir=0
+3001.168550 E 6 2999 idle pir operator_motion INFO 1
+3006.897025 S 3004 idle imu=1 a_mg=0,0,1000 g_mdps=0,0,0 adc_ok=1 adc=2457 pir=1
+4006.578675 S 4004 idle imu=1 a_mg=0,0,1000 g_mdps=0,0,0 adc_ok=1 adc=2457 pir=0
+4505.799125 E 7 4504 idle cover light_enter ALARM 901
+5006.566625 S 5004 idle imu=1 a_mg=0,0,1000 g_mdps=0,0,0 adc_ok=1 adc=2457 pir=0
+5105.795625 E 8 5104 idle cover light_leave INFO 2457
+6006.532750 S 6004 idle imu=1 a_mg=0,0,1000 g_mdps=0,0,0 adc_ok=1 adc=2457 pir=0
+7006.524175 S 7004 idle imu=1 a_mg=0,0,1000 g_mdps=0,0,0 adc_ok=1 adc=2457 pir=0
+8006.485825 S 8004 idle imu=1 a_mg=0,0,1000 g_mdps=0,0,0 adc_ok=1 adc=2457 pir=0
+9006.474000 S 9004 idle imu=1 a_mg=0,0,1000 g_mdps=0,0,0 adc_ok=1 adc=2457 pir=0
+10006.465950 S 10004 idle imu=1 a_mg=0,0,1000 g_mdps=0,0,0 adc_ok=1 adc=2457 pir=0
+10815.782900 E 9 10812 idle imu reference_mg INFO 180
+11006.441025 S 11004 idle imu=1 a_mg=0,0,1000 g_mdps=0,0,0 adc_ok=1 adc=2457 pir=0
+12006.426200 S 12004 idle imu=1 a_mg=0,0,1000 g_mdps=0,0,0 adc_ok=1 adc=2457 pir=0
+12215.741975 E 10 12212 idle imu impact_mg ALARM 354
+13006.401275 S 13004 idle imu=1 a_mg=0,0,1000 g_mdps=0,0,0 adc_ok=1 adc=2457 pir=0
+13501.185050 E 11 13499 idle pir operator_motion INFO 1
+13515.728225 E 12 13512 idle imu impact_mg ALARM 273
+13705.644625 E 13 13704 idle cover light_enter ALARM 901
+14006.395200 S 14004 idle imu=1 a_mg=273,0,962 g_mdps=0,0,0 adc_ok=1 adc=901 pir=1
+14016.254575 E 14 14012 idle imu instrument_motion ALARM 500
+14605.631700 E 15 14604 idle cover light_leave INFO 2457
+15006.374950 S 15004 idle imu=1 a_mg=0,0,1000 g_mdps=0,0,0 adc_ok=1 adc=2457 pir=0
+16006.352450 S 16004 idle imu=1 a_mg=0,0,1000 g_mdps=0,0,0 adc_ok=1 adc=2457 pir=0
+17006.336450 S 17004 idle imu=1 a_mg=0,0,1000 g_mdps=0,0,0 adc_ok=1 adc=2457 pir=0
+17013.960375 E 16 17012 idle imu sensor_error ERROR 1
+18006.274050 S 18004 idle imu=0 a_mg=0,0,1000 g_mdps=0,0,0 adc_ok=1 adc=901 pir=0
+18013.811150 E 17 18012 idle imu sensor_error ERROR 1
+18101.205300 E 18 18099 idle pir operator_motion INFO 1
+18106.376425 E 19 18104 idle cover light_enter ALARM 901
+18905.538600 E 20 18904 idle cover light_leave INFO 2457
+19006.271675 S 19004 idle imu=0 a_mg=0,0,1000 g_mdps=0,0,0 adc_ok=1 adc=2457 pir=0
+19013.899575 E 21 19012 idle imu sensor_error ERROR 1
+20006.260425 S 20004 idle imu=0 a_mg=0,0,1000 g_mdps=0,0,0 adc_ok=1 adc=2457 pir=0
+20016.428550 E 22 20012 idle imu identified INFO 0
+21006.259275 S 21004 idle imu=1 a_mg=0,0,1000 g_mdps=0,0,0 adc_ok=1 adc=2457 pir=0
+21502.466175 E 23 21501 service mode previous INFO 0
+21507.290125 E 24 21501 service imu calibration_required INFO 0
+22006.166825 S 22004 service imu=1 a_mg=0,0,1000 g_mdps=0,0,0 adc_ok=1 adc=2457 pir=0
+22202.174275 E 25 22200 idle mode previous INFO 2
+22206.713675 E 26 22200 idle imu calibration_required INFO 0
+23006.120425 S 23004 idle imu=1 a_mg=0,0,1000 g_mdps=0,0,0 adc_ok=1 adc=2457 pir=0
+24006.105425 S 24004 idle imu=1 a_mg=0,0,1000 g_mdps=0,0,0 adc_ok=1 adc=2457 pir=0

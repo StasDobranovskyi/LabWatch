@@ -1,0 +1,81 @@
+python3 tools/check_project.py
+Portable dependency boundaries, scheduler structure and unchanged ADC vendor sources passed
+/Library/Developer/CommandLineTools/usr/bin/make -C tests test
+cc -I../firmware/App -I../firmware/Devices -std=c11 -O0 -g -Wall -Wextra -Werror test_inspection.c ../firmware/App/app.c -o build/Darwin-arm64/host/inspection
+build/Darwin-arm64/host/registers
+registers: id, address, configuration, timeout, signed scales and recovery passed
+build/Darwin-arm64/host/inspection
+0,idle,learning,INFO,10000
+10000,idle,reference_mg,INFO,192
+10001,work,previous,INFO,0
+10001,work,calibration_required,INFO,0
+10100,work,learning,INFO,10000
+20100,work,reference_mg,INFO,268
+20160,work,impact_mg,ALARM,340
+20200,work,learning,INFO,10000
+30200,work,calibration_required,INFO,457
+30201,idle,previous,INFO,1
+30300,idle,operator_motion,INFO,1
+30500,idle,impact_mg,ALARM,259
+30500,idle,light_enter,ALARM,1449
+31000,idle,instrument_motion,ALARM,500
+31200,service,previous,INFO,0
+31200,service,calibration_required,INFO,0
+31400,service,light_leave,INFO,2450
+31700,service,light_enter,INFO,1200
+32000,service,learning,INFO,10000
+42000,service,reference_mg,INFO,180
+42100,service,impact_mg,INFO,259
+42200,idle,previous,INFO,2
+42200,idle,calibration_required,INFO,0
+42300,idle,unknown_command,ERROR,0
+42400,idle,learning,INFO,10000
+42420,idle,calibration_required,INFO,0
+4294960295,idle,learning,INFO,10000
+2999,idle,reference_mg,INFO,185
+5000,idle,learning,INFO,10000
+15000,idle,calibration_required,INFO,180
+inspection: all assertions passed
+build/Darwin-arm64/host/combined > build/Darwin-arm64/host/combined-uart.txt
+python3 check_combined.py build/Darwin-arm64/host/combined-uart.txt
+combined UART: seven timed transitions and two validity snapshots passed
+/Library/Developer/CommandLineTools/usr/bin/make -C tests sanitize
+/Library/Developer/CommandLineTools/usr/bin/make test BUILD=build/Darwin-arm64/sanitize CFLAGS='-std=c11 -O0 -g -Wall -Wextra -Werror -fsanitize=address,undefined -fno-omit-frame-pointer'
+cc -I../firmware/App -I../firmware/Devices -std=c11 -O0 -g -Wall -Wextra -Werror -fsanitize=address,undefined -fno-omit-frame-pointer test_inspection.c ../firmware/App/app.c -o build/Darwin-arm64/sanitize/inspection
+build/Darwin-arm64/sanitize/registers
+registers: id, address, configuration, timeout, signed scales and recovery passed
+build/Darwin-arm64/sanitize/inspection
+0,idle,learning,INFO,10000
+10000,idle,reference_mg,INFO,192
+10001,work,previous,INFO,0
+10001,work,calibration_required,INFO,0
+10100,work,learning,INFO,10000
+20100,work,reference_mg,INFO,268
+20160,work,impact_mg,ALARM,340
+20200,work,learning,INFO,10000
+30200,work,calibration_required,INFO,457
+30201,idle,previous,INFO,1
+30300,idle,operator_motion,INFO,1
+30500,idle,impact_mg,ALARM,259
+30500,idle,light_enter,ALARM,1449
+31000,idle,instrument_motion,ALARM,500
+31200,service,previous,INFO,0
+31200,service,calibration_required,INFO,0
+31400,service,light_leave,INFO,2450
+31700,service,light_enter,INFO,1200
+32000,service,learning,INFO,10000
+42000,service,reference_mg,INFO,180
+42100,service,impact_mg,INFO,259
+42200,idle,previous,INFO,2
+42200,idle,calibration_required,INFO,0
+42300,idle,unknown_command,ERROR,0
+42400,idle,learning,INFO,10000
+42420,idle,calibration_required,INFO,0
+4294960295,idle,learning,INFO,10000
+2999,idle,reference_mg,INFO,185
+5000,idle,learning,INFO,10000
+15000,idle,calibration_required,INFO,180
+inspection: all assertions passed
+build/Darwin-arm64/sanitize/combined > build/Darwin-arm64/sanitize/combined-uart.txt
+python3 check_combined.py build/Darwin-arm64/sanitize/combined-uart.txt
+combined UART: seven timed transitions and two validity snapshots passed

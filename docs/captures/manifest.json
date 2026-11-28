@@ -1,83 +1,67 @@
 {
-  "project": "LabWatch",
-  "captured_on": "2026-10-15",
-  "source": "real-events.vcd",
-  "source_sha256": "cbca973d22c6d7496f8d090c3cdafbe64583fee9332658acb0e17547b4739da8",
-  "last_vcd_time_ns": 147408448325,
-  "channels": {
-    "D0": "SCL PB8",
-    "D1": "SDA PB9",
-    "D2": "USART2 TX PA2",
-    "D3": "PIR PA1",
-    "D4": "ADC_MARK PA4",
-    "D5": "LED PA5",
-    "D6": "USART2 RX PA3"
-  },
-  "trigger": "Wokwi starts acquisition with simulation; all windows are cropped afterward with source offsets retained",
-  "limits": "Simulated digital traces only; GPIO marker measures software ADC wrapper, not analog accuracy or ADC aperture",
-  "windows": [
-    {
-      "name": "i2c-whoami",
-      "start_ns": 6091025,
-      "end_ns": 7005150,
-      "sr_samplerate_hz": 20000000,
-      "source_sha256": "cbca973d22c6d7496f8d090c3cdafbe64583fee9332658acb0e17547b4739da8"
-    },
-    {
-      "name": "i2c-manual-address",
-      "start_ns": 6236025,
-      "end_ns": 6351025,
-      "sr_samplerate_hz": 20000000,
-      "source_sha256": "cbca973d22c6d7496f8d090c3cdafbe64583fee9332658acb0e17547b4739da8"
-    },
-    {
-      "name": "i2c-burst",
-      "start_ns": 21594450,
-      "end_ns": 23408650,
-      "sr_samplerate_hz": 20000000,
-      "source_sha256": "cbca973d22c6d7496f8d090c3cdafbe64583fee9332658acb0e17547b4739da8"
-    },
-    {
-      "name": "uart-startup",
-      "start_ns": 20777500,
-      "end_ns": 28927500,
-      "sr_samplerate_hz": 20000000,
-      "source_sha256": "cbca973d22c6d7496f8d090c3cdafbe64583fee9332658acb0e17547b4739da8"
-    },
-    {
-      "name": "adc-marker",
-      "start_ns": 51523750,
-      "end_ns": 51633750,
-      "sr_samplerate_hz": 20000000,
-      "source_sha256": "cbca973d22c6d7496f8d090c3cdafbe64583fee9332658acb0e17547b4739da8"
-    },
-    {
-      "name": "adc-period",
-      "start_ns": 51433750,
-      "end_ns": 271533750,
-      "sr_samplerate_hz": 1000000,
-      "source_sha256": "cbca973d22c6d7496f8d090c3cdafbe64583fee9332658acb0e17547b4739da8"
-    },
-    {
-      "name": "simultaneous-events",
-      "start_ns": 63923543775,
-      "end_ns": 64574543775,
-      "sr_samplerate_hz": 1000000,
-      "source_sha256": "cbca973d22c6d7496f8d090c3cdafbe64583fee9332658acb0e17547b4739da8"
-    },
-    {
-      "name": "pir-pulse",
-      "start_ns": 63923543775,
-      "end_ns": 68925543800,
-      "sr_samplerate_hz": 1000000,
-      "source_sha256": "cbca973d22c6d7496f8d090c3cdafbe64583fee9332658acb0e17547b4739da8"
-    },
-    {
-      "name": "i2c-nack",
-      "start_ns": 23266299350,
-      "end_ns": 23266519350,
-      "sr_samplerate_hz": 20000000,
-      "source_sha256": "6036a599a4f35f4772f1b23f4563e381cda2990a7500e88817b37b4195a04aaf"
+  "component": {
+    "source": "297ae85daec20928fc94b904352cfc80bf7b6918",
+    "elf_sha256": "904fd14913e46f59ba5847d73ca74b66aa6a7720c0a34506396a02a69c2b71ce",
+    "hex_sha256": "e7bb87d1a20b78ab922fbd53b61b78127afff2f85817a3f36747b8b7d3ee9b39",
+    "raw_vcd_sha256": "53c4cb374df24a82f22a564536f920fe31b870ca8bd7f9c675e291201e9270da",
+    "files": {
+      "trace.vcd.gz": "562995031effc90ccdedc135d45899f0ee32a6bd2a084aa52786609512bef12a",
+      "wire-uart.txt": "6da22327d36832f4b4d653e5f246fcf57f465eb4d3b4f21552523d65c0a829c7",
+      "diagram.json": "0f510e29bef11f06d00e1cae6e78c40bfadbf3425ad6942120f146ae0a155db2",
+      "sent.jsonl": "533e366cc88bf234853ac7ae23bc7d29053051879fef4af9c346594b6b351b15",
+      "analysis.json": "c6aa950a0e67d489c54ba104c072ea9c1061e21b671413b694bdbcd97ec6250a",
+      "wokwi.toml": "ef1075028b62908439264a75d2413342e166fc836f1ead2d664e1a8e5702b171",
+      "windows/id.origin.json": "0591a822113d99cac05c31edb4ac612cc347af50179b94402cd93791ee2e3c42",
+      "windows/id.decoded.txt": "412e0711393f41ccf38efb4996ad8f0e1c1e792865e92f35c5b3f1eebf236412",
+      "windows/burst.vcd": "39fba7c31254b61955a48769a963958ab372fae3618491322a88b312e481d6f4",
+      "windows/serial.vcd": "327cf966a710b21506b64f7dbffed45e8a93bfa0dd93c1294fc88ea8b6e3ff35",
+      "windows/burst.origin.json": "e75eb93a6e489838b228ac72973d747d191ebd40d6aaca4e09012291ca27ff67",
+      "windows/burst.decoded.txt": "08501f03d0b79df618f4f0b84b94fb8ef785563d34689f9d78dce5653ad5b1af",
+      "windows/adc.vcd": "567c4276744b3110f26e7ab7dab2995f7f4ec09c9b52c5265d0a783076a1be9b",
+      "windows/absent.decoded.txt": "ef8a5e0b0fcd838eebf90c6eede7a2da8947600fd9ce9ef0f1e9a177028ae899",
+      "windows/absent.origin.json": "7aab2600174b5b2554313463276e189b37411d005b9ed87b38e86ea4764a38fd",
+      "windows/absent.vcd": "ddd0e867b593c8853b3420b79460ac83aa2b2c3fb135de8c91b76de0d1292cf4",
+      "windows/id.vcd": "a090492f5e6189ecd766a4d9a00c431540b6b7ff21104599a76486d123dbee9c",
+      "windows/adc.origin.json": "d7ae47619af0d021c139b61c0c3eec6ab21b1d0994ed43583c89d1caec905c2b",
+      "windows/serial.origin.json": "40cd23fc23a59b727d4e6763ea2e99e32d9f91b2a810b0cb624ce4efa8f9a3da",
+      "windows/serial.decoded.txt": "68cbc55e3a3162954dab8ef2a665460f2f9e50313f3aa8028b99f7f8b174e13f"
     }
-  ]
+  },
+  "joint": {
+    "source": "297ae85daec20928fc94b904352cfc80bf7b6918",
+    "elf_sha256": "904fd14913e46f59ba5847d73ca74b66aa6a7720c0a34506396a02a69c2b71ce",
+    "hex_sha256": "e7bb87d1a20b78ab922fbd53b61b78127afff2f85817a3f36747b8b7d3ee9b39",
+    "raw_vcd_sha256": "fa1a2e14fd7aab64a62a3b8d43536c3a723cd17873eaf563887b7727a7e364b4",
+    "files": {
+      "trace.vcd.gz": "ad26a1c477e17fc42be8f4323564ef0dc8226a227486885923c17e4d79376030",
+      "wire-uart.txt": "dc1132175ead0844cb05af153d239b71ed8be5986dd7cad383c8ce596741b39a",
+      "diagram.json": "4b45a6732e29e36c5a0f52cb28a266281af5fd58b833eccb500a6659c23a1e5c",
+      "stimulus.chip.json": "4891101e4d1afdb5dc25cb8a9dd731786c7910ed6a22d81693ca77e16485354a",
+      "stimulus.chip.wasm": "f8fe29cc99e03d6a6b9715bd30e11ca3aac308c1cf5790b3493c0d564e4d84a5",
+      "analysis.json": "d375b0e8b0c11f98d6a5f1d832ac60e4507202432b2767e7326381ea5bb8248b",
+      "wokwi.toml": "20e5c4113fbd84a47b336783ef3a5452fee139394e911bc34d067c63c6963695",
+      "windows/pir2.origin.json": "faf95d9f25e4930e333aef2b4148010d9933e3135b52538ec897ffdbb055aa98",
+      "windows/id.origin.json": "38e8903519f7c63922f367d46e8bd1c726cfec3d2cea31fa01640cefe4463f94",
+      "windows/id.decoded.txt": "412e0711393f41ccf38efb4996ad8f0e1c1e792865e92f35c5b3f1eebf236412",
+      "windows/burst.vcd": "faf5fcb9d0d637b90f2daa09b672ee6bdd9df27f932a9b75f1a5c1768d9387d7",
+      "windows/serial.vcd": "14d973b6fc087188afa058e4e0ba883ae4b55f62a4b9aaa87b7b8f2d8f93212b",
+      "windows/burst.origin.json": "bdbb099cd5b5494faa9cd53075ae0852b97bc7a64997d73b70852adced1c2fbe",
+      "windows/burst.decoded.txt": "87ac082c71790f128fe00e7fe8c1fef0580e373a82b74fb42459dbd708c79d25",
+      "windows/adc.vcd": "aab976731f01ad9bd3c42c684e0e6b4f43aea05d6eff98c626cb49d12983ba22",
+      "windows/pir0.vcd": "3c8bad53bceefe7fb0dc3173bb1a2a09e32a7369c78c2fdf216d27e9ab5c71cc",
+      "windows/joint-id.pvs": "28ba570ce2d14055e9bf5ca75cfd9b8dcf3e57ba8c51df529e1381e570e90a49",
+      "windows/pir1.vcd": "b33e8253f61b9cf35204dab05a39beb79a827d28fb5c47e2ef24bc48c0a44eb8",
+      "windows/pir1.origin.json": "b2bb90a97bbafaca7d4864fd5b0b62391966a9a187ace3fbafd235c159e0bfe6",
+      "windows/pir2.vcd": "8bd8dfefd97032e73009354a5e2439ce543f9e373986edaff076358403c60c4a",
+      "windows/absent.decoded.txt": "40474b9bdc729696ea3e26506773a78274195d99fb81f8837b102d8464d7d487",
+      "windows/absent.origin.json": "27b050cf4ef5a738a33e388721e9c4c6e80b13a76dfe2e176bffa9f0c120d538",
+      "windows/absent.vcd": "1d3b6e9ca806b6e805033ec66f04cc11a98de306e0b0f35b896e0bef55ec95b6",
+      "windows/pir0.origin.json": "a4b6eeae39fa76fbea4aeaf65d4497c667bd04f12a348c15b1564380c5630273",
+      "windows/id.vcd": "a090492f5e6189ecd766a4d9a00c431540b6b7ff21104599a76486d123dbee9c",
+      "windows/adc.origin.json": "59af2755526052b31a2c422256ea17231fdce867c68d71dfc8cf6486ab6de838",
+      "windows/serial.origin.json": "14d80eccdd44ea929d93cd8355c0640611bb24fad6c3855bbb724b147d4c340f",
+      "windows/serial.decoded.txt": "68cbc55e3a3162954dab8ef2a665460f2f9e50313f3aa8028b99f7f8b174e13f",
+      "windows/joint-id.sr": "9fc5dcf8bb632eaf406d01b6d8d4ab6e4400b0e01e1ea21930428fbf7e88ad27"
+    }
+  }
 }

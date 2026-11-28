@@ -6,24 +6,28 @@
     {
       "type": "board-st-nucleo-c031c6",
       "id": "nucleo",
-      "top": 30,
-      "left": 20,
+      "top": 78,
+      "left": 132,
       "attrs": {}
     },
     {
       "type": "wokwi-mpu6050",
       "id": "imu",
-      "top": -100,
-      "left": 290,
+      "top": -49,
+      "left": 493,
       "attrs": {
-        "accelZ": "1"
+        "accelX": "0.3125",
+        "accelY": "-0.1875",
+        "accelZ": "0.9375",
+        "rotationX": "9",
+        "rotationY": "-13"
       }
     },
     {
       "type": "wokwi-pir-motion-sensor",
       "id": "pir",
-      "top": 200,
-      "left": 290,
+      "top": 102,
+      "left": -138,
       "attrs": {
         "delayTime": "5"
       }
@@ -31,17 +35,17 @@
     {
       "type": "wokwi-photoresistor-sensor",
       "id": "ldr",
-      "top": 60,
-      "left": 290,
+      "top": 286,
+      "left": 451,
       "attrs": {
-        "lux": "10"
+        "lux": "67"
       }
     },
     {
       "type": "wokwi-resistor",
       "id": "r1",
-      "top": -160,
-      "left": 150,
+      "top": -133,
+      "left": 387,
       "attrs": {
         "value": "4700"
       }
@@ -49,8 +53,8 @@
     {
       "type": "wokwi-resistor",
       "id": "r2",
-      "top": -130,
-      "left": 150,
+      "top": -101,
+      "left": 387,
       "attrs": {
         "value": "4700"
       }
@@ -58,8 +62,8 @@
     {
       "type": "wokwi-logic-analyzer",
       "id": "logic",
-      "top": -100,
-      "left": 520,
+      "top": 101,
+      "left": 671,
       "attrs": {
         "channelNames": "SCL,SDA,UART_TX,PIR,ADC_MARK,LED,UART_RX",
         "bufferSize": "4000000",
