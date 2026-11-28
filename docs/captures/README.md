@@ -1,23 +1,9 @@
-# Власні захвати LabWatch
+# Записи LabWatch, 28.11.2026
 
-Форма B, Wokwi, виконано 15.10.2026. Джерело `real-events.vcd`, SHA256 `cbca973d22c6d7496f8d090c3cdafbe64583fee9332658acb0e17547b4739da8`. Розрізнення часових шкал: журнал `time_ms` походить із MCU; `origin.json` містить абсолютний час VCD; у SR/PulseView вісь починається з нуля відповідного window. Жодних згенерованих замінних сигналів не використано.
+Обидва стенди використовують ELF 904fd14913e46f59ba5847d73ca74b66aa6a7720c0a34506396a02a69c2b71ce та HEX e7bb87d1a20b78ab922fbd53b61b78127afff2f85817a3f36747b8b7d3ee9b39. Двійкові файли — у measured. Для окремого запуску скопіюйте каталог component або joint у робочу папку, додайте в нього обидва файли з measured і відкрийте її у Wokwi for VS Code. Автоматичний експорт створює trace.vcd; оригінали в репозиторії стиснено в trace.vcd.gz.
 
-Для перегляду відкрити `.sr` у PulseView, поруч лежить `.pvs`. Якщо програма не підхопила setup, застосувати Open → Restore Session Setup до однойменного `.pvs` один раз у чистому сеансі. Декодер I2C: SCL/SDA, 7-bit address; UART: UART_TX як RX, 115200 8N1. GPIO-сесії показують PIR/ADC_MARK/LED. Вимірювання: `../lab2/measurements.json`.
+У component підключені штатні MPU, PIR та LDR. Початкові значення наведено у diagram.json. Commands у sent.jsonl містять час MCU при надсиланні; фактичний час дії береться з wire-uart.txt. У joint джерело тестових сигналів керує PIR, аналоговим входом, SDA/SCL та RX. Його вихідний код у tests/stand, виконуваний WASM і опис виводів — поруч із діаграмою. Розклад жорстко задається від reset: 0,8 с калібрування; 3,0 с PIR, 4,3 с світло; 12,2 с короткий поштовх; 13,5–14,4 с спільний вплив; 17,0–19,5 с відсутність ACK. На 18,1 с повторно подається PIR. Код стенда збирається WASI SDK 24 з офіційним wokwi-api.h, параметрами -Os -nostartfiles -Wl,--import-memory -Wl,--export-table -Wl,--no-entry.
 
-| Запис | Сенс | SR samplerate |
-|---|---|---|
-| i2c-whoami | 0x68 W, 0x75, STOP, 0x68 R, 0x68, master NACK, STOP |20 МГц|
-| i2c-manual-address | сирий SCL/SDA, без декодера, D0=11010000, slave ACK=0 |20 МГц|
-| i2c-burst | pointer0x3B і 14 байтів accel/temp/gyro |20 МГц|
-| i2c-nack | неправильна адреса0x69, адресний байт D2, slave NACK=1 |20 МГц|
-| uart-startup | перший рядок події; ASCII, видимий початок, далі pan |20 МГц|
-| adc-marker | обгортка Start/Poll/Get/Stop, не aperture ADC |20 МГц|
-| adc-period | кілька послідовних опитувань |1 МГц|
-| simultaneous-events | PIR HIGH + IMU step + LDR step; підсумок у wire-uart.txt |1 МГц|
-| pir-pulse | HIGH PIR і повернення LOW через5с |1 МГц|
+D0=SCL, D1=SDA, D2=TX, D3=PIR, D4=ADC_MARK, D5=LED, D6=RX. Захват подієвий, 1 нс на поділку VCD, тригер вимкнено. У windows кожна пара VCD/origin відтворює інтервал повного запису. Для інспекції I²C у PulseView у joint/windows вже є пара joint-id.sr і joint-id.pvs (20 МГц). Текстові результати декодера для адреси, пакета, NACK та UART — у відповідному windows. Власне зображення PulseView отримано з joint-id.sr.
 
-I2C standard mode: median SCL=10 мкс; IMU burst period=20.008575 мс. ADC wrapper median=65.225 мкс; ADC period=49.992450 мс. В VCD часова одиниця1нс; квантування імпорту20МГц=50нс,1МГц=1мкс. Надійність фронтів/живлення на залізі не досліджувалась. Wokwi logic analyzer має обмежену глибину; source ends at 147.408448с, тож пізніший UART за межами VCD не доводить існування відповідної осцилограми.
-
-Ручний розбір адреси: START є спадом SDA при SCL=1; вісім рівнів SDA на фронтах SCL:1,1,0,1,0,0,0,0 =0xD0. Перші7біт1101000=0x68, R/W=0. Дев'ятий рівень0 є ACK від slave. У pointer байті0x75=01110101, далі ACK. Наступна операція читає0xD1 та ID0x68; останній NACK дає master навмисно. У i2c-nack дев'ятий рівень1 означає відсутність пристрою0x69.
-
-Повний спокійний burst: `00 00 00 00 40 00 EF 5C 00 00 00 00 00 00`. AccelZ=0x4000=16384→1000mg; temp=0xEF5C=-4260→24001m°C, gyro=0. За стимулу X=2g із Z=1g ADC MPU насичується на32767→1999mg; це програмний step моделі, не каліброване механічне навантаження.
+Відтворення розбору для розпакованого запису: python3 tools/analyze_vcd.py --help. Порівнюйте поле source_sha256 в origin з SHA розпакованого VCD. Схеми, файли, хеші й результати двох різних входів наведено в manifest.json. Час рядка у wire-uart.txt — фізичний час початку першого символу, наступне поле часу всередині E або S — лічильник MCU.

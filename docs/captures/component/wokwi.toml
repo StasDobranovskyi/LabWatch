@@ -1,0 +1,6 @@
+[wokwi]
+version=1
+firmware="firmware.hex"
+elf="firmware.elf"
+vcdFile="trace.vcd"
+rfc2217ServerPort=48971

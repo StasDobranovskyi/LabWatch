@@ -1,0 +1,50 @@
+3.663475 E 1 0 idle pir input INFO 0
+7.203150 E 2 0 idle adc selftest INFO 1
+13.818025 E 3 0 idle imu identified INFO 0
+17.886425 E 4 0 idle imu calibration_required INFO 0
+1002.878150 S 1000 idle imu=1 a_mg=313,-188,938 g_mdps=9000,-13000,0 adc_ok=1 adc=2330 pir=0
+1027.958400 S 1025 idle imu=1 a_mg=313,-188,938 g_mdps=9000,-13000,0 adc_ok=1 adc=2330 pir=0
+2002.882325 S 2000 idle imu=1 a_mg=313,-188,938 g_mdps=9000,-13000,0 adc_ok=1 adc=2330 pir=0
+2018.372025 E 5 2016 idle imu learning INFO 10000
+3002.867750 S 3000 idle imu=1 a_mg=313,-188,938 g_mdps=9000,-13000,0 adc_ok=1 adc=2330 pir=0
+4002.842650 S 4000 idle imu=1 a_mg=313,-188,938 g_mdps=9000,-13000,0 adc_ok=1 adc=2330 pir=0
+5002.817075 S 5000 idle imu=1 a_mg=313,-188,938 g_mdps=9000,-13000,0 adc_ok=1 adc=2330 pir=0
+6002.790500 S 6000 idle imu=1 a_mg=313,-188,938 g_mdps=9000,-13000,0 adc_ok=1 adc=2330 pir=0
+7002.765925 S 7000 idle imu=1 a_mg=313,-188,938 g_mdps=9000,-13000,0 adc_ok=1 adc=2330 pir=0
+8002.762825 S 8000 idle imu=1 a_mg=313,-188,938 g_mdps=9000,-13000,0 adc_ok=1 adc=2330 pir=0
+9002.735500 S 9000 idle imu=1 a_mg=313,-188,938 g_mdps=9000,-13000,0 adc_ok=1 adc=2330 pir=0
+10002.722925 S 10000 idle imu=1 a_mg=313,-188,938 g_mdps=9000,-13000,0 adc_ok=1 adc=2330 pir=0
+11002.717075 S 11000 idle imu=1 a_mg=313,-188,938 g_mdps=9000,-13000,0 adc_ok=1 adc=2330 pir=0
+12002.688250 S 12000 idle imu=1 a_mg=313,-188,938 g_mdps=9000,-13000,0 adc_ok=1 adc=2330 pir=0
+12037.925525 E 6 12034 idle imu calibration_required INFO 180
+13002.658150 S 13000 idle imu=1 a_mg=313,-188,938 g_mdps=9000,-13000,0 adc_ok=1 adc=2330 pir=0
+13019.259825 E 7 13017 idle imu sensor_error ERROR 1
+14002.627575 S 14000 idle imu=0 a_mg=313,-188,938 g_mdps=9000,-13000,0 adc_ok=1 adc=2330 pir=0
+14018.702500 E 8 14017 idle imu sensor_error ERROR 1
+15002.605500 S 15000 idle imu=0 a_mg=313,-188,938 g_mdps=9000,-13000,0 adc_ok=1 adc=2330 pir=0
+15018.681150 E 9 15017 idle imu sensor_error ERROR 1
+16002.586150 S 16000 idle imu=0 a_mg=313,-188,938 g_mdps=9000,-13000,0 adc_ok=1 adc=2330 pir=0
+16018.808575 E 10 16017 idle imu sensor_error ERROR 1
+16026.498900 E 11 16022 idle imu identified INFO 0
+17002.588075 S 17000 idle imu=1 a_mg=313,-188,938 g_mdps=9000,-13000,0 adc_ok=1 adc=2330 pir=0
+17019.524225 E 12 17017 work mode previous INFO 0
+17024.050150 E 13 17017 work imu calibration_required INFO 0
+17029.689275 E 14 17017 work imu learning INFO 10000
+18002.570500 S 18000 work imu=1 a_mg=313,-188,938 g_mdps=9000,-13000,0 adc_ok=1 adc=2330 pir=0
+19002.548900 S 19000 work imu=1 a_mg=313,-188,938 g_mdps=9000,-13000,0 adc_ok=1 adc=2330 pir=0
+20002.532075 S 20000 work imu=1 a_mg=313,-188,938 g_mdps=9000,-13000,0 adc_ok=1 adc=2330 pir=0
+21002.507000 S 21000 work imu=1 a_mg=313,-188,938 g_mdps=9000,-13000,0 adc_ok=1 adc=2330 pir=0
+22002.487925 S 22000 work imu=1 a_mg=313,-188,938 g_mdps=9000,-13000,0 adc_ok=1 adc=2330 pir=0
+23002.469575 S 23000 work imu=1 a_mg=313,-188,938 g_mdps=9000,-13000,0 adc_ok=1 adc=2330 pir=0
+24002.449500 S 24000 work imu=1 a_mg=313,-188,938 g_mdps=9000,-13000,0 adc_ok=1 adc=2330 pir=0
+25002.429925 S 25000 work imu=1 a_mg=313,-188,938 g_mdps=9000,-13000,0 adc_ok=1 adc=2330 pir=0
+26002.412575 S 26000 work imu=1 a_mg=313,-188,938 g_mdps=9000,-13000,0 adc_ok=1 adc=2330 pir=0
+27002.373000 S 27000 work imu=1 a_mg=313,-188,938 g_mdps=9000,-13000,0 adc_ok=1 adc=2330 pir=0
+27036.580800 E 15 27033 work imu reference_mg INFO 180
+28002.369925 S 28000 work imu=1 a_mg=313,-188,938 g_mdps=9000,-13000,0 adc_ok=1 adc=2330 pir=0
+28018.754825 E 16 28017 service mode previous INFO 1
+28023.577225 E 17 28017 service imu calibration_required INFO 0
+29002.368075 S 29000 service imu=1 a_mg=313,-188,938 g_mdps=9000,-13000,0 adc_ok=1 adc=2330 pir=0
+29019.073475 E 18 29017 idle mode previous INFO 2
+29023.613150 E 19 29017 idle imu calibration_required INFO 0
+30002.331750 S 30000 idle imu=1 a_mg=313,-188,938 g_mdps=9000,-13000,0 adc_ok=1 adc=2330 pir=0

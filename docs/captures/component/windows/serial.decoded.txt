@@ -1,0 +1,37 @@
+uart-1: Start bit
+uart-1: 1
+uart-1: 1
+uart-1: 0
+uart-1: 0
+uart-1: 1
+uart-1: 0
+uart-1: 1
+uart-1: 0
+uart-1: 53
+uart-1: Stop bit
+uart-1: Start bit
+uart-1: 0
+uart-1: 0
+uart-1: 0
+uart-1: 0
+uart-1: 0
+uart-1: 1
+uart-1: 0
+uart-1: 0
+uart-1: 20
+uart-1: Stop bit
+uart-1: Start bit
+uart-1: 1
+uart-1: 0
+uart-1: 0
+uart-1: 0
+uart-1: 1
+uart-1: 1
+uart-1: 0
+uart-1: 0
+uart-1: 31
+uart-1: Stop bit
+uart-1: Start bit
+uart-1: 0
+uart-1: 0
+uart-1: 0

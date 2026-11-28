@@ -1,0 +1,11 @@
+digraph LabWatch {
+ graph [rankdir=TB,bgcolor="white",nodesep=.25,ranksep=.4];
+ node [shape=box,fontname="Arial",fontsize=14,style="rounded"];
+ main [label="Core / main"];
+ pump [label="runtime_poll\nтерміни, UART, повтор MPU"];
+ model [label="Instrument\nеталони, PIR, світло, нахил"];
+ imu [label="MPU6050\nID і кадр 14 байтів"];
+ board [label="board\nI²C1 · ADC1 · GPIO · USART2"];
+ inputs [label="MPU · кожух · оператор"];
+ main -> pump; pump -> model; pump -> imu; pump -> board; imu -> board [label=" SensorBus"]; board -> inputs;
+}

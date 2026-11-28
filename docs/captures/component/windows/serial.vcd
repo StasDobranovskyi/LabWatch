@@ -1,0 +1,59 @@
+$version Observed VCD window $end
+$timescale 1ns $end
+$scope module logic $end
+$var wire 1 ! SCL $end
+$var wire 1 " SDA $end
+$var wire 1 # UART_TX $end
+$var wire 1 $ PIR $end
+$var wire 1 % ADC_MARK $end
+$var wire 1 & LED $end
+$var wire 1 ' UART_RX $end
+$upscope $end
+$enddefinitions $end
+#0
+1!
+1"
+1#
+0$
+0%
+0&
+1'
+#3000
+0#
+#11700
+1#
+#29075
+0#
+#46450
+1#
+#55150
+0#
+#63825
+1#
+#72525
+0#
+#81200
+1#
+#91650
+0#
+#143800
+1#
+#152475
+0#
+#169850
+1#
+#180300
+0#
+#189000
+1#
+#197700
+0#
+#223750
+1#
+#241125
+0#
+#258500
+1#
+#268950
+0#
+#303000

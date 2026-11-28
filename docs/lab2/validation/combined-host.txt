@@ -1,0 +1,19 @@
+E 1 0 idle pir input INFO 0
+E 2 0 idle adc selftest INFO 1
+E 3 0 idle imu identified INFO 0
+E 4 0 idle imu calibration_required INFO 0
+S 400 idle imu=1 a_mg=0,0,1000 g_mdps=0,0,0 adc_ok=1 adc=2900 pir=0
+E 5 750 service mode previous INFO 0
+E 6 750 service imu calibration_required INFO 0
+S 1000 service imu=1 a_mg=0,0,1000 g_mdps=0,0,0 adc_ok=1 adc=2900 pir=0
+E 7 1060 service imu sensor_error ERROR 2
+E 8 1400 service cover light_enter INFO 900
+E 9 1647 service pir operator_motion INFO 1
+E 10 2000 service adc sensor_error ERROR 0
+S 2000 service imu=0 a_mg=0,0,1000 g_mdps=0,0,0 adc_ok=0 adc=900 pir=0
+E 11 2050 service adc recovered INFO 1
+E 12 2060 service imu sensor_error ERROR 2
+S 3000 service imu=0 a_mg=0,0,1000 g_mdps=0,0,0 adc_ok=1 adc=900 pir=0
+E 13 3060 service imu identified INFO 0
+S 4000 service imu=1 a_mg=0,0,1000 g_mdps=0,0,0 adc_ok=1 adc=900 pir=0
+combined: ADC count, bounded retries and continuous dispatch passed

@@ -1,0 +1,7 @@
+{
+  "source": "trace.vcd",
+  "source_sha256": "fa1a2e14fd7aab64a62a3b8d43536c3a723cd17873eaf563887b7727a7e364b4",
+  "start_ns": 13498000000,
+  "end_ns": 14402000000,
+  "output_sha256": "b33e8253f61b9cf35204dab05a39beb79a827d28fb5c47e2ef24bc48c0a44eb8"
+}
