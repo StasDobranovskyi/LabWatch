@@ -40,8 +40,6 @@ Devices/mpu6050.c \
 Platform/board.c \
 Platform/runtime.c \
 App/app.c \
-App/events.c \
-App/commands.c \
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c \
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc_ex.c \
 Core/Src/main.c \

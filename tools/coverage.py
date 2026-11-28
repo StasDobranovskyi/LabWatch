@@ -17,11 +17,11 @@ compiler = os.environ.get('CC', 'cc')
 gcov = os.environ.get('GCOV', 'gcov')
 flags = ['-std=c11', '-O0', '-g', '-Wall', '-Wextra', '-Werror']
 includes = [f'-I{root / part}' for part in ['firmware/Devices', 'firmware/App', 'firmware/Platform', 'tests/fakes']]
-portable = ['firmware/Devices/mpu6050.c', 'firmware/App/app.c', 'firmware/App/events.c', 'firmware/App/commands.c']
-suites = ['test_mpu', 'test_calibration', 'test_events', 'test_acceptance', 'test_runtime']
+portable = ['firmware/Devices/mpu6050.c', 'firmware/App/app.c']
+suites = ['test_registers', 'test_inspection']
 objects = []
 instrumented = []
-for relative in portable + ['firmware/Platform/runtime.c']:
+for relative in portable:
     source = root / relative
     target = output / (source.stem + '.o')
     coverage = ['--coverage'] if relative in portable else []
