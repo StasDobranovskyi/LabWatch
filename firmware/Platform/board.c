@@ -2,187 +2,142 @@
 #include "main.h"
 
 extern UART_HandleTypeDef huart2;
-static ADC_HandleTypeDef adc;
-static bool adc_ready;
-static bool initialize_adc(void);
-static volatile uint16_t rx_head, rx_tail;
-static volatile bool rx_overflow;
-static uint8_t rx_byte, rx_ring[256];
-static volatile uint16_t tx_head, tx_tail;
-static volatile bool tx_busy, tx_overflow;
-static uint8_t tx_ring[2048];
-static uint32_t bus_started;
+static ADC_HandleTypeDef converter;
+static bool converter_ready, tx_lost;
+static uint8_t inbox[64], arriving;
+static volatile uint8_t head, tail;
+static volatile bool rx_lost;
 
-static void delay_us(uint32_t us) {
-    uint32_t remaining = us * (SystemCoreClock / 1000000u);
-    uint32_t previous = SysTick->VAL;
-    while (remaining) {
-        uint32_t current = SysTick->VAL;
-        uint32_t elapsed = previous >= current ? previous - current : previous + SysTick->LOAD + 1u - current;
-        if (elapsed >= remaining) break;
-        remaining -= elapsed;
-        previous = current;
+/* One interrupt owns head. Foreground owns tail; the ring always keeps one
+ * slot empty. TX uses the peripheral directly and has no software queue. */
+void HAL_UART_RxCpltCallback(UART_HandleTypeDef *port) {
+    if (port != &huart2) return;
+    uint8_t next = (head + 1u) % sizeof inbox;
+    if (next == tail) rx_lost = true;
+    else { inbox[head] = arriving; head = next; }
+    HAL_UART_Receive_IT(port, &arriving, 1);
+}
+void HAL_UART_ErrorCallback(UART_HandleTypeDef *port) {
+    if (port == &huart2) {
+        rx_lost = true;
+        HAL_UART_Receive_IT(port, &arriving, 1);
     }
-}
-static BusResult wait_i2c(uint32_t flag) {
-    for (;;) {
-        uint32_t status = I2C1->ISR;
-        if (status & I2C_ISR_NACKF) return BUS_NACK;
-        if (status & (I2C_ISR_BERR | I2C_ISR_ARLO | I2C_ISR_OVR)) return BUS_ERROR;
-        if (status & flag) return BUS_OK;
-        if ((uint32_t)(HAL_GetTick() - bus_started) >= 10u) return BUS_TIMEOUT;
-    }
-}
-static void clear_i2c(void) {
-    I2C1->ICR = I2C_ICR_STOPCF | I2C_ICR_NACKCF | I2C_ICR_BERRCF | I2C_ICR_ARLOCF | I2C_ICR_OVRCF;
-}
-static BusResult finish_i2c(BusResult result) {
-    if (result != BUS_OK || (I2C1->ISR & I2C_ISR_BUSY)) {
-        I2C1->CR2 |= I2C_CR2_STOP;
-        I2C1->CR1 &= ~I2C_CR1_PE;
-        I2C1->CR1 |= I2C_CR1_PE;
-    }
-    clear_i2c();
-    I2C1->CR2 = 0;
-    return result;
-}
-/* AUTOEND retains the MPU pointer across STOP. Whole CR2 writes avoid partial
- * model transactions; a TX settle interval is bounded by the same deadline. */
-static BusResult write_phase(uint8_t address, const uint8_t *data, size_t length) {
-    clear_i2c();
-    I2C1->CR2 = ((uint32_t)address << 1) | ((uint32_t)length << 16) | I2C_CR2_AUTOEND | I2C_CR2_START;
-    delay_us(120);
-    for (size_t index = 0; index < length; ++index) {
-        BusResult result = wait_i2c(I2C_ISR_TXIS);
-        if (result != BUS_OK) return result;
-        I2C1->TXDR = data[index];
-        delay_us(120);
-    }
-    BusResult result = wait_i2c(I2C_ISR_STOPF);
-    if (result == BUS_OK) { clear_i2c(); delay_us(120); }
-    return result;
-}
-static BusResult bus_read(void *context, uint8_t address, uint8_t reg, uint8_t *data, size_t length) {
-    (void)context;
-    if (!data || !length || length > 255 || address > 127) return BUS_ERROR;
-    bus_started = HAL_GetTick();
-    BusResult result = write_phase(address, &reg, 1);
-    if (result != BUS_OK) return finish_i2c(result);
-    I2C1->CR2 = ((uint32_t)address << 1) | ((uint32_t)length << 16) | I2C_CR2_RD_WRN | I2C_CR2_AUTOEND | I2C_CR2_START;
-    for (size_t index = 0; index < length; ++index) {
-        result = wait_i2c(I2C_ISR_RXNE);
-        if (result != BUS_OK) return finish_i2c(result);
-        data[index] = (uint8_t)I2C1->RXDR;
-    }
-    result = wait_i2c(I2C_ISR_STOPF);
-    if (result == BUS_OK) delay_us(120);
-    return finish_i2c(result);
-}
-static BusResult bus_write(void *context, uint8_t address, uint8_t reg, const uint8_t *data, size_t length) {
-    (void)context;
-    if (!data || !length || length > 254 || address > 127) return BUS_ERROR;
-    uint8_t bytes[255]; bytes[0] = reg;
-    for (size_t index = 0; index < length; ++index) bytes[index + 1] = data[index];
-    bus_started = HAL_GetTick();
-    return finish_i2c(write_phase(address, bytes, length + 1));
-}
-SensorBus board_sensor_bus(void) { return (SensorBus){NULL, bus_read, bus_write}; }
-
-static void transmit_next(void) {
-    if (tx_head == tx_tail) { tx_busy = false; return; }
-    tx_busy = HAL_UART_Transmit_IT(&huart2, &tx_ring[tx_tail], 1) == HAL_OK;
-    if (!tx_busy) tx_overflow = true;
-}
-int board_put_char(int value) {
-    uint32_t mask = __get_PRIMASK();
-    __disable_irq();
-    uint16_t next = (uint16_t)((tx_head + 1u) & 2047u);
-    if (next == tx_tail) {
-        tx_overflow = true;
-        if (!mask) __enable_irq();
-        return -1;
-    }
-    tx_ring[tx_head] = (uint8_t)value; tx_head = next;
-    if (!tx_busy) transmit_next();
-    if (!mask) __enable_irq();
-    return value;
-}
-void HAL_UART_TxCpltCallback(UART_HandleTypeDef *uart) {
-    if (uart != &huart2) return;
-    tx_tail = (uint16_t)((tx_tail + 1u) & 2047u);
-    transmit_next();
-}
-bool board_tx_overflow(void) {
-    uint32_t mask = __get_PRIMASK();
-    __disable_irq(); bool value = tx_overflow; tx_overflow = false;
-    if (!mask) __enable_irq();
-    return value;
-}
-void HAL_UART_RxCpltCallback(UART_HandleTypeDef *uart) {
-    if (uart != &huart2) return;
-    uint16_t next = (uint16_t)((rx_head + 1u) & 255u);
-    if (next == rx_tail) rx_overflow = true;
-    else { rx_ring[rx_head] = rx_byte; rx_head = next; }
-    (void)HAL_UART_Receive_IT(&huart2, &rx_byte, 1);
-}
-void HAL_UART_ErrorCallback(UART_HandleTypeDef *uart) {
-    if (uart == &huart2) { rx_overflow = true; (void)HAL_UART_Receive_IT(&huart2, &rx_byte, 1); }
 }
 int board_get_char(void) {
-    if (rx_head == rx_tail) return -1;
-    uint8_t value = rx_ring[rx_tail];
-    rx_tail = (uint16_t)((rx_tail + 1u) & 255u);
-    return value;
+    if (tail == head) return -1;
+    int c = inbox[tail];
+    tail = (tail + 1u) % sizeof inbox;
+    return c;
 }
 bool board_rx_overflow(void) {
     uint32_t mask = __get_PRIMASK();
-    __disable_irq(); bool value = rx_overflow; rx_overflow = false;
-    if (!mask) __enable_irq();
-    return value;
+    __disable_irq();
+    bool was_lost = rx_lost;
+    rx_lost = false;
+    __set_PRIMASK(mask);
+    return was_lost;
 }
-bool board_motion(void) { return HAL_GPIO_ReadPin(GPIOA, GPIO_PIN_1) == GPIO_PIN_SET; }
-void board_led(bool on) { HAL_GPIO_WritePin(GPIOA, GPIO_PIN_5, on ? GPIO_PIN_SET : GPIO_PIN_RESET); }
+int board_put_char(int c) {
+    uint32_t began = HAL_GetTick();
+    while (!(USART2->ISR & USART_ISR_TXE_TXFNF)) {
+        if (HAL_GetTick() - began >= 2) {tx_lost = true; return -1;}
+    }
+    USART2->TDR = (uint8_t)c;
+    return c;
+}
+bool board_tx_overflow(void) {bool lost=tx_lost; tx_lost=false; return lost;}
+
+static bool prepare_converter(void) {
+    __HAL_RCC_ADC_CLK_ENABLE();
+    converter.Instance = ADC1;
+    converter.Init.ClockPrescaler = ADC_CLOCK_SYNC_PCLK_DIV2;
+    converter.Init.Resolution = ADC_RESOLUTION_12B;
+    converter.Init.ScanConvMode = ADC_SCAN_SEQ_FIXED;
+    converter.Init.NbrOfConversion = 1;
+    converter.Init.EOCSelection = ADC_EOC_SINGLE_CONV;
+    converter.Init.Overrun = ADC_OVR_DATA_OVERWRITTEN;
+    converter.Init.ExternalTrigConv = ADC_SOFTWARE_START;
+    converter.Init.SamplingTimeCommon1 = ADC_SAMPLETIME_160CYCLES_5;
+    converter.Init.SamplingTimeCommon2 = ADC_SAMPLETIME_160CYCLES_5;
+    ADC_ChannelConfTypeDef channel = {.Channel=ADC_CHANNEL_0,.Rank=ADC_RANK_CHANNEL_NUMBER,
+                                      .SamplingTime=ADC_SAMPLINGTIME_COMMON_1};
+    return HAL_ADC_Init(&converter)==HAL_OK &&
+        HAL_ADC_ConfigChannel(&converter,&channel)==HAL_OK &&
+        HAL_ADCEx_Calibration_Start(&converter)==HAL_OK;
+}
 bool board_read_light(uint16_t *value) {
-    if (!adc_ready) adc_ready = initialize_adc();
-    if (!adc_ready) return false;
-    HAL_GPIO_WritePin(GPIOA, GPIO_PIN_4, GPIO_PIN_SET);
-    bool ok = HAL_ADC_Start(&adc) == HAL_OK && HAL_ADC_PollForConversion(&adc, 2) == HAL_OK;
-    if (ok) *value = (uint16_t)HAL_ADC_GetValue(&adc);
-    if (HAL_ADC_Stop(&adc) != HAL_OK) ok = false;
-    HAL_GPIO_WritePin(GPIOA, GPIO_PIN_4, GPIO_PIN_RESET);
-    if (!ok) { (void)HAL_ADC_DeInit(&adc); adc_ready = false; }
-    return ok;
+    if (!converter_ready) converter_ready = prepare_converter();
+    if (!converter_ready) return false;
+    GPIOA->BSRR = GPIO_PIN_4;
+    bool ready = HAL_ADC_Start(&converter)==HAL_OK && HAL_ADC_PollForConversion(&converter,2)==HAL_OK;
+    uint16_t code = ready ? HAL_ADC_GetValue(&converter) : 0;
+    ready = HAL_ADC_Stop(&converter)==HAL_OK && ready;
+    GPIOA->BRR = GPIO_PIN_4;
+    if (ready) *value=code;
+    else {HAL_ADC_DeInit(&converter); converter_ready=false;}
+    return ready;
 }
-void HAL_ADC_MspInit(ADC_HandleTypeDef *handle) {
-    if (handle->Instance == ADC1) __HAL_RCC_ADC_CLK_ENABLE();
-}
+bool board_motion(void) {return (GPIOA->IDR & GPIO_PIN_1)!=0;}
+void board_led(bool on) {GPIOA->BSRR=on ? GPIO_PIN_5 : (uint32_t)GPIO_PIN_5 << 16;}
 void board_init(void) {
-    GPIO_InitTypeDef gpio = {0};
-    __HAL_RCC_GPIOA_CLK_ENABLE(); __HAL_RCC_GPIOB_CLK_ENABLE();
-    gpio.Pin = GPIO_PIN_1; gpio.Mode = GPIO_MODE_INPUT; gpio.Pull = GPIO_PULLDOWN; HAL_GPIO_Init(GPIOA, &gpio);
-    gpio.Pin = GPIO_PIN_4; gpio.Mode = GPIO_MODE_OUTPUT_PP; gpio.Pull = GPIO_NOPULL; HAL_GPIO_Init(GPIOA, &gpio);
-    gpio.Pin = GPIO_PIN_0; gpio.Mode = GPIO_MODE_ANALOG; HAL_GPIO_Init(GPIOA, &gpio);
-    adc_ready = initialize_adc();
-    HAL_NVIC_SetPriority(USART2_IRQn, 2, 0); HAL_NVIC_EnableIRQ(USART2_IRQn);
-    (void)HAL_UART_Receive_IT(&huart2, &rx_byte, 1);
+    GPIO_InitTypeDef input={.Pin=GPIO_PIN_0,.Mode=GPIO_MODE_ANALOG,.Pull=GPIO_NOPULL};
+    HAL_GPIO_Init(GPIOA,&input);
+    input.Pin=GPIO_PIN_1; input.Mode=GPIO_MODE_INPUT; input.Pull=GPIO_PULLDOWN;
+    HAL_GPIO_Init(GPIOA,&input);
+    input.Pin=GPIO_PIN_4;input.Mode=GPIO_MODE_OUTPUT_PP;input.Pull=GPIO_NOPULL;
+    HAL_GPIO_Init(GPIOA,&input);
+    HAL_NVIC_SetPriority(USART2_IRQn,2,0);
+    HAL_NVIC_EnableIRQ(USART2_IRQn);
+    HAL_UART_Receive_IT(&huart2,&arriving,1);
 }
-static bool initialize_adc(void) {
-    adc = (ADC_HandleTypeDef){0};
-    adc.Instance = ADC1;
-    adc.Init.ClockPrescaler = ADC_CLOCK_SYNC_PCLK_DIV2;
-    adc.Init.Resolution = ADC_RESOLUTION_12B; adc.Init.DataAlign = ADC_DATAALIGN_RIGHT;
-    adc.Init.ScanConvMode = ADC_SCAN_SEQ_FIXED; adc.Init.EOCSelection = ADC_EOC_SINGLE_CONV;
-    adc.Init.NbrOfConversion = 1; adc.Init.ExternalTrigConv = ADC_SOFTWARE_START;
-    adc.Init.ExternalTrigConvEdge = ADC_EXTERNALTRIGCONVEDGE_NONE;
-    adc.Init.Overrun = ADC_OVR_DATA_OVERWRITTEN;
-    adc.Init.SamplingTimeCommon1 = ADC_SAMPLETIME_160CYCLES_5;
-    adc.Init.SamplingTimeCommon2 = ADC_SAMPLETIME_160CYCLES_5;
-    adc.Init.TriggerFrequencyMode = ADC_TRIGGER_FREQ_LOW;
-    adc_ready = HAL_ADC_Init(&adc) == HAL_OK;
-    ADC_ChannelConfTypeDef channel = {0};
-    channel.Channel = ADC_CHANNEL_0; channel.Rank = ADC_RANK_CHANNEL_NUMBER;
-    channel.SamplingTime = ADC_SAMPLINGTIME_COMMON_1;
-    if (adc_ready) adc_ready = HAL_ADC_ConfigChannel(&adc, &channel) == HAL_OK;
-    if (adc_ready) adc_ready = HAL_ADCEx_Calibration_Start(&adc) == HAL_OK;
-    return adc_ready;
+
+/* The model may expose TXIS before the virtual wire clocks the last byte.
+ * One 0.125 ms guard is longer than nine 100 kHz clocks. */
+static void tx_guard(void) {
+    uint32_t start=SysTick->VAL, period=SysTick->LOAD+1, cycles=SystemCoreClock/8000u;
+    while ((start + period - SysTick->VAL) % period < cycles) {}
 }
+static BusResult flag_before(uint32_t wanted,uint32_t started) {
+    while (HAL_GetTick()-started < 16) {
+        uint32_t flags=I2C1->ISR;
+        if (flags & I2C_ISR_NACKF) return BUS_NACK;
+        if (flags & (I2C_ISR_BERR|I2C_ISR_ARLO|I2C_ISR_OVR)) return BUS_ERROR;
+        if (flags & wanted) return BUS_OK;
+    }
+    return BUS_TIMEOUT;
+}
+static BusResult phase(uint8_t address,uint8_t reg,const uint8_t *out,uint8_t *in,size_t n,uint32_t start) {
+    unsigned count=in ? n : n+1;
+    I2C1->ICR=I2C_ICR_STOPCF|I2C_ICR_NACKCF|I2C_ICR_BERRCF|I2C_ICR_ARLOCF|I2C_ICR_OVRCF;
+    I2C1->CR2=(address<<1)|(count<<16)|I2C_CR2_START|I2C_CR2_AUTOEND|(in?I2C_CR2_RD_WRN:0u);
+    if (!in) tx_guard();
+    BusResult rc=BUS_OK;
+    for (unsigned k=0;rc==BUS_OK && k<count;++k) {
+        rc=flag_before(in?I2C_ISR_RXNE:I2C_ISR_TXIS,start);
+        if (rc==BUS_OK) {
+            if (in) in[k]=(uint8_t)I2C1->RXDR;
+            else { I2C1->TXDR=k ? out[k-1] : reg; tx_guard(); }
+        }
+    }
+    if (rc==BUS_OK) rc=flag_before(I2C_ISR_STOPF,start);
+    if (rc!=BUS_OK) {
+        I2C1->CR2|=I2C_CR2_STOP;
+        I2C1->CR1&=~I2C_CR1_PE;
+        I2C1->CR1|=I2C_CR1_PE;
+    } else tx_guard();
+    I2C1->CR2=0;
+    return rc;
+}
+static BusResult read_registers(void *ctx,uint8_t addr,uint8_t reg,uint8_t *in,size_t n) {
+    (void)ctx;
+    if (!in || !n || n>255 || addr>127) return BUS_ERROR;
+    uint32_t start=HAL_GetTick();
+    BusResult rc=phase(addr,reg,0,0,0,start);
+    return rc==BUS_OK ? phase(addr,reg,0,in,n,start) : rc;
+}
+static BusResult write_registers(void *ctx,uint8_t addr,uint8_t reg,const uint8_t *out,size_t n) {
+    (void)ctx;
+    if (!out || !n || n>254 || addr>127) return BUS_ERROR;
+    return phase(addr,reg,out,0,n,HAL_GetTick());
+}
+SensorBus board_sensor_bus(void) { return (SensorBus){.read=read_registers,.write=write_registers}; }

@@ -1,119 +1,104 @@
-#include "runtime.h"
 #include "board.h"
 #include "main.h"
+#include "runtime.h"
 #include "app.h"
-#include "profile.h"
 #include <stdio.h>
 #include <string.h>
-#ifdef RUNTIME_TEST_PRINTF
-int runtime_test_printf(const char *, ...);
-#define runtime_printf runtime_test_printf
-#else
-#define runtime_printf printf
-#endif
-static Mpu6050 imu;
-static bool ready;
-static uint32_t last_imu, last_adc, last_status, last_retry;
-static App app;
-static uint16_t light;
-static char command[80];
-static unsigned command_length;
-static bool drop_line;
-static uint32_t tx_overflow_events;
 
-static void event(void *context, uint32_t sequence, uint32_t time,
-                  const char *source, const char *name, const char *level, int32_t value) {
-    const App *state = context;
-    runtime_printf("seq=%lu time_ms=%lu mode=%s src=%s event=%s level=%s value=%ld\r\n",
-           (unsigned long)sequence, (unsigned long)time, app_mode_name(state),
-           source, name, level, (long)value);
+static Instrument meter;
+static Mpu6050 imu;
+static bool online, adc_ok, alarm, discard;
+static uint32_t sequence, last_imu, last_adc, last_report, retry_at;
+static int adc_code;
+static ImuSample sample;
+static char line[36];
+static size_t used;
+
+static void record(uint32_t t, Mode mode, const char *source, const char *event, const char *level, int value) {
+    printf("E %lu %lu %s %s %s %s %d\r\n", (unsigned long)++sequence,
+           (unsigned long)t, mode_name(mode), source, event, level, value);
+    if (!strcmp(level, "ALARM")) alarm = true;
 }
-static void execute(const char *line, uint32_t now) {
-    app.now = now;
-    if (!strcmp(line, "imuaddr 0x68") || !strcmp(line, "imuaddr 0x69")) {
-        imu.address = line[11] == '8' ? 0x68 : 0x69;
-        ready = false; last_retry = now - 1000u;
-        app_fault(&app, true, true, now);
-        app_emit(&app, "CMD", "address_changed", "INFO", imu.address);
-    } else if (!strcmp(line, "selftest")) {
-        ImuSample sample;
-        BusResult result = mpu6050_init(&imu);
-        if (result == BUS_OK) result = mpu6050_read(&imu, &sample);
-        app_emit(&app, "IMU", result == BUS_OK ? "selftest_pass" : "selftest_failed",
-                 result == BUS_OK ? "INFO" : "ERROR", result);
-        if (result != BUS_OK) {
-            ready = false; last_retry = now;
-            app_fault(&app, true, true, now);
-        }
-    } else {
-        (void)app_command(&app, line, now);
+
+static void bus_status(uint32_t now, BusResult result) {
+    online = result == BUS_OK;
+    if (!online) {
+        lost_frame(&meter, now);
+        retry_at = now + 1000;
     }
+    record(now, meter.mode, "imu", online ? "identified" : "sensor_error", online ? "INFO" : "ERROR", result);
 }
-static void receive_commands(uint32_t now) {
-    if (board_rx_overflow()) {
-        drop_line = true; command_length = 0;
-        app.now = now; app_emit(&app, "UART", "rx_overflow", "ERROR", 0);
+
+static void snapshot(uint32_t now) {
+    printf("S %lu %s imu=%u a_mg=%ld,%ld,%ld g_mdps=%ld,%ld,%ld adc_ok=%u adc=%d pir=%u\r\n",
+           (unsigned long)now, mode_name(meter.mode), online,
+           (long)sample.accel_mg[0], (long)sample.accel_mg[1], (long)sample.accel_mg[2],
+           (long)sample.gyro_mdps[0], (long)sample.gyro_mdps[1], (long)sample.gyro_mdps[2],
+           adc_ok, adc_code, meter.pir);
+}
+
+static void handle(uint32_t now) {
+    if (!strcmp(line, "status")) { snapshot(now); return; }
+    if (!strcmp(line, "clear")) { alarm = false; record(now, meter.mode, "led", "clear", "INFO", 0); return; }
+    if (!strcmp(line, "address 69") || !strcmp(line, "address 68")) {
+        imu.address = line[9] == '9' ? 0x69 : 0x68;
+        lost_frame(&meter, now);
+        bus_status(now, mpu6050_init(&imu));
+        return;
     }
-    for (unsigned budget = 0; budget < 128; ++budget) {
+    command(&meter, now, line);
+}
+
+static void serial(uint32_t now) {
+    if (board_rx_overflow()) { discard = true; record(now, meter.mode, "uart", "overrun", "ERROR", 1); }
+    for (int n = 0; n < 32; ++n) {
         int ch = board_get_char();
         if (ch < 0) break;
-        if (ch == '\r' || ch == '\n') {
-            if (drop_line) {
-                app.now = now; app_emit(&app, "UART", "invalid_line", "ERROR", 0);
-            } else if (command_length) {
-                command[command_length] = 0;
-                execute(command, now);
-            }
-            command_length = 0; drop_line = false;
-        } else if (!drop_line) {
-            if (!ch || command_length == sizeof(command) - 1) {
-                drop_line = true; command_length = 0;
-            } else command[command_length++] = (char)ch;
-        }
+        if (ch == '\n' || ch == '\r') {
+            if (used && !discard) { line[used] = 0; handle(now); }
+            used = 0;
+            discard = false;
+        } else if (used < sizeof line - 1 && !discard) line[used++] = (char)ch;
+        else discard = true;
     }
 }
+
 void runtime_init(void) {
     board_init();
+    meter = (Instrument){.record = record};
     imu = (Mpu6050){board_sensor_bus(), 0x68};
-    app_init(&app, PROJECT_KIND, event, &app);
-    last_retry = HAL_GetTick() - 1000u;
-    runtime_printf("project=%s sensors=MPU6050,PIR,LDR units=mg,mdps,adc commands=status,selftest,calibrate,mode,ack\r\n", PROJECT_NAME);
+    uint32_t t = HAL_GetTick();
+    bool pir = board_motion();
+    uint16_t initial_code;
+    adc_ok = board_read_light(&initial_code);
+    if (adc_ok) adc_code = initial_code;
+    record(t, IDLE, "pir", "input", "INFO", pir);
+    record(t, IDLE, "adc", "selftest", adc_ok ? "INFO" : "ERROR", adc_ok);
+    bus_status(t, mpu6050_init(&imu));
+    record(t, IDLE, "imu", "calibration_required", "INFO", 0);
 }
+
 void runtime_poll(void) {
-    uint32_t now = HAL_GetTick();
-    receive_commands(now);
-    app_pir(&app, board_motion(), now);
-    if (!ready && (uint32_t)(now - last_retry) >= 1000u) {
-        last_retry = now;
-        BusResult result = mpu6050_init(&imu);
-        ready = result == BUS_OK;
-        app_fault(&app, true, !ready, now);
-        if (ready) { app.now = now; app_emit(&app, "IMU", "whoami_0x68", "INFO", 0x68); }
+    uint32_t t = HAL_GetTick();
+    serial(t);
+    motion_pin(&meter, t, board_motion());
+    if (t - last_adc >= 50) {
+        last_adc = t;
+        uint16_t code;
+        bool valid = board_read_light(&code);
+        if (valid != adc_ok) record(t, meter.mode, "adc", valid ? "recovered" : "sensor_error", valid ? "INFO" : "ERROR", valid);
+        adc_ok = valid;
+        if (valid) { adc_code = code; cover(&meter, t, code); }
+        else meter.pending_light = false;
     }
-    if (ready && (uint32_t)(now - last_imu) >= IMU_PERIOD_MS) {
-        last_imu = now;
-        ImuSample sample;
-        if (mpu6050_read(&imu, &sample) == BUS_OK) app_imu(&app, &sample, HAL_GetTick());
-        else { ready = false; last_retry = now; app_fault(&app, true, true, HAL_GetTick()); }
+    if (!online && (int32_t)(t - retry_at) >= 0) bus_status(t, mpu6050_init(&imu));
+    if (online && t - last_imu >= 20) {
+        last_imu = t;
+        BusResult rc = mpu6050_read(&imu, &sample);
+        if (rc == BUS_OK) movement(&meter, t, &sample);
+        else bus_status(t, rc);
     }
-    now = HAL_GetTick();
-    uint32_t adc_period = app.adc_fault ? 1000u : ADC_PERIOD_MS;
-    if ((uint32_t)(now - last_adc) >= adc_period) {
-        last_adc = now;
-        bool ok = board_read_light(&light);
-        app_fault(&app, false, !ok, HAL_GetTick());
-        if (ok) app_light(&app, light, HAL_GetTick());
-    }
-    if (board_tx_overflow()) ++tx_overflow_events;
-    if ((uint32_t)(now - last_status) >= 1000u) {
-        last_status = now;
-        runtime_printf("time_ms=%lu mode=%s imu=%s ax_mg=%ld ay_mg=%ld az_mg=%ld gx_mdps=%ld gy_mdps=%ld gz_mdps=%ld light_raw=%u light_valid=%u pir=%u baseline=%u,%u cal=%u alarm=%u tx_overflow_events=%lu\r\n",
-               (unsigned long)now, app_mode_name(&app), ready ? "valid" : "invalid",
-               (long)app.latest.accel_mg[0], (long)app.latest.accel_mg[1], (long)app.latest.accel_mg[2],
-               (long)app.latest.gyro_mdps[0], (long)app.latest.gyro_mdps[1], (long)app.latest.gyro_mdps[2],
-               light, !app.adc_fault && app.light_ready, app.pir, app.base_valid[0], app.base_valid[1],
-               app.calibrating, app.alarm, (unsigned long)tx_overflow_events);
-    }
-    bool fault = app.imu_fault || app.adc_fault;
-    board_led(fault ? ((now / 200u) % 2u) != 0 : app.alarm || ((now / 1000u) % 2u) != 0);
+    if (t - last_report >= 1000) { last_report = t; snapshot(t); }
+    if (board_tx_overflow()) record(t, meter.mode, "uart", "tx_full", "ERROR", 1);
+    board_led(alarm);
 }
