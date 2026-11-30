@@ -1,19 +1,19 @@
 # LabWatch
 
-Прототип контролю лабораторного приладу: MPU6050, PIR і аналоговий LDR, режими очікування, роботи та обслуговування. PIR створює інформаційну подію й не визначає особу або намір. [Вимоги продукту](docs/PRD.md) · [Архітектура](docs/architecture.md).
+Добрановський Станіслав Вадимович, ІО-36. Контроль лабораторного приладу: MPU6050, PIR і аналоговий LDR; режими очікування, роботи та обслуговування. PIR створює інформаційну подію. Середовище: Ubuntu 24.04, Docker, STM32 HAL, Wokwi; STM32C031C6, 48 МГц.
 
-ЛР3 використовує один bare-metal super loop без RTOS на STM32C031C6. Середовище: Ubuntu 24.04, Docker, STM32 HAL, Wokwi. Роздільність часу прошивки 1 мс (HAL SysTick); рядок BOOT із TIM3 1 MHz застарілий. Виміряна збірка має source fingerprint `d7c3f569f1d1dfb638999a4578bc940a164f577837d2776d9796671d594cf9fa` та ELF SHA-256 `fbb10f8e971e68c7f920f759c0a21c769ec9440fff2cd9f60147864f338789f2`.
+ЛР4 порівнює суперцикл і FreeRTOS 10.6.2 за однакових входів і на тій самій платі. Образ FreeRTOS із бітовою маскою пріоритетів за частоти 100 Гц потребує 27 064 Б Flash і 11 760 Б RAM. У парному S2 суперцикл пройшов 3 623 002 мс MCU, FreeRTOS зупинився після 2 505 000 мс MCU. FR-15 ротації журналу не виконано в обох версіях. Часову вимогу FR-13 не підтверджено для FreeRTOS. [Звіт ЛР4 (PDF)](docs/lab4/report.pdf) · [Організація задач](docs/rtos-design.md) · [Порівняння](docs/comparison.md) · [Результати ЛР4](docs/lab4-report.md).
 
-Проведено S1, S2 та S3 у Wokwi. S2 тривав 3620,999 с за шкалою прошивки, але помилка IMU анулювала робочий еталон. S3 зафіксував 55 цифрових пар фронт–реакція у вибраних вікнах видачі журналу і фактичні storage fault та втрати черги. Короткий fault/UART запуск підтвердив NACK і recovery при зміні адреси та overflow на перевіреному навантаженні. Фізична плата, power cut і частина граничних перевірок не підтверджені. [Звіт ЛР3](docs/lab3/report.pdf) · [Задачі](docs/tasks.md) · [Метрики](docs/metrics/README.md) · [Обмеження](docs/limitations.md) · [База ЛР4](docs/baseline-lab4.md).
+Суперцикл для парних вимірів міститься в `baseline/lab3-observed`, а історичний варіант ЛР3 — у `baseline/lab3`. [Вимоги](docs/PRD.md) · [Задачі ЛР3](docs/tasks.md) · [Звіт ЛР3](docs/lab3/report.pdf).
 
 ```sh
-make build
+make build-lab3-observed   # суперцикл для парних вимірів
 make test
 make sanitize
-make test-linux
-make coverage
+make build READY_BITMAP=1  # повний продукт FreeRTOS, 100 Гц
+make build DIAG=1   # окремий kernel experiment, не повний продукт
 ```
 
-UART 115200 8N1: `status`, `selftest`, `calibrate`, `mode idle|work|service`, `ack`, `imuaddr 0x68|0x69`, `version`, `stats`, `storage`, `journal dump`, `mark`. Wokwi використовує RFC2217 localhost:4537; новий інтерактивний запуск потребує окремого особистого GUI-допуску. Не активувати trial.
+UART 115200 8N1: `status`, `selftest`, `calibrate`, `mode idle|work|service`, `ack`, `imuaddr 0x68|0x69`, `version`, `stats`, `storage`, `journal dump`, `mark`.
 
-[Історичний звіт ЛР2](docs/lab2/report.pdf) · [Захвати ЛР2](docs/captures/README.md). Старі результати не є вимірами поточної прошивки.
+У корені Wokwi відкриває виміряний FreeRTOS. Для суперциклу відкрийте `variants/super-loop` як окремий проєкт. Обидва стенди містять ELF/HEX та розкладку для демонстрації. Траси вимірів і їхні [SHA-256](docs/captures/lab4/SHA256SUMS) збережено окремо від нових захватів Wokwi.
