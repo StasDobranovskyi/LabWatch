@@ -11,33 +11,6 @@
       "attrs": {}
     },
     {
-      "type": "wokwi-mpu6050",
-      "id": "imu",
-      "top": -49,
-      "left": 493,
-      "attrs": {
-        "accelZ": "1"
-      }
-    },
-    {
-      "type": "wokwi-pir-motion-sensor",
-      "id": "pir",
-      "top": 102,
-      "left": -138,
-      "attrs": {
-        "delayTime": "5"
-      }
-    },
-    {
-      "type": "wokwi-photoresistor-sensor",
-      "id": "ldr",
-      "top": 286,
-      "left": 451,
-      "attrs": {
-        "lux": "10"
-      }
-    },
-    {
       "type": "wokwi-resistor",
       "id": "r1",
       "top": -133,
@@ -61,9 +34,18 @@
       "top": 101,
       "left": 671,
       "attrs": {
-        "channelNames": "PIR,IMU_MARK,FLASH_MARK,REACT_MARK,ADC_MARK,UART_TX,UART_RX,LED",
+        "channelNames": "PIR,IMU,STORE,REACT,ADC,UART_TX,UART_RX,LED",
         "bufferSize": "8000000",
         "triggerMode": "off"
+      }
+    },
+    {
+      "type": "chip-labwatch-input",
+      "id": "fixture",
+      "top": -28,
+      "left": -204,
+      "attrs": {
+        "scenario": "1"
       }
     }
   ],
@@ -82,92 +64,14 @@
     ],
     [
       "nucleo:3V3.1",
-      "imu:VCC",
-      "red",
-      []
-    ],
-    [
-      "nucleo:GND.1",
-      "imu:GND",
-      "black",
-      []
-    ],
-    [
-      "nucleo:5V.1",
-      "pir:VCC",
-      "red",
-      []
-    ],
-    [
-      "nucleo:GND.1",
-      "pir:GND",
-      "black",
-      []
-    ],
-    [
-      "nucleo:3V3.1",
-      "ldr:VCC",
-      "red",
-      []
-    ],
-    [
-      "nucleo:GND.1",
-      "ldr:GND",
-      "black",
-      []
-    ],
-    [
-      "nucleo:GND.1",
-      "imu:AD0",
-      "black",
-      []
-    ],
-    [
-      "nucleo:PB8",
-      "imu:SCL",
-      "green",
-      []
-    ],
-    [
-      "nucleo:PB9",
-      "imu:SDA",
-      "blue",
-      []
-    ],
-    [
-      "nucleo:3V3.1",
       "r1:1",
       "red",
-      []
-    ],
-    [
-      "r1:2",
-      "imu:SCL",
-      "green",
       []
     ],
     [
       "nucleo:3V3.1",
       "r2:1",
       "red",
-      []
-    ],
-    [
-      "r2:2",
-      "imu:SDA",
-      "blue",
-      []
-    ],
-    [
-      "pir:OUT",
-      "nucleo:PA1",
-      "orange",
-      []
-    ],
-    [
-      "ldr:AO",
-      "nucleo:PA0",
-      "purple",
       []
     ],
     [
@@ -222,6 +126,42 @@
       "nucleo:GND.1",
       "logic:GND",
       "black",
+      []
+    ],
+    [
+      "fixture:PIR",
+      "nucleo:PA1",
+      "purple",
+      []
+    ],
+    [
+      "fixture:ADC",
+      "nucleo:PA0",
+      "purple",
+      []
+    ],
+    [
+      "fixture:SCL",
+      "nucleo:PB8",
+      "purple",
+      []
+    ],
+    [
+      "fixture:SDA",
+      "nucleo:PB9",
+      "purple",
+      []
+    ],
+    [
+      "fixture:SDA_FORCE",
+      "nucleo:PB9",
+      "purple",
+      []
+    ],
+    [
+      "fixture:UART_TX",
+      "nucleo:PA3",
+      "purple",
       []
     ]
   ],

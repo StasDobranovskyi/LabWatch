@@ -1,6 +1,11 @@
 [wokwi]
 version = 1
-firmware = 'firmware/build/firmware.hex'
-elf = 'firmware/build/firmware.elf'
-vcdFile = 'labwatch-lr3.vcd'
-rfc2217ServerPort = 4537
+firmware = "measured/firmware.hex"
+elf = "measured/firmware.elf"
+vcdFile = "demo/capture.vcd"
+rfc2217ServerPort = 51480
+gdbServerPort = 51481
+
+[[chip]]
+name = "labwatch-input"
+binary = "demo/chips/labwatch-input.chip.wasm"
